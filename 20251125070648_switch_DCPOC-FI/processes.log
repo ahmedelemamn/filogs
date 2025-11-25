@@ -1,0 +1,382 @@
+UID        PID  PPID  C STIME TTY          TIME CMD
+root         1     0  0 03:55 ?        00:00:02 init [3]
+root         2     0  0 03:55 ?        00:00:00 [kthreadd]
+root         3     2  0 03:55 ?        00:00:00 [ksoftirqd/0]
+root         5     2  0 03:55 ?        00:00:00 [kworker/0:0H]
+root         7     2  0 03:55 ?        00:00:01 [rcu_sched]
+root         8     2  0 03:55 ?        00:00:00 [rcu_bh]
+root         9     2  0 03:55 ?        00:00:00 [migration/0]
+root        10     2  0 03:55 ?        00:00:00 [watchdog/0]
+root        11     2  0 03:55 ?        00:00:00 [watchdog/1]
+root        12     2  0 03:55 ?        00:00:00 [migration/1]
+root        13     2  0 03:55 ?        00:00:00 [ksoftirqd/1]
+root        15     2  0 03:55 ?        00:00:00 [kworker/1:0H]
+root        16     2  0 03:55 ?        00:00:00 [watchdog/2]
+root        17     2  0 03:55 ?        00:00:00 [migration/2]
+root        18     2  0 03:55 ?        00:00:00 [ksoftirqd/2]
+root        20     2  0 03:55 ?        00:00:00 [kworker/2:0H]
+root        21     2  0 03:55 ?        00:00:00 [watchdog/3]
+root        22     2  0 03:55 ?        00:00:00 [migration/3]
+root        23     2  0 03:55 ?        00:00:00 [ksoftirqd/3]
+root        25     2  0 03:55 ?        00:00:00 [kworker/3:0H]
+root        26     2  0 03:55 ?        00:00:00 [watchdog/4]
+root        27     2  0 03:55 ?        00:00:00 [migration/4]
+root        28     2  0 03:55 ?        00:00:00 [ksoftirqd/4]
+root        29     2  0 03:55 ?        00:00:00 [kworker/4:0]
+root        30     2  0 03:55 ?        00:00:00 [kworker/4:0H]
+root        31     2  0 03:55 ?        00:00:00 [watchdog/5]
+root        32     2  0 03:55 ?        00:00:00 [migration/5]
+root        33     2  0 03:55 ?        00:00:00 [ksoftirqd/5]
+root        34     2  0 03:55 ?        00:00:00 [kworker/5:0]
+root        35     2  0 03:55 ?        00:00:00 [kworker/5:0H]
+root        36     2  0 03:55 ?        00:00:00 [watchdog/6]
+root        37     2  0 03:55 ?        00:00:00 [migration/6]
+root        38     2  0 03:55 ?        00:00:00 [ksoftirqd/6]
+root        39     2  0 03:55 ?        00:00:00 [kworker/6:0]
+root        40     2  0 03:55 ?        00:00:00 [kworker/6:0H]
+root        41     2  0 03:55 ?        00:00:00 [watchdog/7]
+root        42     2  0 03:55 ?        00:00:00 [migration/7]
+root        43     2  0 03:55 ?        00:00:00 [ksoftirqd/7]
+root        45     2  0 03:55 ?        00:00:00 [kworker/7:0H]
+root        46     2  0 03:55 ?        00:00:00 [khelper]
+root        47     2  0 03:55 ?        00:00:00 [kdevtmpfs]
+root        48     2  0 03:55 ?        00:00:00 [netns]
+root        49     2  0 03:55 ?        00:00:00 [perf]
+root        50     2  0 03:55 ?        00:00:00 [khungtaskd]
+root        51     2  0 03:55 ?        00:00:00 [writeback]
+root        52     2  3 03:55 ?        00:07:50 [ksmd]
+root        53     2  0 03:55 ?        00:00:00 [crypto]
+root        54     2  0 03:55 ?        00:00:00 [kintegrityd]
+root        55     2  0 03:55 ?        00:00:00 [bioset]
+root        56     2  0 03:55 ?        00:00:00 [kblockd]
+root        57     2  0 03:55 ?        00:00:00 [ata_sff]
+root        58     2  0 03:55 ?        00:00:00 [edac-poller]
+root        59     2  0 03:55 ?        00:00:00 [rpciod]
+root        60     2  0 03:55 ?        00:00:02 [kworker/3:1]
+root        83     2  0 03:55 ?        00:00:00 [kswapd0]
+root        84     2  0 03:55 ?        00:00:00 [fsnotify_mark]
+root        85     2  0 03:55 ?        00:00:00 [nfsiod]
+root       103     2  0 03:55 ?        00:00:00 [acpi_thermal_pm]
+root       104     2  0 03:55 ?        00:00:00 [scsi_eh_0]
+root       105     2  0 03:55 ?        00:00:00 [scsi_tmf_0]
+root       106     2  0 03:55 ?        00:00:00 [scsi_eh_1]
+root       107     2  0 03:55 ?        00:00:00 [scsi_tmf_1]
+root       108     2  0 03:55 ?        00:00:00 [scsi_eh_2]
+root       109     2  0 03:55 ?        00:00:00 [scsi_tmf_2]
+root       110     2  0 03:55 ?        00:00:00 [scsi_eh_3]
+root       111     2  0 03:55 ?        00:00:00 [scsi_tmf_3]
+root       112     2  0 03:55 ?        00:00:00 [scsi_eh_4]
+root       113     2  0 03:55 ?        00:00:00 [scsi_tmf_4]
+root       114     2  0 03:55 ?        00:00:00 [scsi_eh_5]
+root       115     2  0 03:55 ?        00:00:00 [scsi_tmf_5]
+root       120     2  0 03:55 ?        00:00:02 [kworker/0:1]
+root       121     2  0 03:55 ?        00:00:02 [kworker/1:1]
+root       122     2  0 03:55 ?        00:00:00 [ipv6_addrconf]
+root       123     2  0 03:55 ?        00:00:00 [deferwq]
+root       125     2  0 03:55 ?        00:00:02 [kworker/2:1]
+root       127     2  0 03:55 ?        00:00:00 [kworker/4:1]
+root       128     2  0 03:55 ?        00:00:00 [kworker/2:2]
+root       150     2  0 03:55 ?        00:00:00 [kworker/5:1]
+root       151     2  0 03:55 ?        00:00:00 [kworker/7:1]
+root       167     2  0 03:55 ?        00:00:00 [kworker/6:1]
+root       280     2  0 03:55 ?        00:00:00 [kloopd0]
+root       589     2  0 03:55 ?        00:00:00 [kworker/4:1H]
+root      2191     2  0 03:55 ?        00:00:00 [kloopd1]
+root      2193     2  0 03:55 ?        00:00:00 [kloopd2]
+root      2209     2  0 03:55 ?        00:00:00 [kloopd3]
+root      2211     2  0 03:55 ?        00:00:00 [kloopd4]
+root      2217     2  0 03:55 ?        00:00:00 [kloopd5]
+root      2219     2  0 03:55 ?        00:00:00 [kloopd6]
+root      3847     2  0 03:55 ?        00:00:00 [kworker/7:1H]
+root      3883     2  0 03:55 ?        00:00:00 [kworker/0:1H]
+root      4272     2  0 03:55 ?        00:00:00 [trigger switcho]
+root      4671 28337  0 07:13 ?        00:00:00 sleep 10
+root      4854 24931  0 07:13 ?        00:00:00 ps -ef
+root      5774     2  0 03:55 ?        00:00:00 [l1l2_work_queue]
+root      6827     2  0 03:55 ?        00:00:01 [jbd2/sda4-8]
+root      6828     2  0 03:55 ?        00:00:00 [ext4-rsv-conver]
+root      6866     2  0 03:55 ?        00:00:00 [jbd2/sda5-8]
+root      6867     2  0 03:55 ?        00:00:00 [ext4-rsv-conver]
+root      6872     2  0 03:55 ?        00:00:00 [jbd2/sda6-8]
+root      6873     2  0 03:55 ?        00:00:00 [ext4-rsv-conver]
+root      6889     2  0 03:55 ?        00:00:00 [kworker/2:1H]
+root      7121     2  0 03:55 ?        00:00:00 [kworker/1:1H]
+root      7122     2  0 03:55 ?        00:00:00 [kworker/5:1H]
+root      7123     2  0 03:55 ?        00:00:00 [kworker/3:1H]
+root      8159     2  0 03:56 ?        00:00:00 [bond0]
+root      8903     2  0 03:56 ?        00:00:00 [wq_gnetlink0]
+root      9474     2  0 03:56 ?        00:00:05 [mmcqd/0]
+root      9565     2  0 03:56 ?        00:00:00 [jbd2/sda2-8]
+root      9566     2  0 03:56 ?        00:00:00 [ext4-rsv-conver]
+root      9598     2  0 03:56 ?        00:00:00 [jbd2/mmcblk0p5-]
+root      9599     2  0 03:56 ?        00:00:00 [ext4-rsv-conver]
+root      9612     2  0 03:56 ?        00:00:00 [jbd2/mmcblk0p4-]
+root      9613     2  0 03:56 ?        00:00:00 [ext4-rsv-conver]
+root     12392 20663  0 03:59 ?        00:00:00 /isan/bin/ppm
+root     12402 20663  0 03:59 ?        00:00:00 /isan/bin/spm
+root     12403 20663  0 03:59 ?        00:00:10 /isan/bin/snmpd -f -Lsd -d -Lo -
+root     12405 20663  0 03:59 ?        00:00:01 /isan/bin/routing-sw/rpm
+root     12406 20663  0 03:59 ?        00:00:01 /isan/bin/pltfm_config
+root     12407 20663  0 03:59 ?        00:00:00 /isan/bin/plcmgr
+root     12408 20663  0 03:59 ?        00:00:04 /isan/bin/pfstat
+root     12409 20663  0 03:59 ?        00:00:00 /isan/bin/ntp
+root     12410 20663  0 03:59 ?        00:00:00 /isan/bin/nbproxy
+root     12411 20663  0 03:59 ?        00:00:00 /isan/bin/eth_span
+root     12412 20663  0 03:59 ?        00:00:00 /isan/bin/routing-sw/mld
+root     12413 20663  0 03:59 ?        00:00:00 /isan/bin/lim
+root     12414 20663  0 03:59 ?        00:00:03 /isan/bin/l2rib
+root     12415 20663  0 03:59 ?        00:00:01 /isan/bin/ipfib
+root     12416 20663  0 03:59 ?        00:00:01 /isan/bin/routing-sw/igmp
+root     12417 20663  0 03:59 ?        00:00:01 /isan/bin/eth_pcm
+root     12418 20663  0 03:59 ?        00:00:00 /isan/bin/enm
+root     12419 20663  0 03:59 ?        00:00:13 /isan/bin/routing-sw/ecp
+root     12420 20663  0 03:59 ?        00:00:00 /isan/bin/adbm
+root     12421 20663  0 03:59 ?        00:00:00 /isan/bin/acllog
+root     12423 20663  0 03:59 ?        00:00:01 /isan/pkgroot/isan/bin/securityd
+root     12424 20663  0 03:59 ?        00:00:00 /isan/bin/radiusd
+root     12425 20663  0 03:59 ?        00:00:00 /isan/bin/pmon -i -f /isan/etc/p
+root     12426 20663  0 03:59 ?        00:00:00 /isan/bin/ldapd
+root     12427 20663  0 03:59 ?        00:00:00 /isan/pkgroot/isan/bin/cert_enro
+root     12428 20663  0 03:59 ?        00:00:00 /isan/bin/cssmgr
+root     12429 20663  0 03:59 ?        00:00:01 /isan/pkgroot/isan/bin/aaad
+root     12482 12409  0 03:59 ?        00:00:00 /isan/bin/ntpd -g -f /mnt/pss/nt
+root     12483 20663  0 03:59 ?        00:00:00 /isan/bin/eltm
+root     12505 20663  0 03:59 ?        00:00:00 /isan/bin/eth_dstats
+root     12506 20663  0 03:59 ?        00:00:23 /isan/bin/ipqosmgr
+root     12511 20663  0 03:59 ?        00:00:00 /isan/bin/callhome
+root     12585 20663  0 03:59 ?        00:00:01 /isan/bin/vlan_mgr
+root     12593 20663  0 03:59 ?        00:00:16 /isan/bin/aclqos
+root     12611 20663  0 03:59 ?        00:00:00 /isan/bin/diag_port_lb
+root     12612 20663  0 03:59 ?        00:00:02 /isan/bin/ethpm
+root     12613 20663  0 03:59 ?        00:00:00 /isan/bin/l2fm
+root     12641 20663  0 03:59 ?        00:00:01 /isan/bin/stp
+root     12642 20663  0 03:59 ?        00:00:00 /isan/bin/routing-sw/stripcl
+root     12643 20663  0 03:59 ?        00:00:00 /isan/bin/vim
+root     12677 20663  0 03:59 ?        00:00:02 /isan/bin/copp
+root     12704 20663  0 03:59 ?        00:00:00 /isan/bin/ufdm
+root     12707 20663  0 03:59 ?        00:00:00 /isan/bin/sal
+root     12708 20663  0 03:59 ?        00:00:01 /isan/bin/routing-sw/mrib -m 4
+root     12709 20663  1 03:59 ?        00:02:39 /isan/bin/mfdm
+root     12710 20663  0 03:59 ?        00:00:00 /isan/bin/mcm
+root     12711 20663  0 03:59 ?        00:00:01 /isan/bin/routing-sw/m6rib -m 4
+root     12712 20663  0 03:59 ?        00:00:02 /isan/bin/l2pt
+root     12733 20663  0 03:59 ?        00:00:00 /isan/bin/m2rib
+root     12763 20663  0 03:59 ?        00:00:00 /isan/bin/wwn 2
+root     12764 20663  0 03:59 ?        00:00:00 /isan/bin/vsan
+root     12765 20663  0 03:59 ?        00:00:00 /isan/bin/port-resources
+root     12766 20663  0 03:59 ?        00:00:00 /isan/sbin/fcfwd
+root     12773 20663  0 03:59 ?        00:00:00 /isan/bin/npv
+root     12774 20663  0 03:59 ?        00:00:00 /isan/bin/epp
+root     12775 20663  0 03:59 ?        00:00:00 /isan/bin/port-channel
+root     12777 20663  0 03:59 ?        00:00:00 /isan/bin/port
+root     12782 20663  0 03:59 ?        00:00:00 /isan/bin/fcoe_mgr
+root     12785 20663  0 03:59 ?        00:00:00 /isan/bin/assoc_mgr
+root     12807     2  0 03:59 ?        00:00:00 [wdpunch_thread]
+root     13451 20664  0 03:59 ?        00:00:01 /lc/isan/bin/bloggerd
+root     13464 20664  0 03:59 ?        00:00:00 /lc/isan/bin/psshelper -s 398
+root     13465 20664  0 03:59 ?        00:00:00 /lc/isan/bin/psshelper -s 219
+root     13466 20664  0 03:59 ?        00:00:00 /lc/isan/bin/plog_lc
+root     13467 20664  0 03:59 ?        00:00:00 /lc/isan/bin/patch_installer
+root     13468 20664  0 03:59 ?        00:00:00 /lc/isan/bin/obfl_lc
+root     13469 20664  0 03:59 ?        00:00:00 /lc/isan/bin/mvsh
+root     13470 20664  0 03:59 ?        00:00:00 /lc/isan/bin/evmc
+root     13471 20664  0 03:59 ?        00:00:00 /lc/isan/bin/dt_helper
+root     13472 20664  0 03:59 ?        00:00:01 /lc/isan/bin/diagclient
+root     13473 20664  0 03:59 ?        00:00:18 /lc/isan/bin/crdcfg_server -N 1
+root     13474 20664  0 03:59 ?        00:00:00 /lc/isan/bin/capability
+root     13476 20664  0 03:59 ?        00:00:00 /lc/isan/bin/device_test
+root     13479 20664  0 03:59 ?        00:00:00 /lc/isan/bin/crdclient
+root     13482 20664  0 03:59 ?        00:00:04 /lc/isan/bin/dc3_sensor
+root     13483 20664  7 03:59 ?        00:15:29 /lc/isan/bin/tahusd
+root     14037     2  0 04:00 ?        00:00:00 [FC_XCVR_THREAD]
+root     14169 20664  0 04:00 ?        00:00:00 /lc/isan/bin/bfdc
+root     14170 20664  0 04:00 ?        00:00:03 /lc/isan/bin/fcpc
+root     14171 20664  0 04:00 ?        00:00:01 /lc/isan/bin/iftmc
+root     14173 20664  0 04:00 ?        00:00:00 /lc/isan/bin/pixmc
+root     14174 20664  0 04:00 ?        00:00:03 /lc/isan/bin/port_client
+root     14175 20664  8 04:00 ?        00:15:27 /lc/isan/bin/stats_client
+root     14176 20664  0 04:00 ?        00:00:00 /lc/isan/bin/vntagc
+root     14177 20664  0 04:00 ?        00:00:00 /lc/isan/bin/zonelc
+root     14178 20664  0 04:00 ?        00:00:00 /lc/isan/bin/mtm
+root     14181 20664  0 04:00 ?        00:00:01 /lc/isan/bin/ipfib
+root     14184 20664  0 04:00 ?        00:01:27 /lc/isan/bin/aclqos
+root     14185 20664  0 04:00 ?        00:00:00 /lc/isan/bin/ptplc
+root     14219 20664  0 04:01 ?        00:00:00 /lc/isan/bin/fcoelc
+root     14220 20664  0 04:01 ?        00:00:00 /lc/isan/bin/monitorc
+root     14221 20664  0 04:01 ?        00:00:01 /lc/isan/bin/nf
+root     14222 20664  0 04:01 ?        00:00:00 /lc/isan/bin/xbar_client
+root     14352     2  0 03:57 ?        00:00:00 [kloopd7]
+root     14355     2  0 03:57 ?        00:00:00 [kloopd8]
+root     14358     2  0 03:57 ?        00:00:00 [kloopd9]
+root     14414     2  0 04:01 ?        00:00:00 [kworker/1:2]
+root     14505     2  0 03:57 ?        00:00:00 [jbd2/sda3-8]
+root     14506     2  0 03:57 ?        00:00:00 [ext4-rsv-conver]
+root     14518     1  0 03:57 ?        00:00:00 sshd: /usr/sbin/sshd [listener] 
+root     14538     2  0 03:57 ?        00:00:00 [jbd2/sda7-8]
+root     14539     2  0 03:57 ?        00:00:00 [ext4-rsv-conver]
+root     14544     2  0 03:57 ?        00:00:00 [jbd2/sda8-8]
+root     14545     2  0 03:57 ?        00:00:00 [ext4-rsv-conver]
+root     14550     2  0 03:57 ?        00:00:00 [jbd2/sda9-8]
+root     14551     2  0 03:57 ?        00:00:00 [ext4-rsv-conver]
+root     14556     2  0 03:57 ?        00:00:00 [jbd2/sda10-8]
+root     14557     2  0 03:57 ?        00:00:00 [ext4-rsv-conver]
+bin      14714     1  0 03:57 ?        00:00:00 /sbin/portmap
+root     14840     2  0 03:57 ?        00:00:00 [lockd]
+root     14841     2  0 03:57 ?        00:00:00 [nfsd]
+root     14842     2  0 03:57 ?        00:00:00 [nfsd]
+root     14843     2  0 03:57 ?        00:00:00 [nfsd]
+root     14844     2  0 03:57 ?        00:00:00 [nfsd]
+root     14845     2  0 03:57 ?        00:00:00 [nfsd]
+root     14846     2  0 03:57 ?        00:00:00 [nfsd]
+root     14847     2  0 03:57 ?        00:00:00 [nfsd]
+root     14848     2  0 03:57 ?        00:00:00 [nfsd]
+root     14850     1  0 03:57 ?        00:00:00 /usr/sbin/rpc.mountd -p 32767 -f
+root     14852     1  0 03:57 ?        00:00:00 /usr/sbin/rpc.statd -p 32765
+root     17511     2  0 03:57 ?        00:00:00 [kloopd10]
+root     17512     2  0 03:57 ?        00:00:00 [ext4-rsv-conver]
+root     18935     1  0 03:57 ?        00:00:00 /usr/sbin/mcelog --daemon --no-s
+root     19559     2  0 03:58 ?        00:00:00 [kworker/7:2]
+root     19572     2  0 03:57 ?        00:00:00 [requiem_proc_ha]
+root     20458     2  0 06:52 ?        00:00:00 [kworker/u16:2]
+root     20605     1  0 03:57 ?        00:00:00 /bin/bash /isan/bin/libvirtd_mon
+root     20606     1  0 03:57 ?        00:00:00 /bin/sh /isan/bin/libvirtd.sh
+root     20623 20606  0 03:57 ?        00:00:00 /usr/sbin/libvirtd --pid-file /v
+root     20655 20605  0 03:57 ?        00:00:00 inotifywait -q -q -e modify /tmp
+root     20662     1  0 03:57 ?        00:00:00 /usr/sbin/crond
+root     20663     1  0 03:57 ?        00:00:03 /isan/sbin/sysmgr -V
+root     20664     1  0 03:57 ?        00:00:02 /isan/sbin/sysmgr -H
+root     20668     2  0 04:57 ?        00:00:00 [kworker/0:0]
+root     20819 20663  0 04:06 ?        00:00:00 /isan/bin/eth_port_sec
+root     20891 20663  0 04:06 ?        00:00:02 /isan/bin/lldp
+root     20894 20663  0 04:06 ?        00:00:00 /isan/bin/lacp
+root     20898 20663  0 04:06 ?        00:00:01 /isan/bin/udld
+root     20905 20663  0 04:06 ?        00:00:00 /isan/bin/tacacsd
+root     20907 20663  0 04:06 ?        00:00:00 /isan/bin/svi
+root     20932 20663  0 04:06 ?        00:00:00 /isan/bin/pvlan
+root     22843     1  0 04:06 ?        00:00:00 /ism/bin/ntpd64 -c /ism/etc/ntp.
+root     22853     1  0 04:06 ?        00:00:00 /ism/bin/ism.tftpd -6 -l -s -c /
+root     23203     2  0 05:05 ?        00:00:00 [kworker/u17:2]
+root     23225     2  0 07:02 ?        00:00:00 [kworker/u17:1]
+root     23571     1  0 04:07 ?        00:00:00 sshd: /usr/sbin/sshd -f /ism/etc
+root     23828     1  0 07:04 ttyS0    00:00:00 /sbin/getty --noclear --long-hos
+root     24455     2  0 03:57 ?        00:00:00 [mts_notif_updat]
+root     24518     2  0 03:57 ?        00:00:00 [mping-thread]
+root     24519     2  0 03:57 ?        00:00:00 [mping-thread]
+root     24764     2  0 03:57 ?        00:00:00 [cctrl_kthread]
+root     24931 25159  0 07:06 ?        00:00:00 /bin/bash /ism/bin/tscollect tsc
+admin    25159     1  0 04:07 ?        00:00:01 /ism/bin/ism_web64
+root     25305     2  0 03:57 ?        00:00:00 [redun_kthread]
+root     25812 20663  0 04:07 ?        00:00:02 /isan/bin/vntag_mgr
+root     25813 20663  0 04:07 ?        00:00:01 /isan/bin/satmgr
+root     25827     2  0 03:57 ?        00:00:00 [usd_mts_kthrea]
+root     25912     1  0 04:07 ?        00:00:00 nginx_f master process /tmp/ngin
+root     25922     1  0 04:07 ?        00:00:00 uwsgi -M --processes 1 --threads
+root     25933 25922  0 04:07 ?        00:00:00 uwsgi -M --processes 1 --threads
+svc-nxa+ 25935 25912  0 04:07 ?        00:00:00 nginx_f worker process
+root     26306     2  0 03:57 ?        00:00:00 [ls-notify-mts-]
+root     27450     2  0 07:07 ?        00:00:00 [kworker/3:0]
+root     27681 28338  0 07:07 ?        00:00:00 sleep 1800
+root     27938     1  0 04:07 ?        00:00:00 nginx_f master process /usr/sbin
+root     28214 27938  0 04:07 ?        00:00:00 nginx_f worker process
+root     28275     1  0 04:07 ?        00:00:00 /ism/bin/pmon -i -f /ism/etc/pmo
+root     28334 28275  0 04:07 ?        00:00:00 svc_sam_samcproxy --s proxy --x
+root     28335 28275  0 04:07 ?        00:00:00 svc_sam_samcstatsproxy --s stats
+root     28336 28275  0 04:07 ?        00:00:00 proxyserver
+root     28337 28275  0 04:07 ?        00:00:02 /bin/sh /ism/bin/api_explorer.sh
+root     28338 28275  0 04:07 ?        00:00:00 /bin/sh /ism/bin/cleanup-satmgr-
+root     28339 28275  0 04:07 ?        00:00:05 /opt/ismconnector/connector/sw/b
+root     28356     2  0 07:08 ?        00:00:00 [kworker/u16:1]
+root     28872 28337  0 04:09 ?        00:00:00 /ism/bin/api-explorer
+root     30862     2  0 07:10 ?        00:00:00 [kworker/1:0]
+root     31368 20664  0 03:58 ?        00:00:00 /lc/isan/bin/sdwrapd
+root     31370 20664  2 03:58 ?        00:04:10 /lc/isan/bin/pfmclnt
+root     31376 20663  0 03:58 ?        00:00:00 /isan/sbin/xinetd -syslog local7
+root     31377 20663  0 03:58 ?        00:00:00 /usr/sbin/in.tftpd -l -c -d /var
+root     31378 20663  0 03:58 ?        00:00:00 /isan/bin/sdwrapd
+root     31380 20663  0 03:58 ?        00:00:00 /isan/bin/fw_app
+root     31381 20663  0 03:58 ?        00:00:00 /isan/bin/dme_proxy
+root     31383 20663  0 03:58 ?        00:00:12 /isan/bin/pfm
+root     31417 20663  0 03:58 ?        00:00:00 /isan/bin/dme_bootup_proxy
+root     31418 20663  0 03:58 ?        00:00:59 /isan/bin/svc_ifc_eventmgr --x
+root     31419 20663  0 03:58 ?        00:00:00 /isan/bin/mts_telemetry_mgr
+root     31420 20663  0 03:58 ?        00:01:02 /isan/bin/svc_ifc_policyelem --x
+root     31485 20663  0 03:58 ?        00:00:01 /isan/sbin/syslogd -n -m 0 -r
+root     31492 20663  0 03:58 ?        00:00:01 /isan/bin/vshd
+root     31493 20663  0 03:58 ?        00:00:00 /isan/bin/template_manager
+root     31494 20663  0 03:58 ?        00:00:00 /isan/bin/tamnw
+root     31495 20663  0 03:58 ?        00:00:00 /isan/bin/routing-sw/smm -f /isa
+root     31496 20663  0 03:58 ?        00:00:00 /isan/bin/psshelper -s 219
+root     31497 20663  0 03:58 ?        00:00:01 /isan/bin/pixm_vl
+root     31498 20663  0 03:58 ?        00:00:00 /isan/bin/pixm_gl
+root     31499 20663  0 03:58 ?        00:01:04 /isan/bin/nginx -c /nginx/conf/s
+root     31500 20663  0 03:58 ?        00:00:00 /isan/bin/mmode
+root     31501 20663  0 03:58 ?        00:00:00 /isan/bin/lmgrd -l +/dev/null -z
+root     31502 20663  0 03:58 ?        00:00:00 /isan/bin/fs_daemon
+root     31503 20663  0 03:58 ?        00:00:00 /isan/bin/feature_mgr
+root     31504 20663  0 03:58 ?        00:00:00 /isan/bin/confcheck
+root     31505 20663  0 03:58 ?        00:00:00 /isan/bin/capability
+root     31506 20663  0 03:58 ?        00:00:04 /isan/bin/bloggerd
+root     31507 20663  0 03:58 ?        00:00:00 /isan/bin/psshelper -s 398
+root     31520 31494  0 03:58 ?        00:00:00 [tams_proc]
+root     31526 20663  0 03:58 ?        00:00:23 /isan/bin/routing-sw/clis -cli /
+root     31527 20663  0 03:58 ?        00:00:00 /isan/bin/licmgr
+root     31549 31501  0 03:58 ?        00:00:00 cisco -T localhost 10.1 3 -c /is
+root     31580 31520  0 03:58 ?        00:00:00 tamd_proc swtam1 2 0         -id
+root     31583 20663  0 03:58 ?        00:00:00 /isan/bin/xmlma
+root     31584 20663  0 03:58 ?        00:00:00 /isan/bin/vmm
+root     31585 20663  0 03:58 ?        00:00:00 /isan/bin/vdc_mgr
+root     31586 20663  0 03:58 ?        00:00:00 /isan/bin/usbhsd
+root     31587 20663  0 03:58 ?        00:00:00 /isan/bin/ttyd
+root     31588 20663  1 03:58 ?        00:02:45 /isan/bin/sysinfo
+root     31589 20663  0 03:58 ?        00:00:00 /isan/bin/snmpmib_proc
+root     31590 20663  0 03:58 ?        00:00:00 /isan/bin/sksd
+root     31592 20663  0 03:58 ?        00:00:00 /isan/bin/res_mgr
+root     31593 20663  0 03:58 ?        00:00:00 /isan/bin/plugin
+root     31594 20663  0 03:58 ?        00:00:00 /isan/bin/plog_sup
+root     31595 20663  0 03:58 ?        00:00:01 /isan/bin/patch_installer
+root     31596 20663  0 03:58 ?        00:00:00 /isan/bin/mvsh
+root     31597 20663  0 03:58 ?        00:00:00 /isan/bin/mts_mgr
+root     31598 20663  0 03:58 ?        00:00:00 /isan/bin/mping_server
+root     31599 20663  0 03:58 ?        00:00:01 /isan/bin/lcm
+root     31600 20663  0 03:58 ?        00:00:00 /isan/bin/kim
+root     31601 20663  0 03:58 ?        00:00:00 /isan/bin/kafka
+root     31602 20663  0 03:58 ?        00:00:00 /isan/bin/issu_helper
+root     31603 20663  0 03:58 ?        00:00:00 /isan/bin/evms
+root     31605 20663  0 03:58 ?        00:00:00 /isan/bin/epld_upgrade_stdby
+root     31606 20663  0 03:58 ?        00:00:04 /isan/bin/diagclient
+root     31607 20663  0 03:58 ?        00:00:01 /isan/bin/dhclient
+root     31608 20663  0 03:58 ?        00:00:00 /isan/bin/crdcfg_server -N 1
+root     31609 20663  0 03:58 ?        00:00:00 /isan/bin/core_daemon
+root     31610 20663  0 03:58 ?        00:00:00 /isan/bin/clk_mgr
+root     31611 20663  0 03:58 ?        00:00:00 /isan/bin/bios_daemon
+root     31612 20663  0 03:58 ?        00:00:00 /isan/bin/ascii_cfg_server
+root     31617 20663  0 03:58 ?        00:00:00 /isan/bin/obfl_sup
+root     31618 20663  0 03:58 ?        00:00:01 /isan/bin/aclmgr
+root     31633     1  0 03:58 ?        00:00:00 /sbin/klogd -2 -x -c 1
+root     31647 20663  0 03:58 ?        00:00:01 /isan/bin/routing-sw/urib
+root     31671 20663  0 03:58 ?        00:00:01 /isan/bin/routing-sw/l3vm
+root     31681 20663  0 03:58 ?        00:00:00 /isan/bin/evmc
+root     31691     2  0 03:58 ?        00:00:00 [kworker/6:1H]
+root     31692 20663  0 03:58 ?        00:00:11 /isan/bin/device_test
+root     31693 20663  0 03:58 ?        00:00:00 /isan/bin/xbm
+root     31718 20663  0 03:58 ?        00:00:00 /isan/bin/expl
+root     31719 20663  0 03:58 ?        00:00:00 /isan/bin/bootvar
+root     31720 20663  0 03:58 ?        00:00:00 /isan/bin/crdclient
+root     31721 20663  0 03:58 ?        00:00:08 /isan/bin/diagmgr
+root     31722 20663  0 03:58 ?        00:00:01 /isan/bin/ifmgr
+root     31776 20663  0 03:58 ?        00:00:00 /isan/bin/routing-sw/npacl
+root     31778 20663  0 03:58 ?        00:00:00 /isan/bin/stats_client
+root     31828 20663  0 03:58 ?        00:00:17 /isan/bin/routing-sw/am
+root     31829 20663  0 03:58 ?        00:00:00 /isan/bin/routing-sw/u6rib
+root     31844     1  0 03:58 ?        00:00:00 /usr/bin/incrond
+root     31851 20663  0 03:58 ?        00:00:05 /isan/bin/routing-sw/arp
+root     31852 20663  0 03:58 ?        00:00:01 /isan/bin/routing-sw/icmpv6
+root     31858 20663  0 03:58 ?        00:00:08 /isan/bin/routing-sw/pm /isan/et
+root     31885 20663  0 03:58 ?        00:00:15 /isan/bin/routing-sw/netstack /i
+root     31922 20663  0 03:58 ?        00:00:00 /isan/bin/cdpd
+root     31923 20663  0 03:58 ?        00:00:02 /isan/bin/cfs
+root     31924 20663  0 03:58 ?        00:00:00 /isan/bin/routing-sw/netstack_du
+root     31925 20663  0 03:58 ?        00:00:00 /isan/bin/routing-sw/netstack_du
+root     31926 20663  0 03:58 ?        00:00:00 /isan/bin/otm
+root     31927 20663  0 03:58 ?        00:00:00 /isan/bin/routing-sw/netstack_du
+root     31929 20663  0 03:58 ?        00:00:00 /isan/bin/routing-sw/dcos-xinetd

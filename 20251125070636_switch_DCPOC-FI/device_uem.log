@@ -1,0 +1,3 @@
+2025-11-25T04:09:03.871996Z	info	potomac/blob/master/utils/utils.go#L77	Running under namespace restrictions
+2025-11-25T04:09:03.872100Z	info	potomac/blob/master/uemListener/uemListener.go#L806	Starting UEM listener @:8001
+2025-11-25T04:09:03.872315Z	info	potomac/blob/master/utils/utils.go#L77	Running under namespace restrictions

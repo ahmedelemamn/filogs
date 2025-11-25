@@ -1,0 +1,619 @@
+2025-11-25T04:09:03.871378Z	info	bulldozer/blob/master/nxfirest/nxfirest.go#L739	req:Get Request URL is:http://127.0.0.1:8080/api_local/node/class/ethpmFcot.json 
+
+2025-11-25T04:09:03.887247Z	info	dolphin/blob/master/ina/equipmentPoller.go#L813	len of retrieved list is 36
+2025-11-25T04:09:03.888369Z	info	dolphin/blob/master/ina/equipmentPoller.go#L893	Replay in progress,skipping poll
+2025-11-25T04:10:33.889078Z	info	bulldozer/blob/master/nxfirest/nxfirest.go#L739	req:Get Request URL is:http://127.0.0.1:8080/api_local/node/class/ethpmFcot.json 
+
+2025-11-25T04:10:33.896593Z	info	dolphin/blob/master/ina/equipmentPoller.go#L813	len of retrieved list is 36
+2025-11-25T04:10:33.904399Z	info	dolphin/blob/master/ina/equipmentPoller.go#L918	Testing connection..0
+2025-11-25T04:10:33.954754Z	info	dolphin/blob/master/ina/equipmentPoller.go#L941	Detected cloud connection failure..
+2025-11-25T04:12:04.155432Z	info	bulldozer/blob/master/nxfirest/nxfirest.go#L739	req:Get Request URL is:http://127.0.0.1:8080/api_local/node/class/ethpmFcot.json 
+
+2025-11-25T04:12:04.162935Z	info	dolphin/blob/master/ina/equipmentPoller.go#L813	len of retrieved list is 36
+2025-11-25T04:12:04.164623Z	info	dolphin/blob/master/ina/equipmentPoller.go#L918	Testing connection..1
+2025-11-25T04:12:04.214982Z	info	dolphin/blob/master/ina/equipmentPoller.go#L941	Detected cloud connection failure..
+2025-11-25T04:13:34.215198Z	info	bulldozer/blob/master/nxfirest/nxfirest.go#L739	req:Get Request URL is:http://127.0.0.1:8080/api_local/node/class/ethpmFcot.json 
+
+2025-11-25T04:13:34.222532Z	info	dolphin/blob/master/ina/equipmentPoller.go#L813	len of retrieved list is 36
+2025-11-25T04:13:34.224312Z	info	dolphin/blob/master/ina/equipmentPoller.go#L918	Testing connection..2
+2025-11-25T04:13:34.274704Z	info	dolphin/blob/master/ina/equipmentPoller.go#L941	Detected cloud connection failure..
+2025-11-25T04:15:04.275150Z	info	bulldozer/blob/master/nxfirest/nxfirest.go#L739	req:Get Request URL is:http://127.0.0.1:8080/api_local/node/class/ethpmFcot.json 
+
+2025-11-25T04:15:04.282684Z	info	dolphin/blob/master/ina/equipmentPoller.go#L813	len of retrieved list is 36
+2025-11-25T04:15:04.284941Z	info	dolphin/blob/master/ina/equipmentPoller.go#L918	Testing connection..3
+2025-11-25T04:15:04.335295Z	info	dolphin/blob/master/ina/equipmentPoller.go#L941	Detected cloud connection failure..
+2025-11-25T04:16:34.335518Z	info	bulldozer/blob/master/nxfirest/nxfirest.go#L739	req:Get Request URL is:http://127.0.0.1:8080/api_local/node/class/ethpmFcot.json 
+
+2025-11-25T04:16:34.343541Z	info	dolphin/blob/master/ina/equipmentPoller.go#L813	len of retrieved list is 36
+2025-11-25T04:16:34.345425Z	info	dolphin/blob/master/ina/equipmentPoller.go#L918	Testing connection..4
+2025-11-25T04:16:34.395868Z	info	dolphin/blob/master/ina/equipmentPoller.go#L941	Detected cloud connection failure..
+2025-11-25T04:18:04.396657Z	info	bulldozer/blob/master/nxfirest/nxfirest.go#L739	req:Get Request URL is:http://127.0.0.1:8080/api_local/node/class/ethpmFcot.json 
+
+2025-11-25T04:18:04.407023Z	info	dolphin/blob/master/ina/equipmentPoller.go#L813	len of retrieved list is 36
+2025-11-25T04:18:04.408906Z	info	dolphin/blob/master/ina/equipmentPoller.go#L918	Testing connection..5
+2025-11-25T04:18:04.459281Z	info	dolphin/blob/master/ina/equipmentPoller.go#L941	Detected cloud connection failure..
+2025-11-25T04:19:34.459802Z	info	bulldozer/blob/master/nxfirest/nxfirest.go#L739	req:Get Request URL is:http://127.0.0.1:8080/api_local/node/class/ethpmFcot.json 
+
+2025-11-25T04:19:34.467267Z	info	dolphin/blob/master/ina/equipmentPoller.go#L813	len of retrieved list is 36
+2025-11-25T04:19:34.469017Z	info	dolphin/blob/master/ina/equipmentPoller.go#L918	Testing connection..6
+2025-11-25T04:19:34.519434Z	info	dolphin/blob/master/ina/equipmentPoller.go#L941	Detected cloud connection failure..
+2025-11-25T04:21:04.519947Z	info	bulldozer/blob/master/nxfirest/nxfirest.go#L739	req:Get Request URL is:http://127.0.0.1:8080/api_local/node/class/ethpmFcot.json 
+
+2025-11-25T04:21:04.527347Z	info	dolphin/blob/master/ina/equipmentPoller.go#L813	len of retrieved list is 36
+2025-11-25T04:21:04.529276Z	info	dolphin/blob/master/ina/equipmentPoller.go#L918	Testing connection..7
+2025-11-25T04:21:04.579565Z	info	dolphin/blob/master/ina/equipmentPoller.go#L941	Detected cloud connection failure..
+2025-11-25T04:22:34.580090Z	info	bulldozer/blob/master/nxfirest/nxfirest.go#L739	req:Get Request URL is:http://127.0.0.1:8080/api_local/node/class/ethpmFcot.json 
+
+2025-11-25T04:22:34.589904Z	info	dolphin/blob/master/ina/equipmentPoller.go#L813	len of retrieved list is 36
+2025-11-25T04:22:34.591865Z	info	dolphin/blob/master/ina/equipmentPoller.go#L918	Testing connection..8
+2025-11-25T04:22:34.642191Z	info	dolphin/blob/master/ina/equipmentPoller.go#L941	Detected cloud connection failure..
+2025-11-25T04:24:04.643797Z	info	bulldozer/blob/master/nxfirest/nxfirest.go#L739	req:Get Request URL is:http://127.0.0.1:8080/api_local/node/class/ethpmFcot.json 
+
+2025-11-25T04:24:04.651153Z	info	dolphin/blob/master/ina/equipmentPoller.go#L813	len of retrieved list is 36
+2025-11-25T04:24:04.652875Z	info	dolphin/blob/master/ina/equipmentPoller.go#L918	Testing connection..9
+2025-11-25T04:24:04.703251Z	info	dolphin/blob/master/ina/equipmentPoller.go#L941	Detected cloud connection failure..
+2025-11-25T04:25:34.703438Z	info	bulldozer/blob/master/nxfirest/nxfirest.go#L739	req:Get Request URL is:http://127.0.0.1:8080/api_local/node/class/ethpmFcot.json 
+
+2025-11-25T04:25:34.710729Z	info	dolphin/blob/master/ina/equipmentPoller.go#L813	len of retrieved list is 36
+2025-11-25T04:25:34.712357Z	info	dolphin/blob/master/ina/equipmentPoller.go#L918	Testing connection..10
+2025-11-25T04:25:34.762728Z	info	dolphin/blob/master/ina/equipmentPoller.go#L941	Detected cloud connection failure..
+2025-11-25T04:27:04.762946Z	info	bulldozer/blob/master/nxfirest/nxfirest.go#L739	req:Get Request URL is:http://127.0.0.1:8080/api_local/node/class/ethpmFcot.json 
+
+2025-11-25T04:27:04.770686Z	info	dolphin/blob/master/ina/equipmentPoller.go#L813	len of retrieved list is 36
+2025-11-25T04:27:04.772710Z	info	dolphin/blob/master/ina/equipmentPoller.go#L918	Testing connection..11
+2025-11-25T04:27:04.823091Z	info	dolphin/blob/master/ina/equipmentPoller.go#L941	Detected cloud connection failure..
+2025-11-25T04:28:34.823917Z	info	bulldozer/blob/master/nxfirest/nxfirest.go#L739	req:Get Request URL is:http://127.0.0.1:8080/api_local/node/class/ethpmFcot.json 
+
+2025-11-25T04:28:34.831759Z	info	dolphin/blob/master/ina/equipmentPoller.go#L813	len of retrieved list is 36
+2025-11-25T04:28:34.833476Z	info	dolphin/blob/master/ina/equipmentPoller.go#L918	Testing connection..12
+2025-11-25T04:28:34.883859Z	info	dolphin/blob/master/ina/equipmentPoller.go#L941	Detected cloud connection failure..
+2025-11-25T04:30:04.887223Z	info	bulldozer/blob/master/nxfirest/nxfirest.go#L739	req:Get Request URL is:http://127.0.0.1:8080/api_local/node/class/ethpmFcot.json 
+
+2025-11-25T04:30:04.894807Z	info	dolphin/blob/master/ina/equipmentPoller.go#L813	len of retrieved list is 36
+2025-11-25T04:30:04.896498Z	info	dolphin/blob/master/ina/equipmentPoller.go#L918	Testing connection..13
+2025-11-25T04:30:04.946880Z	info	dolphin/blob/master/ina/equipmentPoller.go#L941	Detected cloud connection failure..
+2025-11-25T04:31:34.950010Z	info	bulldozer/blob/master/nxfirest/nxfirest.go#L739	req:Get Request URL is:http://127.0.0.1:8080/api_local/node/class/ethpmFcot.json 
+
+2025-11-25T04:31:34.957626Z	info	dolphin/blob/master/ina/equipmentPoller.go#L813	len of retrieved list is 36
+2025-11-25T04:31:34.959438Z	info	dolphin/blob/master/ina/equipmentPoller.go#L918	Testing connection..14
+2025-11-25T04:31:35.009833Z	info	dolphin/blob/master/ina/equipmentPoller.go#L941	Detected cloud connection failure..
+2025-11-25T04:33:05.013151Z	info	bulldozer/blob/master/nxfirest/nxfirest.go#L739	req:Get Request URL is:http://127.0.0.1:8080/api_local/node/class/ethpmFcot.json 
+
+2025-11-25T04:33:05.020558Z	info	dolphin/blob/master/ina/equipmentPoller.go#L813	len of retrieved list is 36
+2025-11-25T04:33:05.022338Z	info	dolphin/blob/master/ina/equipmentPoller.go#L918	Testing connection..15
+2025-11-25T04:33:05.072711Z	info	dolphin/blob/master/ina/equipmentPoller.go#L941	Detected cloud connection failure..
+2025-11-25T04:34:35.073058Z	info	bulldozer/blob/master/nxfirest/nxfirest.go#L739	req:Get Request URL is:http://127.0.0.1:8080/api_local/node/class/ethpmFcot.json 
+
+2025-11-25T04:34:35.080520Z	info	dolphin/blob/master/ina/equipmentPoller.go#L813	len of retrieved list is 36
+2025-11-25T04:34:35.082288Z	info	dolphin/blob/master/ina/equipmentPoller.go#L918	Testing connection..16
+2025-11-25T04:34:35.132516Z	info	dolphin/blob/master/ina/equipmentPoller.go#L941	Detected cloud connection failure..
+2025-11-25T04:36:05.132660Z	info	bulldozer/blob/master/nxfirest/nxfirest.go#L739	req:Get Request URL is:http://127.0.0.1:8080/api_local/node/class/ethpmFcot.json 
+
+2025-11-25T04:36:05.140154Z	info	dolphin/blob/master/ina/equipmentPoller.go#L813	len of retrieved list is 36
+2025-11-25T04:36:05.141929Z	info	dolphin/blob/master/ina/equipmentPoller.go#L918	Testing connection..17
+2025-11-25T04:36:05.192303Z	info	dolphin/blob/master/ina/equipmentPoller.go#L941	Detected cloud connection failure..
+2025-11-25T04:37:35.197014Z	info	bulldozer/blob/master/nxfirest/nxfirest.go#L739	req:Get Request URL is:http://127.0.0.1:8080/api_local/node/class/ethpmFcot.json 
+
+2025-11-25T04:37:35.204677Z	info	dolphin/blob/master/ina/equipmentPoller.go#L813	len of retrieved list is 36
+2025-11-25T04:37:35.206394Z	info	dolphin/blob/master/ina/equipmentPoller.go#L918	Testing connection..18
+2025-11-25T04:37:35.256713Z	info	dolphin/blob/master/ina/equipmentPoller.go#L941	Detected cloud connection failure..
+2025-11-25T04:39:05.257413Z	info	bulldozer/blob/master/nxfirest/nxfirest.go#L739	req:Get Request URL is:http://127.0.0.1:8080/api_local/node/class/ethpmFcot.json 
+
+2025-11-25T04:39:05.264751Z	info	dolphin/blob/master/ina/equipmentPoller.go#L813	len of retrieved list is 36
+2025-11-25T04:39:05.266580Z	info	dolphin/blob/master/ina/equipmentPoller.go#L918	Testing connection..19
+2025-11-25T04:39:05.316794Z	info	dolphin/blob/master/ina/equipmentPoller.go#L941	Detected cloud connection failure..
+2025-11-25T04:40:35.317504Z	info	bulldozer/blob/master/nxfirest/nxfirest.go#L739	req:Get Request URL is:http://127.0.0.1:8080/api_local/node/class/ethpmFcot.json 
+
+2025-11-25T04:40:35.325056Z	info	dolphin/blob/master/ina/equipmentPoller.go#L813	len of retrieved list is 36
+2025-11-25T04:40:35.326737Z	info	dolphin/blob/master/ina/equipmentPoller.go#L918	Testing connection..20
+2025-11-25T04:40:35.377115Z	info	dolphin/blob/master/ina/equipmentPoller.go#L941	Detected cloud connection failure..
+2025-11-25T04:42:05.377501Z	info	bulldozer/blob/master/nxfirest/nxfirest.go#L739	req:Get Request URL is:http://127.0.0.1:8080/api_local/node/class/ethpmFcot.json 
+
+2025-11-25T04:42:05.384943Z	info	dolphin/blob/master/ina/equipmentPoller.go#L813	len of retrieved list is 36
+2025-11-25T04:42:05.386681Z	info	dolphin/blob/master/ina/equipmentPoller.go#L918	Testing connection..21
+2025-11-25T04:42:05.437053Z	info	dolphin/blob/master/ina/equipmentPoller.go#L941	Detected cloud connection failure..
+2025-11-25T04:43:35.438659Z	info	bulldozer/blob/master/nxfirest/nxfirest.go#L739	req:Get Request URL is:http://127.0.0.1:8080/api_local/node/class/ethpmFcot.json 
+
+2025-11-25T04:43:35.446209Z	info	dolphin/blob/master/ina/equipmentPoller.go#L813	len of retrieved list is 36
+2025-11-25T04:43:35.447964Z	info	dolphin/blob/master/ina/equipmentPoller.go#L918	Testing connection..22
+2025-11-25T04:43:35.498346Z	info	dolphin/blob/master/ina/equipmentPoller.go#L941	Detected cloud connection failure..
+2025-11-25T04:45:05.501527Z	info	bulldozer/blob/master/nxfirest/nxfirest.go#L739	req:Get Request URL is:http://127.0.0.1:8080/api_local/node/class/ethpmFcot.json 
+
+2025-11-25T04:45:05.508878Z	info	dolphin/blob/master/ina/equipmentPoller.go#L813	len of retrieved list is 36
+2025-11-25T04:45:05.510722Z	info	dolphin/blob/master/ina/equipmentPoller.go#L918	Testing connection..23
+2025-11-25T04:45:05.561097Z	info	dolphin/blob/master/ina/equipmentPoller.go#L941	Detected cloud connection failure..
+2025-11-25T04:46:35.561252Z	info	bulldozer/blob/master/nxfirest/nxfirest.go#L739	req:Get Request URL is:http://127.0.0.1:8080/api_local/node/class/ethpmFcot.json 
+
+2025-11-25T04:46:35.568770Z	info	dolphin/blob/master/ina/equipmentPoller.go#L813	len of retrieved list is 36
+2025-11-25T04:46:35.570503Z	info	dolphin/blob/master/ina/equipmentPoller.go#L918	Testing connection..24
+2025-11-25T04:46:35.620877Z	info	dolphin/blob/master/ina/equipmentPoller.go#L941	Detected cloud connection failure..
+2025-11-25T04:48:05.621198Z	info	bulldozer/blob/master/nxfirest/nxfirest.go#L739	req:Get Request URL is:http://127.0.0.1:8080/api_local/node/class/ethpmFcot.json 
+
+2025-11-25T04:48:05.628831Z	info	dolphin/blob/master/ina/equipmentPoller.go#L813	len of retrieved list is 36
+2025-11-25T04:48:05.630751Z	info	dolphin/blob/master/ina/equipmentPoller.go#L918	Testing connection..25
+2025-11-25T04:48:05.681121Z	info	dolphin/blob/master/ina/equipmentPoller.go#L941	Detected cloud connection failure..
+2025-11-25T04:49:35.684228Z	info	bulldozer/blob/master/nxfirest/nxfirest.go#L739	req:Get Request URL is:http://127.0.0.1:8080/api_local/node/class/ethpmFcot.json 
+
+2025-11-25T04:49:35.691828Z	info	dolphin/blob/master/ina/equipmentPoller.go#L813	len of retrieved list is 36
+2025-11-25T04:49:35.693570Z	info	dolphin/blob/master/ina/equipmentPoller.go#L918	Testing connection..26
+2025-11-25T04:49:35.743942Z	info	dolphin/blob/master/ina/equipmentPoller.go#L941	Detected cloud connection failure..
+2025-11-25T04:51:05.744545Z	info	bulldozer/blob/master/nxfirest/nxfirest.go#L739	req:Get Request URL is:http://127.0.0.1:8080/api_local/node/class/ethpmFcot.json 
+
+2025-11-25T04:51:05.752087Z	info	dolphin/blob/master/ina/equipmentPoller.go#L813	len of retrieved list is 36
+2025-11-25T04:51:05.753965Z	info	dolphin/blob/master/ina/equipmentPoller.go#L918	Testing connection..27
+2025-11-25T04:51:05.804350Z	info	dolphin/blob/master/ina/equipmentPoller.go#L941	Detected cloud connection failure..
+2025-11-25T04:52:35.804600Z	info	bulldozer/blob/master/nxfirest/nxfirest.go#L739	req:Get Request URL is:http://127.0.0.1:8080/api_local/node/class/ethpmFcot.json 
+
+2025-11-25T04:52:35.812050Z	info	dolphin/blob/master/ina/equipmentPoller.go#L813	len of retrieved list is 36
+2025-11-25T04:52:35.813750Z	info	dolphin/blob/master/ina/equipmentPoller.go#L918	Testing connection..28
+2025-11-25T04:52:35.864124Z	info	dolphin/blob/master/ina/equipmentPoller.go#L941	Detected cloud connection failure..
+2025-11-25T04:54:05.868009Z	info	bulldozer/blob/master/nxfirest/nxfirest.go#L739	req:Get Request URL is:http://127.0.0.1:8080/api_local/node/class/ethpmFcot.json 
+
+2025-11-25T04:54:05.875487Z	info	dolphin/blob/master/ina/equipmentPoller.go#L813	len of retrieved list is 36
+2025-11-25T04:54:05.877307Z	info	dolphin/blob/master/ina/equipmentPoller.go#L918	Testing connection..29
+2025-11-25T04:54:05.927667Z	info	dolphin/blob/master/ina/equipmentPoller.go#L941	Detected cloud connection failure..
+2025-11-25T04:55:35.929101Z	info	bulldozer/blob/master/nxfirest/nxfirest.go#L739	req:Get Request URL is:http://127.0.0.1:8080/api_local/node/class/ethpmFcot.json 
+
+2025-11-25T04:55:35.936626Z	info	dolphin/blob/master/ina/equipmentPoller.go#L813	len of retrieved list is 36
+2025-11-25T04:55:35.938303Z	info	dolphin/blob/master/ina/equipmentPoller.go#L918	Testing connection..30
+2025-11-25T04:55:35.988675Z	info	dolphin/blob/master/ina/equipmentPoller.go#L941	Detected cloud connection failure..
+2025-11-25T04:57:05.996004Z	info	bulldozer/blob/master/nxfirest/nxfirest.go#L739	req:Get Request URL is:http://127.0.0.1:8080/api_local/node/class/ethpmFcot.json 
+
+2025-11-25T04:57:06.003425Z	info	dolphin/blob/master/ina/equipmentPoller.go#L813	len of retrieved list is 36
+2025-11-25T04:57:06.005240Z	info	dolphin/blob/master/ina/equipmentPoller.go#L918	Testing connection..31
+2025-11-25T04:57:06.055703Z	info	dolphin/blob/master/ina/equipmentPoller.go#L941	Detected cloud connection failure..
+2025-11-25T04:58:36.056151Z	info	bulldozer/blob/master/nxfirest/nxfirest.go#L739	req:Get Request URL is:http://127.0.0.1:8080/api_local/node/class/ethpmFcot.json 
+
+2025-11-25T04:58:36.063345Z	info	dolphin/blob/master/ina/equipmentPoller.go#L813	len of retrieved list is 36
+2025-11-25T04:58:36.065058Z	info	dolphin/blob/master/ina/equipmentPoller.go#L918	Testing connection..32
+2025-11-25T04:58:36.115427Z	info	dolphin/blob/master/ina/equipmentPoller.go#L941	Detected cloud connection failure..
+2025-11-25T05:00:06.118063Z	info	bulldozer/blob/master/nxfirest/nxfirest.go#L739	req:Get Request URL is:http://127.0.0.1:8080/api_local/node/class/ethpmFcot.json 
+
+2025-11-25T05:00:06.125537Z	info	dolphin/blob/master/ina/equipmentPoller.go#L813	len of retrieved list is 36
+2025-11-25T05:00:06.127335Z	info	dolphin/blob/master/ina/equipmentPoller.go#L918	Testing connection..33
+2025-11-25T05:00:06.177726Z	info	dolphin/blob/master/ina/equipmentPoller.go#L941	Detected cloud connection failure..
+2025-11-25T05:01:36.185554Z	info	bulldozer/blob/master/nxfirest/nxfirest.go#L739	req:Get Request URL is:http://127.0.0.1:8080/api_local/node/class/ethpmFcot.json 
+
+2025-11-25T05:01:36.192808Z	info	dolphin/blob/master/ina/equipmentPoller.go#L813	len of retrieved list is 36
+2025-11-25T05:01:36.194532Z	info	dolphin/blob/master/ina/equipmentPoller.go#L918	Testing connection..34
+2025-11-25T05:01:36.244902Z	info	dolphin/blob/master/ina/equipmentPoller.go#L941	Detected cloud connection failure..
+2025-11-25T05:03:06.247622Z	info	bulldozer/blob/master/nxfirest/nxfirest.go#L739	req:Get Request URL is:http://127.0.0.1:8080/api_local/node/class/ethpmFcot.json 
+
+2025-11-25T05:03:06.255004Z	info	dolphin/blob/master/ina/equipmentPoller.go#L813	len of retrieved list is 36
+2025-11-25T05:03:06.256717Z	info	dolphin/blob/master/ina/equipmentPoller.go#L918	Testing connection..35
+2025-11-25T05:03:06.307085Z	info	dolphin/blob/master/ina/equipmentPoller.go#L941	Detected cloud connection failure..
+2025-11-25T05:04:36.307296Z	info	bulldozer/blob/master/nxfirest/nxfirest.go#L739	req:Get Request URL is:http://127.0.0.1:8080/api_local/node/class/ethpmFcot.json 
+
+2025-11-25T05:04:36.314585Z	info	dolphin/blob/master/ina/equipmentPoller.go#L813	len of retrieved list is 36
+2025-11-25T05:04:36.316236Z	info	dolphin/blob/master/ina/equipmentPoller.go#L918	Testing connection..36
+2025-11-25T05:04:36.366407Z	info	dolphin/blob/master/ina/equipmentPoller.go#L941	Detected cloud connection failure..
+2025-11-25T05:06:06.373175Z	info	bulldozer/blob/master/nxfirest/nxfirest.go#L739	req:Get Request URL is:http://127.0.0.1:8080/api_local/node/class/ethpmFcot.json 
+
+2025-11-25T05:06:06.380551Z	info	dolphin/blob/master/ina/equipmentPoller.go#L813	len of retrieved list is 36
+2025-11-25T05:06:06.382264Z	info	dolphin/blob/master/ina/equipmentPoller.go#L918	Testing connection..37
+2025-11-25T05:06:06.432647Z	info	dolphin/blob/master/ina/equipmentPoller.go#L941	Detected cloud connection failure..
+2025-11-25T05:07:36.433000Z	info	bulldozer/blob/master/nxfirest/nxfirest.go#L739	req:Get Request URL is:http://127.0.0.1:8080/api_local/node/class/ethpmFcot.json 
+
+2025-11-25T05:07:36.440366Z	info	dolphin/blob/master/ina/equipmentPoller.go#L813	len of retrieved list is 36
+2025-11-25T05:07:36.442046Z	info	dolphin/blob/master/ina/equipmentPoller.go#L918	Testing connection..38
+2025-11-25T05:07:36.492450Z	info	dolphin/blob/master/ina/equipmentPoller.go#L941	Detected cloud connection failure..
+2025-11-25T05:09:06.498295Z	info	bulldozer/blob/master/nxfirest/nxfirest.go#L739	req:Get Request URL is:http://127.0.0.1:8080/api_local/node/class/ethpmFcot.json 
+
+2025-11-25T05:09:06.506019Z	info	dolphin/blob/master/ina/equipmentPoller.go#L813	len of retrieved list is 36
+2025-11-25T05:09:06.507843Z	info	dolphin/blob/master/ina/equipmentPoller.go#L918	Testing connection..39
+2025-11-25T05:09:06.558204Z	info	dolphin/blob/master/ina/equipmentPoller.go#L941	Detected cloud connection failure..
+2025-11-25T05:10:36.558956Z	info	bulldozer/blob/master/nxfirest/nxfirest.go#L739	req:Get Request URL is:http://127.0.0.1:8080/api_local/node/class/ethpmFcot.json 
+
+2025-11-25T05:10:36.566371Z	info	dolphin/blob/master/ina/equipmentPoller.go#L813	len of retrieved list is 36
+2025-11-25T05:10:36.568092Z	info	dolphin/blob/master/ina/equipmentPoller.go#L918	Testing connection..40
+2025-11-25T05:10:36.618487Z	info	dolphin/blob/master/ina/equipmentPoller.go#L941	Detected cloud connection failure..
+2025-11-25T05:12:06.621569Z	info	bulldozer/blob/master/nxfirest/nxfirest.go#L739	req:Get Request URL is:http://127.0.0.1:8080/api_local/node/class/ethpmFcot.json 
+
+2025-11-25T05:12:06.628980Z	info	dolphin/blob/master/ina/equipmentPoller.go#L813	len of retrieved list is 36
+2025-11-25T05:12:06.630688Z	info	dolphin/blob/master/ina/equipmentPoller.go#L918	Testing connection..41
+2025-11-25T05:12:06.680869Z	info	dolphin/blob/master/ina/equipmentPoller.go#L941	Detected cloud connection failure..
+2025-11-25T05:13:36.682927Z	info	bulldozer/blob/master/nxfirest/nxfirest.go#L739	req:Get Request URL is:http://127.0.0.1:8080/api_local/node/class/ethpmFcot.json 
+
+2025-11-25T05:13:36.690485Z	info	dolphin/blob/master/ina/equipmentPoller.go#L813	len of retrieved list is 36
+2025-11-25T05:13:36.692150Z	info	dolphin/blob/master/ina/equipmentPoller.go#L918	Testing connection..42
+2025-11-25T05:13:36.742542Z	info	dolphin/blob/master/ina/equipmentPoller.go#L941	Detected cloud connection failure..
+2025-11-25T05:15:06.742776Z	info	bulldozer/blob/master/nxfirest/nxfirest.go#L739	req:Get Request URL is:http://127.0.0.1:8080/api_local/node/class/ethpmFcot.json 
+
+2025-11-25T05:15:06.750150Z	info	dolphin/blob/master/ina/equipmentPoller.go#L813	len of retrieved list is 36
+2025-11-25T05:15:06.752047Z	info	dolphin/blob/master/ina/equipmentPoller.go#L918	Testing connection..43
+2025-11-25T05:15:06.802419Z	info	dolphin/blob/master/ina/equipmentPoller.go#L941	Detected cloud connection failure..
+2025-11-25T05:16:36.802924Z	info	bulldozer/blob/master/nxfirest/nxfirest.go#L739	req:Get Request URL is:http://127.0.0.1:8080/api_local/node/class/ethpmFcot.json 
+
+2025-11-25T05:16:36.810347Z	info	dolphin/blob/master/ina/equipmentPoller.go#L813	len of retrieved list is 36
+2025-11-25T05:16:36.811978Z	info	dolphin/blob/master/ina/equipmentPoller.go#L918	Testing connection..44
+2025-11-25T05:16:36.862355Z	info	dolphin/blob/master/ina/equipmentPoller.go#L941	Detected cloud connection failure..
+2025-11-25T05:18:06.866329Z	info	bulldozer/blob/master/nxfirest/nxfirest.go#L739	req:Get Request URL is:http://127.0.0.1:8080/api_local/node/class/ethpmFcot.json 
+
+2025-11-25T05:18:06.873711Z	info	dolphin/blob/master/ina/equipmentPoller.go#L813	len of retrieved list is 36
+2025-11-25T05:18:06.875436Z	info	dolphin/blob/master/ina/equipmentPoller.go#L918	Testing connection..45
+2025-11-25T05:18:06.925811Z	info	dolphin/blob/master/ina/equipmentPoller.go#L941	Detected cloud connection failure..
+2025-11-25T05:19:36.926652Z	info	bulldozer/blob/master/nxfirest/nxfirest.go#L739	req:Get Request URL is:http://127.0.0.1:8080/api_local/node/class/ethpmFcot.json 
+
+2025-11-25T05:19:36.934090Z	info	dolphin/blob/master/ina/equipmentPoller.go#L813	len of retrieved list is 36
+2025-11-25T05:19:36.935863Z	info	dolphin/blob/master/ina/equipmentPoller.go#L918	Testing connection..46
+2025-11-25T05:19:36.986244Z	info	dolphin/blob/master/ina/equipmentPoller.go#L941	Detected cloud connection failure..
+2025-11-25T05:21:06.986937Z	info	bulldozer/blob/master/nxfirest/nxfirest.go#L739	req:Get Request URL is:http://127.0.0.1:8080/api_local/node/class/ethpmFcot.json 
+
+2025-11-25T05:21:06.997429Z	info	dolphin/blob/master/ina/equipmentPoller.go#L813	len of retrieved list is 36
+2025-11-25T05:21:06.999271Z	info	dolphin/blob/master/ina/equipmentPoller.go#L918	Testing connection..47
+2025-11-25T05:21:07.049441Z	info	dolphin/blob/master/ina/equipmentPoller.go#L941	Detected cloud connection failure..
+2025-11-25T05:22:37.050034Z	info	bulldozer/blob/master/nxfirest/nxfirest.go#L739	req:Get Request URL is:http://127.0.0.1:8080/api_local/node/class/ethpmFcot.json 
+
+2025-11-25T05:22:37.057620Z	info	dolphin/blob/master/ina/equipmentPoller.go#L813	len of retrieved list is 36
+2025-11-25T05:22:37.059358Z	info	dolphin/blob/master/ina/equipmentPoller.go#L918	Testing connection..48
+2025-11-25T05:22:37.109735Z	info	dolphin/blob/master/ina/equipmentPoller.go#L941	Detected cloud connection failure..
+2025-11-25T05:24:07.109967Z	info	bulldozer/blob/master/nxfirest/nxfirest.go#L739	req:Get Request URL is:http://127.0.0.1:8080/api_local/node/class/ethpmFcot.json 
+
+2025-11-25T05:24:07.117371Z	info	dolphin/blob/master/ina/equipmentPoller.go#L813	len of retrieved list is 36
+2025-11-25T05:24:07.119149Z	info	dolphin/blob/master/ina/equipmentPoller.go#L918	Testing connection..49
+2025-11-25T05:24:07.169530Z	info	dolphin/blob/master/ina/equipmentPoller.go#L941	Detected cloud connection failure..
+2025-11-25T05:25:37.177067Z	info	bulldozer/blob/master/nxfirest/nxfirest.go#L739	req:Get Request URL is:http://127.0.0.1:8080/api_local/node/class/ethpmFcot.json 
+
+2025-11-25T05:25:37.184536Z	info	dolphin/blob/master/ina/equipmentPoller.go#L813	len of retrieved list is 36
+2025-11-25T05:25:37.186275Z	info	dolphin/blob/master/ina/equipmentPoller.go#L918	Testing connection..50
+2025-11-25T05:25:37.236648Z	info	dolphin/blob/master/ina/equipmentPoller.go#L941	Detected cloud connection failure..
+2025-11-25T05:27:07.241924Z	info	bulldozer/blob/master/nxfirest/nxfirest.go#L739	req:Get Request URL is:http://127.0.0.1:8080/api_local/node/class/ethpmFcot.json 
+
+2025-11-25T05:27:07.249284Z	info	dolphin/blob/master/ina/equipmentPoller.go#L813	len of retrieved list is 36
+2025-11-25T05:27:07.251217Z	info	dolphin/blob/master/ina/equipmentPoller.go#L918	Testing connection..51
+2025-11-25T05:27:07.301518Z	info	dolphin/blob/master/ina/equipmentPoller.go#L941	Detected cloud connection failure..
+2025-11-25T05:28:37.301854Z	info	bulldozer/blob/master/nxfirest/nxfirest.go#L739	req:Get Request URL is:http://127.0.0.1:8080/api_local/node/class/ethpmFcot.json 
+
+2025-11-25T05:28:37.309581Z	info	dolphin/blob/master/ina/equipmentPoller.go#L813	len of retrieved list is 36
+2025-11-25T05:28:37.311275Z	info	dolphin/blob/master/ina/equipmentPoller.go#L918	Testing connection..52
+2025-11-25T05:28:37.361455Z	info	dolphin/blob/master/ina/equipmentPoller.go#L941	Detected cloud connection failure..
+2025-11-25T05:30:07.361905Z	info	bulldozer/blob/master/nxfirest/nxfirest.go#L739	req:Get Request URL is:http://127.0.0.1:8080/api_local/node/class/ethpmFcot.json 
+
+2025-11-25T05:30:07.369291Z	info	dolphin/blob/master/ina/equipmentPoller.go#L813	len of retrieved list is 36
+2025-11-25T05:30:07.371292Z	info	dolphin/blob/master/ina/equipmentPoller.go#L918	Testing connection..53
+2025-11-25T05:30:07.421674Z	info	dolphin/blob/master/ina/equipmentPoller.go#L941	Detected cloud connection failure..
+2025-11-25T05:31:37.423535Z	info	bulldozer/blob/master/nxfirest/nxfirest.go#L739	req:Get Request URL is:http://127.0.0.1:8080/api_local/node/class/ethpmFcot.json 
+
+2025-11-25T05:31:37.430781Z	info	dolphin/blob/master/ina/equipmentPoller.go#L813	len of retrieved list is 36
+2025-11-25T05:31:37.432498Z	info	dolphin/blob/master/ina/equipmentPoller.go#L918	Testing connection..54
+2025-11-25T05:31:37.482699Z	info	dolphin/blob/master/ina/equipmentPoller.go#L941	Detected cloud connection failure..
+2025-11-25T05:33:07.483849Z	info	bulldozer/blob/master/nxfirest/nxfirest.go#L739	req:Get Request URL is:http://127.0.0.1:8080/api_local/node/class/ethpmFcot.json 
+
+2025-11-25T05:33:07.491491Z	info	dolphin/blob/master/ina/equipmentPoller.go#L813	len of retrieved list is 36
+2025-11-25T05:33:07.493303Z	info	dolphin/blob/master/ina/equipmentPoller.go#L918	Testing connection..55
+2025-11-25T05:33:07.543565Z	info	dolphin/blob/master/ina/equipmentPoller.go#L941	Detected cloud connection failure..
+2025-11-25T05:34:37.544244Z	info	bulldozer/blob/master/nxfirest/nxfirest.go#L739	req:Get Request URL is:http://127.0.0.1:8080/api_local/node/class/ethpmFcot.json 
+
+2025-11-25T05:34:37.551732Z	info	dolphin/blob/master/ina/equipmentPoller.go#L813	len of retrieved list is 36
+2025-11-25T05:34:37.553480Z	info	dolphin/blob/master/ina/equipmentPoller.go#L918	Testing connection..56
+2025-11-25T05:34:37.603856Z	info	dolphin/blob/master/ina/equipmentPoller.go#L941	Detected cloud connection failure..
+2025-11-25T05:36:07.604593Z	info	bulldozer/blob/master/nxfirest/nxfirest.go#L739	req:Get Request URL is:http://127.0.0.1:8080/api_local/node/class/ethpmFcot.json 
+
+2025-11-25T05:36:07.611855Z	info	dolphin/blob/master/ina/equipmentPoller.go#L813	len of retrieved list is 36
+2025-11-25T05:36:07.613662Z	info	dolphin/blob/master/ina/equipmentPoller.go#L918	Testing connection..57
+2025-11-25T05:36:07.664040Z	info	dolphin/blob/master/ina/equipmentPoller.go#L941	Detected cloud connection failure..
+2025-11-25T05:37:37.664288Z	info	bulldozer/blob/master/nxfirest/nxfirest.go#L739	req:Get Request URL is:http://127.0.0.1:8080/api_local/node/class/ethpmFcot.json 
+
+2025-11-25T05:37:37.671694Z	info	dolphin/blob/master/ina/equipmentPoller.go#L813	len of retrieved list is 36
+2025-11-25T05:37:37.673346Z	info	dolphin/blob/master/ina/equipmentPoller.go#L918	Testing connection..58
+2025-11-25T05:37:37.723725Z	info	dolphin/blob/master/ina/equipmentPoller.go#L941	Detected cloud connection failure..
+2025-11-25T05:39:07.739170Z	info	bulldozer/blob/master/nxfirest/nxfirest.go#L739	req:Get Request URL is:http://127.0.0.1:8080/api_local/node/class/ethpmFcot.json 
+
+2025-11-25T05:39:07.746526Z	info	dolphin/blob/master/ina/equipmentPoller.go#L813	len of retrieved list is 36
+2025-11-25T05:39:07.748334Z	info	dolphin/blob/master/ina/equipmentPoller.go#L918	Testing connection..59
+2025-11-25T05:39:07.798705Z	info	dolphin/blob/master/ina/equipmentPoller.go#L941	Detected cloud connection failure..
+2025-11-25T05:40:37.799452Z	info	bulldozer/blob/master/nxfirest/nxfirest.go#L739	req:Get Request URL is:http://127.0.0.1:8080/api_local/node/class/ethpmFcot.json 
+
+2025-11-25T05:40:37.807366Z	info	dolphin/blob/master/ina/equipmentPoller.go#L813	len of retrieved list is 36
+2025-11-25T05:40:37.809192Z	info	dolphin/blob/master/ina/equipmentPoller.go#L918	Testing connection..60
+2025-11-25T05:40:37.859564Z	info	dolphin/blob/master/ina/equipmentPoller.go#L941	Detected cloud connection failure..
+2025-11-25T05:42:07.861082Z	info	bulldozer/blob/master/nxfirest/nxfirest.go#L739	req:Get Request URL is:http://127.0.0.1:8080/api_local/node/class/ethpmFcot.json 
+
+2025-11-25T05:42:07.868492Z	info	dolphin/blob/master/ina/equipmentPoller.go#L813	len of retrieved list is 36
+2025-11-25T05:42:07.870170Z	info	dolphin/blob/master/ina/equipmentPoller.go#L918	Testing connection..61
+2025-11-25T05:42:07.920556Z	info	dolphin/blob/master/ina/equipmentPoller.go#L941	Detected cloud connection failure..
+2025-11-25T05:43:37.929731Z	info	bulldozer/blob/master/nxfirest/nxfirest.go#L739	req:Get Request URL is:http://127.0.0.1:8080/api_local/node/class/ethpmFcot.json 
+
+2025-11-25T05:43:37.937143Z	info	dolphin/blob/master/ina/equipmentPoller.go#L813	len of retrieved list is 36
+2025-11-25T05:43:37.939015Z	info	dolphin/blob/master/ina/equipmentPoller.go#L918	Testing connection..62
+2025-11-25T05:43:37.989396Z	info	dolphin/blob/master/ina/equipmentPoller.go#L941	Detected cloud connection failure..
+2025-11-25T05:45:07.990563Z	info	bulldozer/blob/master/nxfirest/nxfirest.go#L739	req:Get Request URL is:http://127.0.0.1:8080/api_local/node/class/ethpmFcot.json 
+
+2025-11-25T05:45:07.998125Z	info	dolphin/blob/master/ina/equipmentPoller.go#L813	len of retrieved list is 36
+2025-11-25T05:45:07.999930Z	info	dolphin/blob/master/ina/equipmentPoller.go#L918	Testing connection..63
+2025-11-25T05:45:08.050311Z	info	dolphin/blob/master/ina/equipmentPoller.go#L941	Detected cloud connection failure..
+2025-11-25T05:46:38.050787Z	info	bulldozer/blob/master/nxfirest/nxfirest.go#L739	req:Get Request URL is:http://127.0.0.1:8080/api_local/node/class/ethpmFcot.json 
+
+2025-11-25T05:46:38.058104Z	info	dolphin/blob/master/ina/equipmentPoller.go#L813	len of retrieved list is 36
+2025-11-25T05:46:38.059822Z	info	dolphin/blob/master/ina/equipmentPoller.go#L918	Testing connection..64
+2025-11-25T05:46:38.110199Z	info	dolphin/blob/master/ina/equipmentPoller.go#L941	Detected cloud connection failure..
+2025-11-25T05:48:08.113594Z	info	bulldozer/blob/master/nxfirest/nxfirest.go#L739	req:Get Request URL is:http://127.0.0.1:8080/api_local/node/class/ethpmFcot.json 
+
+2025-11-25T05:48:08.121102Z	info	dolphin/blob/master/ina/equipmentPoller.go#L813	len of retrieved list is 36
+2025-11-25T05:48:08.122848Z	info	dolphin/blob/master/ina/equipmentPoller.go#L918	Testing connection..65
+2025-11-25T05:48:08.173229Z	info	dolphin/blob/master/ina/equipmentPoller.go#L941	Detected cloud connection failure..
+2025-11-25T05:49:38.183292Z	info	bulldozer/blob/master/nxfirest/nxfirest.go#L739	req:Get Request URL is:http://127.0.0.1:8080/api_local/node/class/ethpmFcot.json 
+
+2025-11-25T05:49:38.190743Z	info	dolphin/blob/master/ina/equipmentPoller.go#L813	len of retrieved list is 36
+2025-11-25T05:49:38.192579Z	info	dolphin/blob/master/ina/equipmentPoller.go#L918	Testing connection..66
+2025-11-25T05:49:38.242955Z	info	dolphin/blob/master/ina/equipmentPoller.go#L941	Detected cloud connection failure..
+2025-11-25T05:51:08.246121Z	info	bulldozer/blob/master/nxfirest/nxfirest.go#L739	req:Get Request URL is:http://127.0.0.1:8080/api_local/node/class/ethpmFcot.json 
+
+2025-11-25T05:51:08.253483Z	info	dolphin/blob/master/ina/equipmentPoller.go#L813	len of retrieved list is 36
+2025-11-25T05:51:08.255207Z	info	dolphin/blob/master/ina/equipmentPoller.go#L918	Testing connection..67
+2025-11-25T05:51:08.305588Z	info	dolphin/blob/master/ina/equipmentPoller.go#L941	Detected cloud connection failure..
+2025-11-25T05:52:38.305768Z	info	bulldozer/blob/master/nxfirest/nxfirest.go#L739	req:Get Request URL is:http://127.0.0.1:8080/api_local/node/class/ethpmFcot.json 
+
+2025-11-25T05:52:38.313390Z	info	dolphin/blob/master/ina/equipmentPoller.go#L813	len of retrieved list is 36
+2025-11-25T05:52:38.315065Z	info	dolphin/blob/master/ina/equipmentPoller.go#L918	Testing connection..68
+2025-11-25T05:52:38.365313Z	info	dolphin/blob/master/ina/equipmentPoller.go#L941	Detected cloud connection failure..
+2025-11-25T05:54:08.376846Z	info	bulldozer/blob/master/nxfirest/nxfirest.go#L739	req:Get Request URL is:http://127.0.0.1:8080/api_local/node/class/ethpmFcot.json 
+
+2025-11-25T05:54:08.384244Z	info	dolphin/blob/master/ina/equipmentPoller.go#L813	len of retrieved list is 36
+2025-11-25T05:54:08.385895Z	info	dolphin/blob/master/ina/equipmentPoller.go#L918	Testing connection..69
+2025-11-25T05:54:08.436007Z	info	dolphin/blob/master/ina/equipmentPoller.go#L941	Detected cloud connection failure..
+2025-11-25T05:55:38.436918Z	info	bulldozer/blob/master/nxfirest/nxfirest.go#L739	req:Get Request URL is:http://127.0.0.1:8080/api_local/node/class/ethpmFcot.json 
+
+2025-11-25T05:55:38.444269Z	info	dolphin/blob/master/ina/equipmentPoller.go#L813	len of retrieved list is 36
+2025-11-25T05:55:38.446043Z	info	dolphin/blob/master/ina/equipmentPoller.go#L918	Testing connection..70
+2025-11-25T05:55:38.496411Z	info	dolphin/blob/master/ina/equipmentPoller.go#L941	Detected cloud connection failure..
+2025-11-25T05:57:08.502740Z	info	bulldozer/blob/master/nxfirest/nxfirest.go#L739	req:Get Request URL is:http://127.0.0.1:8080/api_local/node/class/ethpmFcot.json 
+
+2025-11-25T05:57:08.510158Z	info	dolphin/blob/master/ina/equipmentPoller.go#L813	len of retrieved list is 36
+2025-11-25T05:57:08.511866Z	info	dolphin/blob/master/ina/equipmentPoller.go#L918	Testing connection..71
+2025-11-25T05:57:08.562008Z	info	dolphin/blob/master/ina/equipmentPoller.go#L941	Detected cloud connection failure..
+2025-11-25T05:58:38.562585Z	info	bulldozer/blob/master/nxfirest/nxfirest.go#L739	req:Get Request URL is:http://127.0.0.1:8080/api_local/node/class/ethpmFcot.json 
+
+2025-11-25T05:58:38.570048Z	info	dolphin/blob/master/ina/equipmentPoller.go#L813	len of retrieved list is 36
+2025-11-25T05:58:38.571712Z	info	dolphin/blob/master/ina/equipmentPoller.go#L918	Testing connection..72
+2025-11-25T05:58:38.622088Z	info	dolphin/blob/master/ina/equipmentPoller.go#L941	Detected cloud connection failure..
+2025-11-25T06:00:08.622720Z	info	bulldozer/blob/master/nxfirest/nxfirest.go#L739	req:Get Request URL is:http://127.0.0.1:8080/api_local/node/class/ethpmFcot.json 
+
+2025-11-25T06:00:08.630066Z	info	dolphin/blob/master/ina/equipmentPoller.go#L813	len of retrieved list is 36
+2025-11-25T06:00:08.631780Z	info	dolphin/blob/master/ina/equipmentPoller.go#L918	Testing connection..73
+2025-11-25T06:00:08.682163Z	info	dolphin/blob/master/ina/equipmentPoller.go#L941	Detected cloud connection failure..
+2025-11-25T06:01:38.683661Z	info	bulldozer/blob/master/nxfirest/nxfirest.go#L739	req:Get Request URL is:http://127.0.0.1:8080/api_local/node/class/ethpmFcot.json 
+
+2025-11-25T06:01:38.691031Z	info	dolphin/blob/master/ina/equipmentPoller.go#L813	len of retrieved list is 36
+2025-11-25T06:01:38.692894Z	info	dolphin/blob/master/ina/equipmentPoller.go#L918	Testing connection..74
+2025-11-25T06:01:38.743276Z	info	dolphin/blob/master/ina/equipmentPoller.go#L941	Detected cloud connection failure..
+2025-11-25T06:03:08.743831Z	info	bulldozer/blob/master/nxfirest/nxfirest.go#L739	req:Get Request URL is:http://127.0.0.1:8080/api_local/node/class/ethpmFcot.json 
+
+2025-11-25T06:03:08.751273Z	info	dolphin/blob/master/ina/equipmentPoller.go#L813	len of retrieved list is 36
+2025-11-25T06:03:08.752949Z	info	dolphin/blob/master/ina/equipmentPoller.go#L918	Testing connection..75
+2025-11-25T06:03:08.803323Z	info	dolphin/blob/master/ina/equipmentPoller.go#L941	Detected cloud connection failure..
+2025-11-25T06:04:38.804039Z	info	bulldozer/blob/master/nxfirest/nxfirest.go#L739	req:Get Request URL is:http://127.0.0.1:8080/api_local/node/class/ethpmFcot.json 
+
+2025-11-25T06:04:38.811564Z	info	dolphin/blob/master/ina/equipmentPoller.go#L813	len of retrieved list is 36
+2025-11-25T06:04:38.813249Z	info	dolphin/blob/master/ina/equipmentPoller.go#L918	Testing connection..76
+2025-11-25T06:04:38.863440Z	info	dolphin/blob/master/ina/equipmentPoller.go#L941	Detected cloud connection failure..
+2025-11-25T06:06:08.864015Z	info	bulldozer/blob/master/nxfirest/nxfirest.go#L739	req:Get Request URL is:http://127.0.0.1:8080/api_local/node/class/ethpmFcot.json 
+
+2025-11-25T06:06:08.872252Z	info	dolphin/blob/master/ina/equipmentPoller.go#L813	len of retrieved list is 36
+2025-11-25T06:06:08.873949Z	info	dolphin/blob/master/ina/equipmentPoller.go#L918	Testing connection..77
+2025-11-25T06:06:08.924972Z	info	dolphin/blob/master/ina/equipmentPoller.go#L941	Detected cloud connection failure..
+2025-11-25T06:07:38.925661Z	info	bulldozer/blob/master/nxfirest/nxfirest.go#L739	req:Get Request URL is:http://127.0.0.1:8080/api_local/node/class/ethpmFcot.json 
+
+2025-11-25T06:07:38.933153Z	info	dolphin/blob/master/ina/equipmentPoller.go#L813	len of retrieved list is 36
+2025-11-25T06:07:38.935007Z	info	dolphin/blob/master/ina/equipmentPoller.go#L918	Testing connection..78
+2025-11-25T06:07:38.985380Z	info	dolphin/blob/master/ina/equipmentPoller.go#L941	Detected cloud connection failure..
+2025-11-25T06:09:08.986134Z	info	bulldozer/blob/master/nxfirest/nxfirest.go#L739	req:Get Request URL is:http://127.0.0.1:8080/api_local/node/class/ethpmFcot.json 
+
+2025-11-25T06:09:08.993617Z	info	dolphin/blob/master/ina/equipmentPoller.go#L813	len of retrieved list is 36
+2025-11-25T06:09:08.995326Z	info	dolphin/blob/master/ina/equipmentPoller.go#L918	Testing connection..79
+2025-11-25T06:09:09.045699Z	info	dolphin/blob/master/ina/equipmentPoller.go#L941	Detected cloud connection failure..
+2025-11-25T06:10:39.046598Z	info	bulldozer/blob/master/nxfirest/nxfirest.go#L739	req:Get Request URL is:http://127.0.0.1:8080/api_local/node/class/ethpmFcot.json 
+
+2025-11-25T06:10:39.054380Z	info	dolphin/blob/master/ina/equipmentPoller.go#L813	len of retrieved list is 36
+2025-11-25T06:10:39.056060Z	info	dolphin/blob/master/ina/equipmentPoller.go#L918	Testing connection..80
+2025-11-25T06:10:39.106441Z	info	dolphin/blob/master/ina/equipmentPoller.go#L941	Detected cloud connection failure..
+2025-11-25T06:12:09.109117Z	info	bulldozer/blob/master/nxfirest/nxfirest.go#L739	req:Get Request URL is:http://127.0.0.1:8080/api_local/node/class/ethpmFcot.json 
+
+2025-11-25T06:12:09.116655Z	info	dolphin/blob/master/ina/equipmentPoller.go#L813	len of retrieved list is 36
+2025-11-25T06:12:09.118293Z	info	dolphin/blob/master/ina/equipmentPoller.go#L918	Testing connection..81
+2025-11-25T06:12:09.168685Z	info	dolphin/blob/master/ina/equipmentPoller.go#L941	Detected cloud connection failure..
+2025-11-25T06:13:39.169582Z	info	bulldozer/blob/master/nxfirest/nxfirest.go#L739	req:Get Request URL is:http://127.0.0.1:8080/api_local/node/class/ethpmFcot.json 
+
+2025-11-25T06:13:39.177247Z	info	dolphin/blob/master/ina/equipmentPoller.go#L813	len of retrieved list is 36
+2025-11-25T06:13:39.179063Z	info	dolphin/blob/master/ina/equipmentPoller.go#L918	Testing connection..82
+2025-11-25T06:13:39.229412Z	info	dolphin/blob/master/ina/equipmentPoller.go#L941	Detected cloud connection failure..
+2025-11-25T06:15:09.230152Z	info	bulldozer/blob/master/nxfirest/nxfirest.go#L739	req:Get Request URL is:http://127.0.0.1:8080/api_local/node/class/ethpmFcot.json 
+
+2025-11-25T06:15:09.237773Z	info	dolphin/blob/master/ina/equipmentPoller.go#L813	len of retrieved list is 36
+2025-11-25T06:15:09.239456Z	info	dolphin/blob/master/ina/equipmentPoller.go#L918	Testing connection..83
+2025-11-25T06:15:09.289794Z	info	dolphin/blob/master/ina/equipmentPoller.go#L941	Detected cloud connection failure..
+2025-11-25T06:16:39.290599Z	info	bulldozer/blob/master/nxfirest/nxfirest.go#L739	req:Get Request URL is:http://127.0.0.1:8080/api_local/node/class/ethpmFcot.json 
+
+2025-11-25T06:16:39.298203Z	info	dolphin/blob/master/ina/equipmentPoller.go#L813	len of retrieved list is 36
+2025-11-25T06:16:39.299873Z	info	dolphin/blob/master/ina/equipmentPoller.go#L918	Testing connection..84
+2025-11-25T06:16:39.350300Z	info	dolphin/blob/master/ina/equipmentPoller.go#L941	Detected cloud connection failure..
+2025-11-25T06:18:09.356839Z	info	bulldozer/blob/master/nxfirest/nxfirest.go#L739	req:Get Request URL is:http://127.0.0.1:8080/api_local/node/class/ethpmFcot.json 
+
+2025-11-25T06:18:09.364577Z	info	dolphin/blob/master/ina/equipmentPoller.go#L813	len of retrieved list is 36
+2025-11-25T06:18:09.366336Z	info	dolphin/blob/master/ina/equipmentPoller.go#L918	Testing connection..85
+2025-11-25T06:18:09.416679Z	info	dolphin/blob/master/ina/equipmentPoller.go#L941	Detected cloud connection failure..
+2025-11-25T06:19:39.429947Z	info	bulldozer/blob/master/nxfirest/nxfirest.go#L739	req:Get Request URL is:http://127.0.0.1:8080/api_local/node/class/ethpmFcot.json 
+
+2025-11-25T06:19:39.437316Z	info	dolphin/blob/master/ina/equipmentPoller.go#L813	len of retrieved list is 36
+2025-11-25T06:19:39.439243Z	info	dolphin/blob/master/ina/equipmentPoller.go#L918	Testing connection..86
+2025-11-25T06:19:39.489627Z	info	dolphin/blob/master/ina/equipmentPoller.go#L941	Detected cloud connection failure..
+2025-11-25T06:21:09.492690Z	info	bulldozer/blob/master/nxfirest/nxfirest.go#L739	req:Get Request URL is:http://127.0.0.1:8080/api_local/node/class/ethpmFcot.json 
+
+2025-11-25T06:21:09.499955Z	info	dolphin/blob/master/ina/equipmentPoller.go#L813	len of retrieved list is 36
+2025-11-25T06:21:09.501646Z	info	dolphin/blob/master/ina/equipmentPoller.go#L918	Testing connection..87
+2025-11-25T06:21:09.552012Z	info	dolphin/blob/master/ina/equipmentPoller.go#L941	Detected cloud connection failure..
+2025-11-25T06:22:39.552913Z	info	bulldozer/blob/master/nxfirest/nxfirest.go#L739	req:Get Request URL is:http://127.0.0.1:8080/api_local/node/class/ethpmFcot.json 
+
+2025-11-25T06:22:39.560736Z	info	dolphin/blob/master/ina/equipmentPoller.go#L813	len of retrieved list is 36
+2025-11-25T06:22:39.562631Z	info	dolphin/blob/master/ina/equipmentPoller.go#L918	Testing connection..88
+2025-11-25T06:22:39.613004Z	info	dolphin/blob/master/ina/equipmentPoller.go#L941	Detected cloud connection failure..
+2025-11-25T06:24:09.621997Z	info	bulldozer/blob/master/nxfirest/nxfirest.go#L739	req:Get Request URL is:http://127.0.0.1:8080/api_local/node/class/ethpmFcot.json 
+
+2025-11-25T06:24:09.629739Z	info	dolphin/blob/master/ina/equipmentPoller.go#L813	len of retrieved list is 36
+2025-11-25T06:24:09.631796Z	info	dolphin/blob/master/ina/equipmentPoller.go#L918	Testing connection..89
+2025-11-25T06:24:09.682126Z	info	dolphin/blob/master/ina/equipmentPoller.go#L941	Detected cloud connection failure..
+2025-11-25T06:25:39.684062Z	info	bulldozer/blob/master/nxfirest/nxfirest.go#L739	req:Get Request URL is:http://127.0.0.1:8080/api_local/node/class/ethpmFcot.json 
+
+2025-11-25T06:25:39.691700Z	info	dolphin/blob/master/ina/equipmentPoller.go#L813	len of retrieved list is 36
+2025-11-25T06:25:39.693635Z	info	dolphin/blob/master/ina/equipmentPoller.go#L918	Testing connection..90
+2025-11-25T06:25:39.743977Z	info	dolphin/blob/master/ina/equipmentPoller.go#L941	Detected cloud connection failure..
+2025-11-25T06:27:09.744175Z	info	bulldozer/blob/master/nxfirest/nxfirest.go#L739	req:Get Request URL is:http://127.0.0.1:8080/api_local/node/class/ethpmFcot.json 
+
+2025-11-25T06:27:09.751519Z	info	dolphin/blob/master/ina/equipmentPoller.go#L813	len of retrieved list is 36
+2025-11-25T06:27:09.753180Z	info	dolphin/blob/master/ina/equipmentPoller.go#L918	Testing connection..91
+2025-11-25T06:27:09.803518Z	info	dolphin/blob/master/ina/equipmentPoller.go#L941	Detected cloud connection failure..
+2025-11-25T06:28:39.804660Z	info	bulldozer/blob/master/nxfirest/nxfirest.go#L739	req:Get Request URL is:http://127.0.0.1:8080/api_local/node/class/ethpmFcot.json 
+
+2025-11-25T06:28:39.812177Z	info	dolphin/blob/master/ina/equipmentPoller.go#L813	len of retrieved list is 36
+2025-11-25T06:28:39.813842Z	info	dolphin/blob/master/ina/equipmentPoller.go#L918	Testing connection..92
+2025-11-25T06:28:39.864185Z	info	dolphin/blob/master/ina/equipmentPoller.go#L941	Detected cloud connection failure..
+2025-11-25T06:30:09.866318Z	info	bulldozer/blob/master/nxfirest/nxfirest.go#L739	req:Get Request URL is:http://127.0.0.1:8080/api_local/node/class/ethpmFcot.json 
+
+2025-11-25T06:30:09.873721Z	info	dolphin/blob/master/ina/equipmentPoller.go#L813	len of retrieved list is 36
+2025-11-25T06:30:09.875440Z	info	dolphin/blob/master/ina/equipmentPoller.go#L918	Testing connection..93
+2025-11-25T06:30:09.925814Z	info	dolphin/blob/master/ina/equipmentPoller.go#L941	Detected cloud connection failure..
+2025-11-25T06:31:39.936518Z	info	bulldozer/blob/master/nxfirest/nxfirest.go#L739	req:Get Request URL is:http://127.0.0.1:8080/api_local/node/class/ethpmFcot.json 
+
+2025-11-25T06:31:39.943859Z	info	dolphin/blob/master/ina/equipmentPoller.go#L813	len of retrieved list is 36
+2025-11-25T06:31:39.945651Z	info	dolphin/blob/master/ina/equipmentPoller.go#L918	Testing connection..94
+2025-11-25T06:31:39.995815Z	info	dolphin/blob/master/ina/equipmentPoller.go#L941	Detected cloud connection failure..
+2025-11-25T06:33:09.996526Z	info	bulldozer/blob/master/nxfirest/nxfirest.go#L739	req:Get Request URL is:http://127.0.0.1:8080/api_local/node/class/ethpmFcot.json 
+
+2025-11-25T06:33:10.003975Z	info	dolphin/blob/master/ina/equipmentPoller.go#L813	len of retrieved list is 36
+2025-11-25T06:33:10.005704Z	info	dolphin/blob/master/ina/equipmentPoller.go#L918	Testing connection..95
+2025-11-25T06:33:10.055910Z	info	dolphin/blob/master/ina/equipmentPoller.go#L941	Detected cloud connection failure..
+2025-11-25T06:34:40.056100Z	info	bulldozer/blob/master/nxfirest/nxfirest.go#L739	req:Get Request URL is:http://127.0.0.1:8080/api_local/node/class/ethpmFcot.json 
+
+2025-11-25T06:34:40.063669Z	info	dolphin/blob/master/ina/equipmentPoller.go#L813	len of retrieved list is 36
+2025-11-25T06:34:40.065373Z	info	dolphin/blob/master/ina/equipmentPoller.go#L918	Testing connection..96
+2025-11-25T06:34:40.115771Z	info	dolphin/blob/master/ina/equipmentPoller.go#L941	Detected cloud connection failure..
+2025-11-25T06:36:10.119832Z	info	bulldozer/blob/master/nxfirest/nxfirest.go#L739	req:Get Request URL is:http://127.0.0.1:8080/api_local/node/class/ethpmFcot.json 
+
+2025-11-25T06:36:10.128058Z	info	dolphin/blob/master/ina/equipmentPoller.go#L813	len of retrieved list is 36
+2025-11-25T06:36:10.129761Z	info	dolphin/blob/master/ina/equipmentPoller.go#L918	Testing connection..97
+2025-11-25T06:36:10.180148Z	info	dolphin/blob/master/ina/equipmentPoller.go#L941	Detected cloud connection failure..
+2025-11-25T06:37:40.184317Z	info	bulldozer/blob/master/nxfirest/nxfirest.go#L739	req:Get Request URL is:http://127.0.0.1:8080/api_local/node/class/ethpmFcot.json 
+
+2025-11-25T06:37:40.191905Z	info	dolphin/blob/master/ina/equipmentPoller.go#L813	len of retrieved list is 36
+2025-11-25T06:37:40.193856Z	info	dolphin/blob/master/ina/equipmentPoller.go#L918	Testing connection..98
+2025-11-25T06:37:40.244042Z	info	dolphin/blob/master/ina/equipmentPoller.go#L941	Detected cloud connection failure..
+2025-11-25T06:39:10.244504Z	info	bulldozer/blob/master/nxfirest/nxfirest.go#L739	req:Get Request URL is:http://127.0.0.1:8080/api_local/node/class/ethpmFcot.json 
+
+2025-11-25T06:39:10.252042Z	info	dolphin/blob/master/ina/equipmentPoller.go#L813	len of retrieved list is 36
+2025-11-25T06:39:10.253803Z	info	dolphin/blob/master/ina/equipmentPoller.go#L918	Testing connection..99
+2025-11-25T06:39:10.304180Z	info	dolphin/blob/master/ina/equipmentPoller.go#L941	Detected cloud connection failure..
+2025-11-25T06:40:40.306462Z	info	bulldozer/blob/master/nxfirest/nxfirest.go#L739	req:Get Request URL is:http://127.0.0.1:8080/api_local/node/class/ethpmFcot.json 
+
+2025-11-25T06:40:40.313732Z	info	dolphin/blob/master/ina/equipmentPoller.go#L813	len of retrieved list is 36
+2025-11-25T06:40:40.315390Z	info	dolphin/blob/master/ina/equipmentPoller.go#L918	Testing connection..100
+2025-11-25T06:40:40.365759Z	info	dolphin/blob/master/ina/equipmentPoller.go#L941	Detected cloud connection failure..
+2025-11-25T06:42:10.381430Z	info	bulldozer/blob/master/nxfirest/nxfirest.go#L739	req:Get Request URL is:http://127.0.0.1:8080/api_local/node/class/ethpmFcot.json 
+
+2025-11-25T06:42:10.389112Z	info	dolphin/blob/master/ina/equipmentPoller.go#L813	len of retrieved list is 36
+2025-11-25T06:42:10.390793Z	info	dolphin/blob/master/ina/equipmentPoller.go#L918	Testing connection..101
+2025-11-25T06:42:10.441169Z	info	dolphin/blob/master/ina/equipmentPoller.go#L941	Detected cloud connection failure..
+2025-11-25T06:43:40.441932Z	info	bulldozer/blob/master/nxfirest/nxfirest.go#L739	req:Get Request URL is:http://127.0.0.1:8080/api_local/node/class/ethpmFcot.json 
+
+2025-11-25T06:43:40.449360Z	info	dolphin/blob/master/ina/equipmentPoller.go#L813	len of retrieved list is 36
+2025-11-25T06:43:40.451311Z	info	dolphin/blob/master/ina/equipmentPoller.go#L918	Testing connection..102
+2025-11-25T06:43:40.501699Z	info	dolphin/blob/master/ina/equipmentPoller.go#L941	Detected cloud connection failure..
+2025-11-25T06:45:10.509919Z	info	bulldozer/blob/master/nxfirest/nxfirest.go#L739	req:Get Request URL is:http://127.0.0.1:8080/api_local/node/class/ethpmFcot.json 
+
+2025-11-25T06:45:10.517820Z	info	dolphin/blob/master/ina/equipmentPoller.go#L813	len of retrieved list is 36
+2025-11-25T06:45:10.519541Z	info	dolphin/blob/master/ina/equipmentPoller.go#L918	Testing connection..103
+2025-11-25T06:45:10.569915Z	info	dolphin/blob/master/ina/equipmentPoller.go#L941	Detected cloud connection failure..
+2025-11-25T06:46:40.570942Z	info	bulldozer/blob/master/nxfirest/nxfirest.go#L739	req:Get Request URL is:http://127.0.0.1:8080/api_local/node/class/ethpmFcot.json 
+
+2025-11-25T06:46:40.578540Z	info	dolphin/blob/master/ina/equipmentPoller.go#L813	len of retrieved list is 36
+2025-11-25T06:46:40.580262Z	info	dolphin/blob/master/ina/equipmentPoller.go#L918	Testing connection..104
+2025-11-25T06:46:40.630640Z	info	dolphin/blob/master/ina/equipmentPoller.go#L941	Detected cloud connection failure..
+2025-11-25T06:48:10.631761Z	info	bulldozer/blob/master/nxfirest/nxfirest.go#L739	req:Get Request URL is:http://127.0.0.1:8080/api_local/node/class/ethpmFcot.json 
+
+2025-11-25T06:48:10.639070Z	info	dolphin/blob/master/ina/equipmentPoller.go#L813	len of retrieved list is 36
+2025-11-25T06:48:10.640784Z	info	dolphin/blob/master/ina/equipmentPoller.go#L918	Testing connection..105
+2025-11-25T06:48:10.691155Z	info	dolphin/blob/master/ina/equipmentPoller.go#L941	Detected cloud connection failure..
+2025-11-25T06:49:40.691993Z	info	bulldozer/blob/master/nxfirest/nxfirest.go#L739	req:Get Request URL is:http://127.0.0.1:8080/api_local/node/class/ethpmFcot.json 
+
+2025-11-25T06:49:40.699429Z	info	dolphin/blob/master/ina/equipmentPoller.go#L813	len of retrieved list is 36
+2025-11-25T06:49:40.701420Z	info	dolphin/blob/master/ina/equipmentPoller.go#L918	Testing connection..106
+2025-11-25T06:49:40.751812Z	info	dolphin/blob/master/ina/equipmentPoller.go#L941	Detected cloud connection failure..
+2025-11-25T06:51:10.753551Z	info	bulldozer/blob/master/nxfirest/nxfirest.go#L739	req:Get Request URL is:http://127.0.0.1:8080/api_local/node/class/ethpmFcot.json 
+
+2025-11-25T06:51:10.761054Z	info	dolphin/blob/master/ina/equipmentPoller.go#L813	len of retrieved list is 36
+2025-11-25T06:51:10.762866Z	info	dolphin/blob/master/ina/equipmentPoller.go#L918	Testing connection..107
+2025-11-25T06:51:10.813248Z	info	dolphin/blob/master/ina/equipmentPoller.go#L941	Detected cloud connection failure..
+2025-11-25T06:52:40.819793Z	info	bulldozer/blob/master/nxfirest/nxfirest.go#L739	req:Get Request URL is:http://127.0.0.1:8080/api_local/node/class/ethpmFcot.json 
+
+2025-11-25T06:52:40.827247Z	info	dolphin/blob/master/ina/equipmentPoller.go#L813	len of retrieved list is 36
+2025-11-25T06:52:40.829061Z	info	dolphin/blob/master/ina/equipmentPoller.go#L918	Testing connection..108
+2025-11-25T06:52:40.879439Z	info	dolphin/blob/master/ina/equipmentPoller.go#L941	Detected cloud connection failure..
+2025-11-25T06:54:10.880104Z	info	bulldozer/blob/master/nxfirest/nxfirest.go#L739	req:Get Request URL is:http://127.0.0.1:8080/api_local/node/class/ethpmFcot.json 
+
+2025-11-25T06:54:10.887322Z	info	dolphin/blob/master/ina/equipmentPoller.go#L813	len of retrieved list is 36
+2025-11-25T06:54:10.888967Z	info	dolphin/blob/master/ina/equipmentPoller.go#L918	Testing connection..109
+2025-11-25T06:54:10.939343Z	info	dolphin/blob/master/ina/equipmentPoller.go#L941	Detected cloud connection failure..
+2025-11-25T06:55:40.943500Z	info	bulldozer/blob/master/nxfirest/nxfirest.go#L739	req:Get Request URL is:http://127.0.0.1:8080/api_local/node/class/ethpmFcot.json 
+
+2025-11-25T06:55:40.951186Z	info	dolphin/blob/master/ina/equipmentPoller.go#L813	len of retrieved list is 36
+2025-11-25T06:55:40.953059Z	info	dolphin/blob/master/ina/equipmentPoller.go#L918	Testing connection..110
+2025-11-25T06:55:41.003435Z	info	dolphin/blob/master/ina/equipmentPoller.go#L941	Detected cloud connection failure..
+2025-11-25T06:57:11.003639Z	info	bulldozer/blob/master/nxfirest/nxfirest.go#L739	req:Get Request URL is:http://127.0.0.1:8080/api_local/node/class/ethpmFcot.json 
+
+2025-11-25T06:57:11.011218Z	info	dolphin/blob/master/ina/equipmentPoller.go#L813	len of retrieved list is 36
+2025-11-25T06:57:11.012938Z	info	dolphin/blob/master/ina/equipmentPoller.go#L918	Testing connection..111
+2025-11-25T06:57:11.063127Z	info	dolphin/blob/master/ina/equipmentPoller.go#L941	Detected cloud connection failure..
+2025-11-25T06:58:41.064039Z	info	bulldozer/blob/master/nxfirest/nxfirest.go#L739	req:Get Request URL is:http://127.0.0.1:8080/api_local/node/class/ethpmFcot.json 
+
+2025-11-25T06:58:41.071532Z	info	dolphin/blob/master/ina/equipmentPoller.go#L813	len of retrieved list is 36
+2025-11-25T06:58:41.073264Z	info	dolphin/blob/master/ina/equipmentPoller.go#L918	Testing connection..112
+2025-11-25T06:58:41.123640Z	info	dolphin/blob/master/ina/equipmentPoller.go#L941	Detected cloud connection failure..
+2025-11-25T07:00:11.124848Z	info	bulldozer/blob/master/nxfirest/nxfirest.go#L739	req:Get Request URL is:http://127.0.0.1:8080/api_local/node/class/ethpmFcot.json 
+
+2025-11-25T07:00:11.132204Z	info	dolphin/blob/master/ina/equipmentPoller.go#L813	len of retrieved list is 36
+2025-11-25T07:00:11.134100Z	info	dolphin/blob/master/ina/equipmentPoller.go#L918	Testing connection..113
+2025-11-25T07:00:11.184498Z	info	dolphin/blob/master/ina/equipmentPoller.go#L941	Detected cloud connection failure..
+2025-11-25T07:01:41.185100Z	info	bulldozer/blob/master/nxfirest/nxfirest.go#L739	req:Get Request URL is:http://127.0.0.1:8080/api_local/node/class/ethpmFcot.json 
+
+2025-11-25T07:01:41.192445Z	info	dolphin/blob/master/ina/equipmentPoller.go#L813	len of retrieved list is 36
+2025-11-25T07:01:41.194506Z	info	dolphin/blob/master/ina/equipmentPoller.go#L918	Testing connection..114
+2025-11-25T07:01:41.244890Z	info	dolphin/blob/master/ina/equipmentPoller.go#L941	Detected cloud connection failure..
+2025-11-25T07:03:11.245884Z	info	bulldozer/blob/master/nxfirest/nxfirest.go#L739	req:Get Request URL is:http://127.0.0.1:8080/api_local/node/class/ethpmFcot.json 
+
+2025-11-25T07:03:11.253401Z	info	dolphin/blob/master/ina/equipmentPoller.go#L813	len of retrieved list is 36
+2025-11-25T07:03:11.255331Z	info	dolphin/blob/master/ina/equipmentPoller.go#L918	Testing connection..115
+2025-11-25T07:03:11.305706Z	info	dolphin/blob/master/ina/equipmentPoller.go#L941	Detected cloud connection failure..
+2025-11-25T07:04:41.306653Z	info	bulldozer/blob/master/nxfirest/nxfirest.go#L739	req:Get Request URL is:http://127.0.0.1:8080/api_local/node/class/ethpmFcot.json 
+
+2025-11-25T07:04:41.314205Z	info	dolphin/blob/master/ina/equipmentPoller.go#L813	len of retrieved list is 36
+2025-11-25T07:04:41.315916Z	info	dolphin/blob/master/ina/equipmentPoller.go#L918	Testing connection..116
+2025-11-25T07:04:41.366294Z	info	dolphin/blob/master/ina/equipmentPoller.go#L941	Detected cloud connection failure..
+2025-11-25T07:06:11.366502Z	info	bulldozer/blob/master/nxfirest/nxfirest.go#L739	req:Get Request URL is:http://127.0.0.1:8080/api_local/node/class/ethpmFcot.json 
+
+2025-11-25T07:06:11.373747Z	info	dolphin/blob/master/ina/equipmentPoller.go#L813	len of retrieved list is 36
+2025-11-25T07:06:11.375488Z	info	dolphin/blob/master/ina/equipmentPoller.go#L918	Testing connection..117
+2025-11-25T07:06:11.425855Z	info	dolphin/blob/master/ina/equipmentPoller.go#L941	Detected cloud connection failure..
+2025-11-25T07:07:41.436287Z	info	bulldozer/blob/master/nxfirest/nxfirest.go#L739	req:Get Request URL is:http://127.0.0.1:8080/api_local/node/class/ethpmFcot.json 
+
+2025-11-25T07:07:41.443878Z	info	dolphin/blob/master/ina/equipmentPoller.go#L813	len of retrieved list is 36
+2025-11-25T07:07:41.445860Z	info	dolphin/blob/master/ina/equipmentPoller.go#L918	Testing connection..118
+2025-11-25T07:07:41.496235Z	info	dolphin/blob/master/ina/equipmentPoller.go#L941	Detected cloud connection failure..
+2025-11-25T07:09:11.496999Z	info	bulldozer/blob/master/nxfirest/nxfirest.go#L739	req:Get Request URL is:http://127.0.0.1:8080/api_local/node/class/ethpmFcot.json 
+
+2025-11-25T07:09:11.504354Z	info	dolphin/blob/master/ina/equipmentPoller.go#L813	len of retrieved list is 36
+2025-11-25T07:09:11.506110Z	info	dolphin/blob/master/ina/equipmentPoller.go#L918	Testing connection..119
+2025-11-25T07:09:11.556494Z	info	dolphin/blob/master/ina/equipmentPoller.go#L941	Detected cloud connection failure..
+2025-11-25T07:10:41.556894Z	info	bulldozer/blob/master/nxfirest/nxfirest.go#L739	req:Get Request URL is:http://127.0.0.1:8080/api_local/node/class/ethpmFcot.json 
+
+2025-11-25T07:10:41.564750Z	info	dolphin/blob/master/ina/equipmentPoller.go#L813	len of retrieved list is 36
+2025-11-25T07:10:41.566682Z	info	dolphin/blob/master/ina/equipmentPoller.go#L918	Testing connection..120
+2025-11-25T07:10:41.617068Z	info	dolphin/blob/master/ina/equipmentPoller.go#L941	Detected cloud connection failure..
+2025-11-25T07:12:11.623964Z	info	bulldozer/blob/master/nxfirest/nxfirest.go#L739	req:Get Request URL is:http://127.0.0.1:8080/api_local/node/class/ethpmFcot.json 
+
+2025-11-25T07:12:11.631501Z	info	dolphin/blob/master/ina/equipmentPoller.go#L813	len of retrieved list is 36
+2025-11-25T07:12:11.633391Z	info	dolphin/blob/master/ina/equipmentPoller.go#L918	Testing connection..121
+2025-11-25T07:12:11.683777Z	info	dolphin/blob/master/ina/equipmentPoller.go#L941	Detected cloud connection failure..
+2025-11-25T07:13:41.690075Z	info	bulldozer/blob/master/nxfirest/nxfirest.go#L739	req:Get Request URL is:http://127.0.0.1:8080/api_local/node/class/ethpmFcot.json 
+
+2025-11-25T07:13:41.697597Z	info	dolphin/blob/master/ina/equipmentPoller.go#L813	len of retrieved list is 36
+2025-11-25T07:13:41.699541Z	info	dolphin/blob/master/ina/equipmentPoller.go#L918	Testing connection..122
+2025-11-25T07:13:41.749899Z	info	dolphin/blob/master/ina/equipmentPoller.go#L941	Detected cloud connection failure..

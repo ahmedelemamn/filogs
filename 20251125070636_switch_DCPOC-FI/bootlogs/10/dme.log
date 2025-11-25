@@ -1,0 +1,32 @@
+Thu Oct 16 10:06:29 UTC 2025
+Starting sharedmemmgr (/isan/bin/sharedmemmgr) ...
+
+CONSOLE=/dev/console
+SHELL=/bin/sh
+TERM=vt100
+sysmgr_cmdline=
+LD_LIBRARY_PATH=/lib:/usr/lib:/isan/lib
+INIT_VERSION=sysvinit-2.88
+LPSS_MAX_OPEN_DB=500
+SAM_CONFIG_PATH=/var/run/mgmt
+PATH=/sbin:/usr/sbin:/bin:/usr/bin
+SYSMGR_VDC_ID=1
+log_it=/isanboot/bin/blogger -l/var/log/boot.log -- 
+RUNLEVEL=3
+no_startup_cfg=yes
+PWD=/bootflash/sysdebug/coremgmt/work
+PREVLEVEL=N
+card_type=
+BOOTLOG_FILE=/var/log/boot.log
+sanos_debug=0
+HOME=/
+SHLVL=2
+loader_ver=1.6
+ksimg=bootflash:/ucs-6400-k9-system.9.3.5.I43.5d.bin
+rdbase=0x8000000
+ip=off
+SYSMGR_MMAP_LIMIT=1610612736
+_=/usr/bin/env
+
+
+Completed sharedmemmgr

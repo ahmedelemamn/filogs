@@ -1,0 +1,5 @@
+total 16
+drwxr-xr-x 2 root root   4096 Nov 25 04:07 .
+drwxr-xr-x 9 root floppy 4096 Nov 25 04:07 ..
+-rw-r--r-- 1 root root   1029 Nov 25 03:58 default.crt
+-rw-r--r-- 1 root root   1675 Nov 25 03:58 default.key

@@ -1,0 +1,25 @@
+======================
+ismSchemaVersion
+======================
+Key:version Value:2
+
+======================
+operdatabucketid
+======================
+Key:operdata Value:{"ConnectionLastDownTs":"2025-11-25T04:09:23.871279918Z"}
+
+======================
+sw.Dns
+======================
+Key:dns Value:{"Moid":"6925562e2d46492d410b0ea9","ObjectType":"sw.Dns","ClassId":"sw.Dns","CreateTime":"0001-01-01T00:00:00Z","ModTime":"0001-01-01T00:00:00Z","Tags":[],"Owners":null,"SharedScope":"","AccountMoid":"","DomainGroupMoid":"","Ancestors":null,"PermissionResources":null,"AlternateIpv4dnsServer":"8.8.4.4","AlternateIpv6dnsServer":"","EnableIpv6":false,"PreferredIpv4dnsServer":"198.18.133.1","PreferredIpv6dnsServer":"","Element":null}
+
+======================
+sw.DnsSearchDomain
+======================
+Key:dns-dom Value:{"Moid":"6925562e2d46492d410b0eaa","ObjectType":"sw.DnsSearchDomain","ClassId":"sw.DnsSearchDomain","CreateTime":"0001-01-01T00:00:00Z","ModTime":"0001-01-01T00:00:00Z","Tags":[],"Owners":null,"SharedScope":"","AccountMoid":"","DomainGroupMoid":"","Ancestors":null,"PermissionResources":null,"DomainName":"dcloud.cisco.com","Element":null}
+
+======================
+sw.Timezone
+======================
+Key:timezone Value:{"Moid":"6925562e2d46492d410b0ea8","ObjectType":"sw.Timezone","ClassId":"sw.Timezone","CreateTime":"0001-01-01T00:00:00Z","ModTime":"0001-01-01T00:00:00Z","Tags":[],"Owners":null,"SharedScope":"","AccountMoid":"","DomainGroupMoid":"","Ancestors":null,"PermissionResources":null,"Enabled":true,"NtpServers":["198.18.128.1"],"Timezone":"","Element":null}
+

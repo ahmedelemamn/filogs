@@ -1,0 +1,341 @@
+Installing klm_kpss.
+klm_kpss installed successfully.
+device /dev/kpss installed
+Installing klm_sdwrap.
+klm_sdwrap installed successfully.
+device /dev/sdwrap installed
+/dev/hd-cfg0: 46/16384 files (4.3% non-contiguous), 7524/65536 blocks
+/dev/hd-cfg1: recovering journal
+/dev/hd-cfg1: 46/16384 files (4.3% non-contiguous), 7524/65536 blocks
+/dev/hd-logflash: 492/524288 files (94.3% non-contiguous), 98496/2097152 blocks
+/dev/hd-pss: 180/32768 files (26.1% non-contiguous), 12843/131072 blocks
+/dev/hd-plog: recovering journal
+/dev/hd-plog: 36/8192 files (41.7% non-contiguous), 6633/32768 blocks
+/dev/hd-bootflash is mounted.
+e2fsck: Cannot continue, aborting.
+
+
+mounting cmn cfg0
+mount: can't find /cmn/cfg/0 in /etc/fstab
+mounting cmn cfg1
+mount: can't find /cmn/cfg/1 in /etc/fstab
+mounting cmn pss
+mount: can't find /cmn/pss in /etc/fstab
+mounting cfg0
+mounting cfg1
+Starting fundamental drivers
+err = 0 errno = 2 and slot_num = 0
+pfm_perform_get_sprom: Got card_index: 21224 (52e8) cmdline: 21224sse_call(SYSSRV_*_READ_STUB) type=3 inst=0 offset=0 mod=0 ret_val=0 errno=2
+sprom_utils_cvrt_drv_to_c_struct ret_val=0
+err = 0 errno = 2 and slot_num = 0
+card_index=21224
+err = 0 errno = 2 and slot_num = 0
+card_index=21224
+err = 0 errno = 2 and slot_num = 0
+card_index=21224
+pfm_enable_emgmt_interface:276
+err = 0 errno = 2 and slot_num = 0
+card_index=21224
+Installing klm_fcfwd.
+klm_fcfwd installed successfully.
+device /dev/fcfwd installed
+Installing VDC module ... done
+Creating the VDC device node ... done
+58.63: eMMC Device found.
+58.63: card has mmc
+58.64: Making OBFL character devices for mmc
+58.76: Before mounting blkoops
+58.77: After mounting blkoops
+60.44: creating mnt sr_img
+e2fsck: Bad magic number in super-block while trying to open /dev/mtdblock0
+/dev/mtdblock0: 
+The superblock could not be read or does not describe a correct ext2
+filesystem.  If the device is valid and it really contains an ext2
+filesystem (and not swap or ufs or something else), then the superblock
+is corrupt, and you might try running e2fsck with an alternate superblock:
+    e2fsck -b 8193 <device>
+
+NVRAM block device is not clean (8), reinitializing.
+mke2fs 1.42.9 (28-Dec-2013)
+Filesystem label=nvram_mtd
+OS type: Linux
+Block size=1024 (log=0)
+Fragment size=1024 (log=0)
+Stride=0 blocks, Stripe width=0 blocks
+1024 inodes, 4096 blocks
+204 blocks (4.98%) reserved for the super user
+First data block=1
+Maximum filesystem blocks=4194304
+1 block group
+8192 blocks per group, 8192 fragments per group
+1024 inodes per group
+
+Checking for bad blocks (read-only test):   0.00% done, 0:00 elapsed. (0/0/0 errors) 10.94% done, 0:01 elapsed. (0/0/0 errors) 23.44% done, 0:02 elapsed. (0/0/0 errors) 35.95% done, 0:03 elapsed. (0/0/0 errors) 48.45% done, 0:04 elapsed. (0/0/0 errors) 64.08% done, 0:05 elapsed. (0/0/0 errors) 79.71% done, 0:06 elapsed. (0/0/0 errors) 95.34% done, 0:07 elapsed. (0/0/0 errors)done                                                 
+Allocating group tables: 0/1   done                            
+Writing inode tables: 0/1   done                            
+Writing superblocks and filesystem accounting information: 0/1   done
+
+e2fsck: Bad magic number in super-block while trying to open /dev/mtdblock0
+/dev/mtdblock0: 
+The superblock could not be read or does not describe a correct ext2
+filesystem.  If the device is valid and it really contains an ext2
+filesystem (and not swap or ufs or something else), then the superblock
+is corrupt, and you might try running e2fsck with an alternate superblock:
+    e2fsck -b 8193 <device>
+
+NVRAM block device has unrecoverable error (8).
+./
+./
+./
+./
+The startup-config won't be used until the next reboot.
+/isanboot/sbin/merge-passwd: line 68: [: too many arguments
+/isanboot/sbin/merge-passwd: line 87: [: too many arguments
+blogger: exec failed: [/isanboot/sbin/convert_etc_files_to_5_1_1.sh] No such file or directory (2).
+Installing klm_aipc_demux.
+klm_aipc_demux installed successfully.
+kernel.sysrq = 0
+kernel.core_uses_pid = 1
+kernel.printk = 1       6       1       1
+kernel.modprobe = /bin/true
+net.ipv4.conf.all.rp_filter = 0
+net.ipv4.conf.all.log_martians = 1
+net.ipv4.tcp_syncookies = 0
+net.ipv4.tcp_ecn = 0
+net.ipv4.conf.all.arp_announce = 2
+net.ipv4.conf.default.arp_announce = 2
+net.core.rmem_max = 0x8000000
+net.core.wmem_max = 0x8000000
+net.core.netdev_max_backlog = 300000
+fs.file-max = 300000
+net.ipv4.conf.default.send_redirects = 0
+net.ipv4.conf.all.send_redirects = 0
+net.ipv4.conf.default.accept_redirects = 0
+net.ipv4.conf.all.accept_redirects = 0
+net.ipv4.ip_no_pmtu_disc = 1
+net.ipv4.tcp_base_mss = 1024
+net.ipv4.tcp_rmem = 4096 87380 33554432
+net.ipv4.tcp_wmem = 4096 65536 33554432
+net.ipv4.conf.all.promote_secondaries = 1
+net.ipv4.conf.default.promote_secondaries = 1
+sysctl: cannot stat /proc/sys/net/ipv6/conf/all/kern_auto_lla: No such file or directory
+net.ipv6.neigh.default.gc_thresh1 = 4096
+net.ipv6.neigh.default.gc_thresh2 = 204800
+net.ipv6.neigh.default.gc_thresh3 = 262144
+net.ipv4.neigh.default.gc_thresh1 = 4096
+net.ipv4.neigh.default.gc_thresh2 = 204800
+net.ipv4.neigh.default.gc_thresh3 = 262144
+net.ipv6.route.gc_thresh = 131072
+net.ipv4.route.gc_thresh = 131072
+net.ipv4.conf.default.rp_filter = 2
+net.core.optmem_max = 524288
+kernel.perf_event_paranoid = -1
+kernel.panic_on_oops = 1
+vm.panic_on_oom = 1
+kernel.core_pattern = /var/sysmgr/work/core.%p
+sysctl: cannot stat /proc/sys/kernel/ns_core_pattern: No such file or directory
+fs.nfs.nlm_tcpport = 32768
+fs.nfs.nlm_udpport = 32768
+net.ipv4.ip_local_port_range = 15001 58000
+net.ipv6.conf.all.autoconf = 0
+net.ipv6.conf.default.autoconf = 0
+net.ipv6.conf.all.accept_ra = 0
+net.ipv6.conf.default.accept_ra = 0
+net.ipv6.conf.all.router_solicitations = 0
+net.ipv6.conf.default.router_solicitations = 0
+net.ipv6.conf.all.disable_ipv6 = 1
+net.ipv6.conf.default.disable_ipv6 = 1
+net.ipv4.ip_forward = 0
+net.ipv4.ip_default_ttl = 64
+net.ipv4.ip_no_pmtu_disc = 1
+net.ipv6.conf.all.forwarding = 0
+Start internal sshd[13935]: done
+UCS TOR files present...
+Extracting UCS TOR files ... IS_UCS: y
+Extracting TOR files ...
+..done Tue Nov 25 03:57:12 UTC 2025
+mounting pss
+Stop non-FIPS internal sshd[13935]: done
+Start FIPS internal sshd[14519]: done
+mounting plog:
+mount: can't find /mnt/plog in /etc/fstab
+mounting logflash:
+mount: can't find LABEL=nvram_mtd
+chgrp: cannot access '/usr/bin/tshark': No such file or directory
+chmod: cannot access '/usr/bin/tshark': No such file or directory
+chgrp: cannot access '/usr/bin/dumpcap': No such file or directory
+chmod: cannot access '/usr/bin/dumpcap': No such file or directory
+chgrp: cannot access '/isan/bin/dumpcap_bg_session_ringbuffer.sh': No such file or directory
+chmod: cannot access '/isan/bin/dumpcap_bg_session_ringbuffer.sh': No such file or directory
+Saving image for img-sync ...
+Parsing boot image URI
+UCS TOR files present...
+Extracting UCS TOR files ... IS_UCS: y
+Installing local RPMS
+RPM install local packages
+e2fsck 1.42.9 (28-Dec-2013)
+/bootflash/.rpmstore/.patching.img: clean, 25/50000 files, 7877/200000 blocks
+ls: cannot access *.rpm: No such file or directory
+/usr/bin/python3: can't open file '/isan/bin/persistency_checker.py': [Errno 2] No such file or directory
+ls: cannot access *.rpm: No such file or directory
+ls: cannot access *.rpm: No such file or directory
+<> doesn't have source RPM path
+Patch Repository Setup completed successfully
+Successfully extracted convert libraries
+error in renaming /isan/etc/callhome.d/alerts/avanti_NODERR_MEM_SIZE to /isan/etc/callhome.d/alerts/SVC_NODERR_MEM_SIZE/avanti_NODERR_MEM_SIZE
+error removing dir (/isan/etc/callhome.d/alerts) with error(Directory not empty)
+error in renaming /isan/etc/callhome.d/alerts/avanti_NODERR_MISSING_RES to /isan/etc/callhome.d/alerts/SVC_NODERR_MISSING_RES/avanti_NODERR_MISSING_RES
+error removing dir (/isan/etc/callhome.d/alerts) with error(Directory not empty)
+error in renaming /isan/etc/callhome.d/alerts/avanti_NODERR_PWR_DMN_ERR to /isan/etc/callhome.d/alerts/SVC_NODERR_PWR_DMN_ERR/avanti_NODERR_PWR_DMN_ERR
+error removing dir (/isan/etc/callhome.d/alerts) with error(Directory not empty)
+error in renaming /isan/etc/callhome.d/alerts/avanti_NODERR_NO_FABRIC to /isan/etc/callhome.d/alerts/SVC_NODERR_NO_FABRIC/avanti_NODERR_NO_FABRIC
+error removing dir (/isan/etc/callhome.d/alerts) with error(Directory not empty)
+error in renaming /isan/etc/callhome.d/alerts/avanti_NODERR_HDW_CONFIG to /isan/etc/callhome.d/alerts/SVC_NODERR_HDW_CONFIG/avanti_NODERR_HDW_CONFIG
+error removing dir (/isan/etc/callhome.d/alerts) with error(Directory not empty)
+error in renaming /isan/etc/callhome.d/alerts/avanti_NODERR_REPEATED_ASSERTS to /isan/etc/callhome.d/alerts/SVC_NODERR_REPEATED_ASSERTS/avanti_NODERR_REPEATED_ASSERTS
+error removing dir (/isan/etc/callhome.d/alerts) with error(Directory not empty)
+error in renaming /isan/etc/callhome.d/alerts/avanti_NODERR_DATA_CORRUPT to /isan/etc/callhome.d/alerts/SVC_NODERR_DATA_CORRUPT/avanti_NODERR_DATA_CORRUPT
+error removing dir (/isan/etc/callhome.d/alerts) with error(Directory not empty)
+error in renaming /isan/etc/callhome.d/alerts/avanti_NODERR_DATA_UNREADABLE to /isan/etc/callhome.d/alerts/SVC_NODERR_DATA_UNREADABLE/avanti_NODERR_DATA_UNREADABLE
+error removing dir (/isan/etc/callhome.d/alerts) with error(Directory not empty)
+error in renaming /isan/etc/callhome.d/alerts/avanti_NODERR_RESET_AND_REJECT to /isan/etc/callhome.d/alerts/SVC_NODERR_RESET_AND_REJECT/avanti_NODERR_RESET_AND_REJECT
+error removing dir (/isan/etc/callhome.d/alerts) with error(Directory not empty)
+error in renaming /isan/etc/callhome.d/alerts/avanti_NODERR_CR_START to /isan/etc/callhome.d/alerts/SVC_NODERR_CR_START/avanti_NODERR_CR_START
+error removing dir (/isan/etc/callhome.d/alerts) with error(Directory not empty)
+error in renaming /isan/etc/callhome.d/alerts/avanti_IC_EV_NODE_DISENFRANCHISED to /isan/etc/callhome.d/alerts/SVC_IC_EV_NODE_DISENFRANCHISED/avanti_IC_EV_NODE_DISENFRANCHISED
+error removing dir (/isan/etc/callhome.d/alerts) with error(Directory not empty)
+error in renaming /isan/etc/callhome.d/alerts/avanti_VL_ER_DEVICE_PORT_LOGIN_LOSS to /isan/etc/callhome.d/alerts/SVC_VL_ER_DEVICE_PORT_LOGIN_LOSS/avanti_VL_ER_DEVICE_PORT_LOGIN_LOSS
+error removing dir (/isan/etc/callhome.d/alerts) with error(Directory not empty)
+error in renaming /isan/etc/callhome.d/alerts/avanti_VL_ER_VLUN_EXCLUDED to /isan/etc/callhome.d/alerts/SVC_VL_ER_VLUN_EXCLUDED/avanti_VL_ER_VLUN_EXCLUDED
+error removing dir (/isan/etc/callhome.d/alerts) with error(Directory not empty)
+error in renaming /isan/etc/callhome.d/alerts/avanti_VL_ER_VLUN_DEVICE_PORT_EXCLUDED to /isan/etc/callhome.d/alerts/SVC_VL_ER_VLUN_DEVICE_PORT_EXCLUDED/avanti_VL_ER_VLUN_DEVICE_PORT_EXCLUDED
+error removing dir (/isan/etc/callhome.d/alerts) with error(Directory not empty)
+error in renaming /isan/etc/callhome.d/alerts/avanti_VL_ER_LOCAL_PORT_EXCLUDED to /isan/etc/callhome.d/alerts/SVC_VL_ER_LOCAL_PORT_EXCLUDED/avanti_VL_ER_LOCAL_PORT_EXCLUDED
+error removing dir (/isan/etc/callhome.d/alerts) with error(Directory not empty)
+error in renaming /isan/etc/callhome.d/alerts/avanti_VL_ER_LOGIN_EXCLUDED to /isan/etc/callhome.d/alerts/SVC_VL_ER_LOGIN_EXCLUDED/avanti_VL_ER_LOGIN_EXCLUDED
+error removing dir (/isan/etc/callhome.d/alerts) with error(Directory not empty)
+error in renaming /isan/etc/callhome.d/alerts/avanti_VL_ER_IO_THRESHOLD to /isan/etc/callhome.d/alerts/SVC_VL_ER_IO_THRESHOLD/avanti_VL_ER_IO_THRESHOLD
+error removing dir (/isan/etc/callhome.d/alerts) with error(Directory not empty)
+error in renaming /isan/etc/callhome.d/alerts/avanti_VL_ER_IO_MEDIUM_ERROR to /isan/etc/callhome.d/alerts/SVC_VL_ER_IO_MEDIUM_ERROR/avanti_VL_ER_IO_MEDIUM_ERROR
+error removing dir (/isan/etc/callhome.d/alerts) with error(Directory not empty)
+error in renaming /isan/etc/callhome.d/alerts/avanti_VL_ER_QUORUM_DISK_CREATION_FAILURE to /isan/etc/callhome.d/alerts/SVC_VL_ER_QUORUM_DISK_CREATION_FAILURE/avanti_VL_ER_QUORUM_DISK_CREATION_FAILURE
+error removing dir (/isan/etc/callhome.d/alerts) with error(Directory not empty)
+error in renaming /isan/etc/callhome.d/alerts/avanti_VL_ER_QUORUM_DISK_NOT_AVAILABLE to /isan/etc/callhome.d/alerts/SVC_VL_ER_QUORUM_DISK_NOT_AVAILABLE/avanti_VL_ER_QUORUM_DISK_NOT_AVAILABLE
+error removing dir (/isan/etc/callhome.d/alerts) with error(Directory not empty)
+error in renaming /isan/etc/callhome.d/alerts/avanti_VG_ER_MED_ERRS_TOO_HIGH to /isan/etc/callhome.d/alerts/SVC_VG_ER_MED_ERRS_TOO_HIGH/avanti_VG_ER_MED_ERRS_TOO_HIGH
+error removing dir (/isan/etc/callhome.d/alerts) with error(Directory not empty)
+error in renaming /isan/etc/callhome.d/alerts/avanti_VG_ER_MDISK_GROUP_OFFLINE to /isan/etc/callhome.d/alerts/SVC_VG_ER_MDISK_GROUP_OFFLINE/avanti_VG_ER_MDISK_GROUP_OFFLINE
+error removing dir (/isan/etc/callhome.d/alerts) with error(Directory not empty)
+error in renaming /isan/etc/callhome.d/alerts/avanti_VG_ER_MIGRATE_SUSPENDED to /isan/etc/callhome.d/alerts/SVC_VG_ER_MIGRATE_SUSPENDED/avanti_VG_ER_MIGRATE_SUSPENDED
+error removing dir (/isan/etc/callhome.d/alerts) with error(Directory not empty)
+error in renaming /isan/etc/callhome.d/alerts/avanti_FC_ER_MAPPING_STOPPED to /isan/etc/callhome.d/alerts/SVC_FC_ER_MAPPING_STOPPED/avanti_FC_ER_MAPPING_STOPPED
+error removing dir (/isan/etc/callhome.d/alerts) with error(Directory not empty)
+error in renaming /isan/etc/callhome.d/alerts/avanti_RC_ER_PERS to /isan/etc/callhome.d/alerts/SVC_RC_ER_PERS/avanti_RC_ER_PERS
+error removing dir (/isan/etc/callhome.d/alerts) with error(Directory not empty)
+error in renaming /isan/etc/callhome.d/alerts/avanti_RC_ER_LSYNC to /isan/etc/callhome.d/alerts/SVC_RC_ER_LSYNC/avanti_RC_ER_LSYNC
+error removing dir (/isan/etc/callhome.d/alerts) with error(Directory not empty)
+error in renaming /isan/etc/callhome.d/alerts/avanti_PL_ER_CPU_QUANTITY to /isan/etc/callhome.d/alerts/SVC_PL_ER_CPU_QUANTITY/avanti_PL_ER_CPU_QUANTITY
+error removing dir (/isan/etc/callhome.d/alerts) with error(Directory not empty)
+error in renaming /isan/etc/callhome.d/alerts/avanti_PL_ER_FC_ADAP_QUANTITY to /isan/etc/callhome.d/alerts/SVC_PL_ER_FC_ADAP_QUANTITY/avanti_PL_ER_FC_ADAP_QUANTITY
+error removing dir (/isan/etc/callhome.d/alerts) with error(Directory not empty)
+error in renaming /isan/etc/callhome.d/alerts/avanti_PL_ER_FC_ADAP_FAIL to /isan/etc/callhome.d/alerts/SVC_PL_ER_FC_ADAP_FAIL/avanti_PL_ER_FC_ADAP_FAIL
+error removing dir (/isan/etc/callhome.d/alerts) with error(Directory not empty)
+error in renaming /isan/etc/callhome.d/alerts/avanti_PL_ER_FC_PORT_QUANTITY to /isan/etc/callhome.d/alerts/SVC_PL_ER_FC_PORT_QUANTITY/avanti_PL_ER_FC_PORT_QUANTITY
+error removing dir (/isan/etc/callhome.d/alerts) with error(Directory not empty)
+error in renaming /isan/etc/callhome.d/alerts/avanti_PL_ER_CLUSTER_PATH_FAILURE to /isan/etc/callhome.d/alerts/SVC_PL_ER_CLUSTER_PATH_FAILURE/avanti_PL_ER_CLUSTER_PATH_FAILURE
+error removing dir (/isan/etc/callhome.d/alerts) with error(Directory not empty)
+error in renaming /isan/etc/callhome.d/alerts/avanti_PL_ER_DISK_FULL to /isan/etc/callhome.d/alerts/SVC_PL_ER_DISK_FULL/avanti_PL_ER_DISK_FULL
+error removing dir (/isan/etc/callhome.d/alerts) with error(Directory not empty)
+error in renaming /isan/etc/callhome.d/alerts/avanti_PL_ER_POWER_DOMAIN to /isan/etc/callhome.d/alerts/SVC_PL_ER_POWER_DOMAIN/avanti_PL_ER_POWER_DOMAIN
+error removing dir (/isan/etc/callhome.d/alerts) with error(Directory not empty)
+error in renaming /isan/etc/callhome.d/alerts/avanti_EC_OPEN_COMMITTED_FILE_FAILED to /isan/etc/callhome.d/alerts/SVC_EC_OPEN_COMMITTED_FILE_FAILED/avanti_EC_OPEN_COMMITTED_FILE_FAILED
+error removing dir (/isan/etc/callhome.d/alerts) with error(Directory not empty)
+error in renaming /isan/etc/callhome.d/alerts/avanti_EC_ER_SET_BATT_THRESHOLD_FAILED to /isan/etc/callhome.d/alerts/SVC_EC_ER_SET_BATT_THRESHOLD_FAILED/avanti_EC_ER_SET_BATT_THRESHOLD_FAILED
+error removing dir (/isan/etc/callhome.d/alerts) with error(Directory not empty)
+error in renaming /isan/etc/callhome.d/alerts/avanti_EC_ER_INVALID_BATT_CAPACITY to /isan/etc/callhome.d/alerts/SVC_EC_ER_INVALID_BATT_CAPACITY/avanti_EC_ER_INVALID_BATT_CAPACITY
+error removing dir (/isan/etc/callhome.d/alerts) with error(Directory not empty)
+error in renaming /isan/etc/callhome.d/alerts/avanti_EC_ER_ACTIVATE_CLUSTER_IP_FAILED to /isan/etc/callhome.d/alerts/SVC_EC_ER_ACTIVATE_CLUSTER_IP_FAILED/avanti_EC_ER_ACTIVATE_CLUSTER_IP_FAILED
+error removing dir (/isan/etc/callhome.d/alerts) with error(Directory not empty)
+error in renaming /isan/etc/callhome.d/alerts/avanti_EC_ER_DUMP_RESTORE_FAILED to /isan/etc/callhome.d/alerts/SVC_EC_ER_DUMP_RESTORE_FAILED/avanti_EC_ER_DUMP_RESTORE_FAILED
+error removing dir (/isan/etc/callhome.d/alerts) with error(Directory not empty)
+error in renaming /isan/etc/callhome.d/alerts/avanti_EC_ER_BATT_FAILURE to /isan/etc/callhome.d/alerts/SVC_EC_ER_BATT_FAILURE/avanti_EC_ER_BATT_FAILURE
+error removing dir (/isan/etc/callhome.d/alerts) with error(Directory not empty)
+error in renaming /isan/etc/callhome.d/alerts/avanti_EC_ER_DISK_FAILURE to /isan/etc/callhome.d/alerts/SVC_EC_ER_DISK_FAILURE/avanti_EC_ER_DISK_FAILURE
+error removing dir (/isan/etc/callhome.d/alerts) with error(Directory not empty)
+done with installation of callhome alerts in directory:/isan/etc/callhome.d/alerts
+mv: cannot stat '/isanboot/bin/vshboot': No such file or directory
+Installing klm_isan_kthread.
+klm_isan_kthread installed successfully.
+Installing klm_modlock.
+klm_modlock installed successfully.
+device /dev/modlock installed
+URIFS cleaned up successfully
+Installing klm_rwsem.
+klm_rwsem installed successfully.
+device /dev/rwsem installed
+Installing klm_pss.
+klm_pss installed successfully.
+device /dev/pssklm installed
+installing AIPC module: module=/isan/lib/modules/klm_aipc.o dev=veobc ... done
+done
+AIPC installed successfully
+Installing klm_kadb.
+klm_kadb installed successfully.
+device /dev/kadb installed
+Installing VDC module ... done
+Creating the VDC device node ... done
+VDC klm installed successfully
+MTS MFACTOR = 32
+MTS MEM SIZE = 98304
+RAM SIZE 32565036
+Setting MTS buffer pool size to 262144
+MTS buffer pool size:  262144
+Enabling MTS-OBFL for  supe
+MTS buffer pool size:  262144
+/sbin/insmod //isan/lib/modules/klm_mts.o mts_lc_type=2 mts_state_file= mem=262144 mts_obfl_log=1 mts_num_of_sync_thrds=1
+installing mts module ... 
+done
+Loading additional opcode files:
+//isan/etc/mts_core_opc.bin
+//isan/etc/mts_dce_opc.bin
+//isan/etc/mts_dme_opc.bin
+//isan/etc/mts_eth_opc.bin
+Loading additional opcode files:
+/lc/isan/etc/mts_core_opc.bin
+/lc/isan/etc/mts_eth_opc.bin
+/lc/isan/etc/mts_fc_opc.bin
+MTS installed successfully
+Installing klm_cctrli_bg.
+klm_cctrli_bg installed successfully.
+Installing klm_sup_ctrl_mc.
+klm_sup_ctrl_mc installed successfully.
+device /dev/sup_ctrl_mc installed
+Installing klm_rdn_dummy.
+klm_rdn_dummy installed successfully.
+device /dev/redun installed
+PFM installed successfully
+Installing klm_lc_diag_stat.
+klm_lc_diag_stat installed successfully.
+Installing klm_ls_notify.
+klm_ls_notify installed successfully.
+device /dev/ls_notify installed
+Inband driver installed successfully
+Inband driver installed successfully
+Restore successful
+Installing klm_kfsmutils.
+klm_kfsmutils installed successfully.
+Installing klm_sysmgr_hb.
+klm_sysmgr_hb installed successfully.
+device /dev/sysmgr_hb installed
+Installing klm_sysmgr_hb.
+klm_sysmgr_hb_lc installed successfully.
+device /dev/sysmgr_hb_lc installed
+Installing klm_kgdb.
+klm_kgdb installed successfully.
+device /dev/kgdb installed
+236.71: start_tah 0
+card_index 21224Platform: SERPENS
+240.13: Installing klm_tah.o
+240.15: Installing klm_tah. LXC_MODE=0
+klm_tah installed successfully
+UCSM image signature verification successful

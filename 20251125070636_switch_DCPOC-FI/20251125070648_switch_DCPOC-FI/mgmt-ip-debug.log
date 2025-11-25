@@ -1,0 +1,615 @@
+UCS Intersight Management
+Default namespace
+---------
+Eth1-1    Link encap:Ethernet  HWaddr 70:a9:83:0c:70:dc  
+          UP BROADCAST MULTICAST  MTU:9216  Metric:1
+          RX packets:0 errors:0 dropped:0 overruns:0 frame:0
+          TX packets:0 errors:0 dropped:0 overruns:0 carrier:0
+          collisions:0 txqueuelen:100 
+          RX bytes:0 (0.0 B)  TX bytes:0 (0.0 B)
+
+Eth1-2    Link encap:Ethernet  HWaddr 70:a9:83:0c:70:e0  
+          UP BROADCAST MULTICAST  MTU:9216  Metric:1
+          RX packets:0 errors:0 dropped:0 overruns:0 frame:0
+          TX packets:0 errors:0 dropped:0 overruns:0 carrier:0
+          collisions:0 txqueuelen:100 
+          RX bytes:0 (0.0 B)  TX bytes:0 (0.0 B)
+
+Eth1-3    Link encap:Ethernet  HWaddr 70:a9:83:0c:70:e4  
+          UP BROADCAST MULTICAST  MTU:9216  Metric:1
+          RX packets:0 errors:0 dropped:0 overruns:0 frame:0
+          TX packets:0 errors:0 dropped:0 overruns:0 carrier:0
+          collisions:0 txqueuelen:100 
+          RX bytes:0 (0.0 B)  TX bytes:0 (0.0 B)
+
+Eth1-4    Link encap:Ethernet  HWaddr 70:a9:83:0c:70:e8  
+          UP BROADCAST MULTICAST  MTU:9216  Metric:1
+          RX packets:0 errors:0 dropped:0 overruns:0 frame:0
+          TX packets:0 errors:0 dropped:0 overruns:0 carrier:0
+          collisions:0 txqueuelen:100 
+          RX bytes:0 (0.0 B)  TX bytes:0 (0.0 B)
+
+Eth1-5    Link encap:Ethernet  HWaddr 70:a9:83:0c:70:ec  
+          UP BROADCAST MULTICAST  MTU:9216  Metric:1
+          RX packets:0 errors:0 dropped:0 overruns:0 frame:0
+          TX packets:0 errors:0 dropped:0 overruns:0 carrier:0
+          collisions:0 txqueuelen:100 
+          RX bytes:0 (0.0 B)  TX bytes:0 (0.0 B)
+
+Eth1-6    Link encap:Ethernet  HWaddr 70:a9:83:0c:70:f0  
+          UP BROADCAST MULTICAST  MTU:9216  Metric:1
+          RX packets:0 errors:0 dropped:0 overruns:0 frame:0
+          TX packets:0 errors:0 dropped:0 overruns:0 carrier:0
+          collisions:0 txqueuelen:100 
+          RX bytes:0 (0.0 B)  TX bytes:0 (0.0 B)
+
+Eth1-7    Link encap:Ethernet  HWaddr 70:a9:83:0c:70:f4  
+          UP BROADCAST MULTICAST  MTU:9216  Metric:1
+          RX packets:0 errors:0 dropped:0 overruns:0 frame:0
+          TX packets:0 errors:0 dropped:0 overruns:0 carrier:0
+          collisions:0 txqueuelen:100 
+          RX bytes:0 (0.0 B)  TX bytes:0 (0.0 B)
+
+Eth1-8    Link encap:Ethernet  HWaddr 70:a9:83:0c:70:f8  
+          UP BROADCAST MULTICAST  MTU:9216  Metric:1
+          RX packets:0 errors:0 dropped:0 overruns:0 frame:0
+          TX packets:0 errors:0 dropped:0 overruns:0 carrier:0
+          collisions:0 txqueuelen:100 
+          RX bytes:0 (0.0 B)  TX bytes:0 (0.0 B)
+
+Eth1-9    Link encap:Ethernet  HWaddr 70:a9:83:0c:70:fc  
+          UP BROADCAST MULTICAST  MTU:9216  Metric:1
+          RX packets:0 errors:0 dropped:0 overruns:0 frame:0
+          TX packets:0 errors:0 dropped:0 overruns:0 carrier:0
+          collisions:0 txqueuelen:100 
+          RX bytes:0 (0.0 B)  TX bytes:0 (0.0 B)
+
+Eth1-10   Link encap:Ethernet  HWaddr 70:a9:83:0c:71:00  
+          UP BROADCAST MULTICAST  MTU:9216  Metric:1
+          RX packets:0 errors:0 dropped:0 overruns:0 frame:0
+          TX packets:0 errors:0 dropped:0 overruns:0 carrier:0
+          collisions:0 txqueuelen:100 
+          RX bytes:0 (0.0 B)  TX bytes:0 (0.0 B)
+
+Eth1-11   Link encap:Ethernet  HWaddr 70:a9:83:0c:71:04  
+          UP BROADCAST MULTICAST  MTU:9216  Metric:1
+          RX packets:0 errors:0 dropped:0 overruns:0 frame:0
+          TX packets:0 errors:0 dropped:0 overruns:0 carrier:0
+          collisions:0 txqueuelen:100 
+          RX bytes:0 (0.0 B)  TX bytes:0 (0.0 B)
+
+Eth1-12   Link encap:Ethernet  HWaddr 70:a9:83:0c:71:08  
+          UP BROADCAST MULTICAST  MTU:9216  Metric:1
+          RX packets:0 errors:0 dropped:0 overruns:0 frame:0
+          TX packets:0 errors:0 dropped:0 overruns:0 carrier:0
+          collisions:0 txqueuelen:100 
+          RX bytes:0 (0.0 B)  TX bytes:0 (0.0 B)
+
+Eth1-13   Link encap:Ethernet  HWaddr 70:a9:83:0c:71:0c  
+          UP BROADCAST MULTICAST  MTU:9216  Metric:1
+          RX packets:0 errors:0 dropped:0 overruns:0 frame:0
+          TX packets:0 errors:0 dropped:0 overruns:0 carrier:0
+          collisions:0 txqueuelen:100 
+          RX bytes:0 (0.0 B)  TX bytes:0 (0.0 B)
+
+Eth1-14   Link encap:Ethernet  HWaddr 70:a9:83:0c:71:10  
+          UP BROADCAST MULTICAST  MTU:9216  Metric:1
+          RX packets:0 errors:0 dropped:0 overruns:0 frame:0
+          TX packets:0 errors:0 dropped:0 overruns:0 carrier:0
+          collisions:0 txqueuelen:100 
+          RX bytes:0 (0.0 B)  TX bytes:0 (0.0 B)
+
+Eth1-15   Link encap:Ethernet  HWaddr 70:a9:83:0c:71:14  
+          UP BROADCAST MULTICAST  MTU:9216  Metric:1
+          RX packets:0 errors:0 dropped:0 overruns:0 frame:0
+          TX packets:0 errors:0 dropped:0 overruns:0 carrier:0
+          collisions:0 txqueuelen:100 
+          RX bytes:0 (0.0 B)  TX bytes:0 (0.0 B)
+
+Eth1-16   Link encap:Ethernet  HWaddr 70:a9:83:0c:71:18  
+          UP BROADCAST MULTICAST  MTU:9216  Metric:1
+          RX packets:0 errors:0 dropped:0 overruns:0 frame:0
+          TX packets:0 errors:0 dropped:0 overruns:0 carrier:0
+          collisions:0 txqueuelen:100 
+          RX bytes:0 (0.0 B)  TX bytes:0 (0.0 B)
+
+Eth1-17   Link encap:Ethernet  HWaddr 70:a9:83:0c:71:1c  
+          UP BROADCAST MULTICAST  MTU:9216  Metric:1
+          RX packets:0 errors:0 dropped:0 overruns:0 frame:0
+          TX packets:0 errors:0 dropped:0 overruns:0 carrier:0
+          collisions:0 txqueuelen:100 
+          RX bytes:0 (0.0 B)  TX bytes:0 (0.0 B)
+
+Eth1-18   Link encap:Ethernet  HWaddr 70:a9:83:0c:71:20  
+          UP BROADCAST MULTICAST  MTU:9216  Metric:1
+          RX packets:0 errors:0 dropped:0 overruns:0 frame:0
+          TX packets:0 errors:0 dropped:0 overruns:0 carrier:0
+          collisions:0 txqueuelen:100 
+          RX bytes:0 (0.0 B)  TX bytes:0 (0.0 B)
+
+Eth1-19   Link encap:Ethernet  HWaddr 70:a9:83:0c:71:24  
+          UP BROADCAST MULTICAST  MTU:9216  Metric:1
+          RX packets:0 errors:0 dropped:0 overruns:0 frame:0
+          TX packets:0 errors:0 dropped:0 overruns:0 carrier:0
+          collisions:0 txqueuelen:100 
+          RX bytes:0 (0.0 B)  TX bytes:0 (0.0 B)
+
+Eth1-20   Link encap:Ethernet  HWaddr 70:a9:83:0c:71:28  
+          UP BROADCAST MULTICAST  MTU:9216  Metric:1
+          RX packets:0 errors:0 dropped:0 overruns:0 frame:0
+          TX packets:0 errors:0 dropped:0 overruns:0 carrier:0
+          collisions:0 txqueuelen:100 
+          RX bytes:0 (0.0 B)  TX bytes:0 (0.0 B)
+
+Eth1-21   Link encap:Ethernet  HWaddr 70:a9:83:0c:71:2c  
+          UP BROADCAST MULTICAST  MTU:9216  Metric:1
+          RX packets:0 errors:0 dropped:0 overruns:0 frame:0
+          TX packets:0 errors:0 dropped:0 overruns:0 carrier:0
+          collisions:0 txqueuelen:100 
+          RX bytes:0 (0.0 B)  TX bytes:0 (0.0 B)
+
+Eth1-22   Link encap:Ethernet  HWaddr 70:a9:83:0c:71:30  
+          UP BROADCAST MULTICAST  MTU:9216  Metric:1
+          RX packets:0 errors:0 dropped:0 overruns:0 frame:0
+          TX packets:0 errors:0 dropped:0 overruns:0 carrier:0
+          collisions:0 txqueuelen:100 
+          RX bytes:0 (0.0 B)  TX bytes:0 (0.0 B)
+
+Eth1-23   Link encap:Ethernet  HWaddr 70:a9:83:0c:71:34  
+          UP BROADCAST MULTICAST  MTU:9216  Metric:1
+          RX packets:0 errors:0 dropped:0 overruns:0 frame:0
+          TX packets:0 errors:0 dropped:0 overruns:0 carrier:0
+          collisions:0 txqueuelen:100 
+          RX bytes:0 (0.0 B)  TX bytes:0 (0.0 B)
+
+Eth1-24   Link encap:Ethernet  HWaddr 70:a9:83:0c:71:38  
+          UP BROADCAST MULTICAST  MTU:9216  Metric:1
+          RX packets:0 errors:0 dropped:0 overruns:0 frame:0
+          TX packets:0 errors:0 dropped:0 overruns:0 carrier:0
+          collisions:0 txqueuelen:100 
+          RX bytes:0 (0.0 B)  TX bytes:0 (0.0 B)
+
+Eth1-25   Link encap:Ethernet  HWaddr 70:a9:83:0c:71:3c  
+          UP BROADCAST MULTICAST  MTU:9216  Metric:1
+          RX packets:0 errors:0 dropped:0 overruns:0 frame:0
+          TX packets:0 errors:0 dropped:0 overruns:0 carrier:0
+          collisions:0 txqueuelen:100 
+          RX bytes:0 (0.0 B)  TX bytes:0 (0.0 B)
+
+Eth1-26   Link encap:Ethernet  HWaddr 70:a9:83:0c:71:40  
+          UP BROADCAST MULTICAST  MTU:9216  Metric:1
+          RX packets:0 errors:0 dropped:0 overruns:0 frame:0
+          TX packets:0 errors:0 dropped:0 overruns:0 carrier:0
+          collisions:0 txqueuelen:100 
+          RX bytes:0 (0.0 B)  TX bytes:0 (0.0 B)
+
+Eth1-27   Link encap:Ethernet  HWaddr 70:a9:83:0c:71:44  
+          UP BROADCAST MULTICAST  MTU:9216  Metric:1
+          RX packets:0 errors:0 dropped:0 overruns:0 frame:0
+          TX packets:0 errors:0 dropped:0 overruns:0 carrier:0
+          collisions:0 txqueuelen:100 
+          RX bytes:0 (0.0 B)  TX bytes:0 (0.0 B)
+
+Eth1-28   Link encap:Ethernet  HWaddr 70:a9:83:0c:71:48  
+          UP BROADCAST MULTICAST  MTU:9216  Metric:1
+          RX packets:0 errors:0 dropped:0 overruns:0 frame:0
+          TX packets:0 errors:0 dropped:0 overruns:0 carrier:0
+          collisions:0 txqueuelen:100 
+          RX bytes:0 (0.0 B)  TX bytes:0 (0.0 B)
+
+Eth1-29   Link encap:Ethernet  HWaddr 70:a9:83:0c:71:4c  
+          UP BROADCAST MULTICAST  MTU:9216  Metric:1
+          RX packets:0 errors:0 dropped:0 overruns:0 frame:0
+          TX packets:0 errors:0 dropped:0 overruns:0 carrier:0
+          collisions:0 txqueuelen:100 
+          RX bytes:0 (0.0 B)  TX bytes:0 (0.0 B)
+
+Eth1-30   Link encap:Ethernet  HWaddr 70:a9:83:0c:71:50  
+          UP BROADCAST MULTICAST  MTU:9216  Metric:1
+          RX packets:0 errors:0 dropped:0 overruns:0 frame:0
+          TX packets:0 errors:0 dropped:0 overruns:0 carrier:0
+          collisions:0 txqueuelen:100 
+          RX bytes:0 (0.0 B)  TX bytes:0 (0.0 B)
+
+Eth1-31   Link encap:Ethernet  HWaddr 70:a9:83:0c:71:54  
+          UP BROADCAST MULTICAST  MTU:9216  Metric:1
+          RX packets:0 errors:0 dropped:0 overruns:0 frame:0
+          TX packets:0 errors:0 dropped:0 overruns:0 carrier:0
+          collisions:0 txqueuelen:100 
+          RX bytes:0 (0.0 B)  TX bytes:0 (0.0 B)
+
+Eth1-32   Link encap:Ethernet  HWaddr 70:a9:83:0c:71:58  
+          UP BROADCAST MULTICAST  MTU:9216  Metric:1
+          RX packets:0 errors:0 dropped:0 overruns:0 frame:0
+          TX packets:0 errors:0 dropped:0 overruns:0 carrier:0
+          collisions:0 txqueuelen:100 
+          RX bytes:0 (0.0 B)  TX bytes:0 (0.0 B)
+
+Eth1-33   Link encap:Ethernet  HWaddr 70:a9:83:0c:71:5c  
+          UP BROADCAST MULTICAST  MTU:9216  Metric:1
+          RX packets:0 errors:0 dropped:0 overruns:0 frame:0
+          TX packets:0 errors:0 dropped:0 overruns:0 carrier:0
+          collisions:0 txqueuelen:100 
+          RX bytes:0 (0.0 B)  TX bytes:0 (0.0 B)
+
+Eth1-34   Link encap:Ethernet  HWaddr 70:a9:83:0c:71:60  
+          UP BROADCAST MULTICAST  MTU:9216  Metric:1
+          RX packets:0 errors:0 dropped:0 overruns:0 frame:0
+          TX packets:0 errors:0 dropped:0 overruns:0 carrier:0
+          collisions:0 txqueuelen:100 
+          RX bytes:0 (0.0 B)  TX bytes:0 (0.0 B)
+
+Eth1-35   Link encap:Ethernet  HWaddr 70:a9:83:0c:71:64  
+          UP BROADCAST MULTICAST  MTU:9216  Metric:1
+          RX packets:0 errors:0 dropped:0 overruns:0 frame:0
+          TX packets:0 errors:0 dropped:0 overruns:0 carrier:0
+          collisions:0 txqueuelen:100 
+          RX bytes:0 (0.0 B)  TX bytes:0 (0.0 B)
+
+Eth1-36   Link encap:Ethernet  HWaddr 70:a9:83:0c:71:68  
+          UP BROADCAST MULTICAST  MTU:9216  Metric:1
+          RX packets:0 errors:0 dropped:0 overruns:0 frame:0
+          TX packets:0 errors:0 dropped:0 overruns:0 carrier:0
+          collisions:0 txqueuelen:100 
+          RX bytes:0 (0.0 B)  TX bytes:0 (0.0 B)
+
+Vlan1     Link encap:Ethernet  HWaddr 70:a9:83:0c:70:db  
+          UP BROADCAST MULTICAST  MTU:1500  Metric:1
+          RX packets:0 errors:0 dropped:0 overruns:0 frame:0
+          TX packets:0 errors:0 dropped:0 overruns:0 carrier:0
+          collisions:0 txqueuelen:100 
+          RX bytes:0 (0.0 B)  TX bytes:0 (0.0 B)
+
+bond0     Link encap:Ethernet  HWaddr 70:a9:83:0c:70:d4  
+          inet addr:127.12.0.1  Bcast:127.12.255.255  Mask:255.255.0.0
+          UP BROADCAST RUNNING MASTER MULTICAST  MTU:2500  Metric:1
+          RX packets:8575 errors:0 dropped:0 overruns:0 frame:0
+          TX packets:8659 errors:0 dropped:0 overruns:0 carrier:0
+          collisions:0 txqueuelen:0 
+          RX bytes:1415611 (1.3 MiB)  TX bytes:1445581 (1.3 MiB)
+
+br-1      Link encap:Ethernet  HWaddr 4e:e4:6c:47:c5:b4  
+          UP BROADCAST MULTICAST  MTU:9216  Metric:1
+          RX packets:0 errors:0 dropped:0 overruns:0 frame:0
+          TX packets:0 errors:0 dropped:0 overruns:0 carrier:0
+          collisions:0 txqueuelen:0 
+          RX bytes:0 (0.0 B)  TX bytes:0 (0.0 B)
+
+dummy0    Link encap:Ethernet  HWaddr fe:1e:fe:8a:a3:0c  
+          BROADCAST NOARP  MTU:1500  Metric:1
+          RX packets:0 errors:0 dropped:0 overruns:0 frame:0
+          TX packets:0 errors:0 dropped:0 overruns:0 carrier:0
+          collisions:0 txqueuelen:0 
+          RX bytes:0 (0.0 B)  TX bytes:0 (0.0 B)
+
+dummy1    Link encap:Ethernet  HWaddr 1a:42:f1:ca:cf:e0  
+          BROADCAST NOARP  MTU:1500  Metric:1
+          RX packets:0 errors:0 dropped:0 overruns:0 frame:0
+          TX packets:0 errors:0 dropped:0 overruns:0 carrier:0
+          collisions:0 txqueuelen:0 
+          RX bytes:0 (0.0 B)  TX bytes:0 (0.0 B)
+
+dummy2    Link encap:Ethernet  HWaddr 6e:11:2b:eb:61:7f  
+          BROADCAST NOARP  MTU:1500  Metric:1
+          RX packets:0 errors:0 dropped:0 overruns:0 frame:0
+          TX packets:0 errors:0 dropped:0 overruns:0 carrier:0
+          collisions:0 txqueuelen:0 
+          RX bytes:0 (0.0 B)  TX bytes:0 (0.0 B)
+
+dummy3    Link encap:Ethernet  HWaddr de:b3:93:df:20:83  
+          BROADCAST NOARP  MTU:1500  Metric:1
+          RX packets:0 errors:0 dropped:0 overruns:0 frame:0
+          TX packets:0 errors:0 dropped:0 overruns:0 carrier:0
+          collisions:0 txqueuelen:0 
+          RX bytes:0 (0.0 B)  TX bytes:0 (0.0 B)
+
+eth3      Link encap:Ethernet  HWaddr 70:a9:83:0c:70:d4  
+          UP BROADCAST RUNNING SLAVE MULTICAST  MTU:2500  Metric:1
+          RX packets:8574 errors:0 dropped:0 overruns:0 frame:0
+          TX packets:8658 errors:0 dropped:0 overruns:0 carrier:0
+          collisions:0 txqueuelen:0 
+          RX bytes:1415565 (1.3 MiB)  TX bytes:1445555 (1.3 MiB)
+
+eth4      Link encap:Ethernet  HWaddr 70:a9:83:0c:70:d4  
+          UP BROADCAST RUNNING SLAVE MULTICAST  MTU:2500  Metric:1
+          RX packets:1 errors:0 dropped:0 overruns:0 frame:0
+          TX packets:10 errors:0 dropped:0 overruns:0 carrier:0
+          collisions:0 txqueuelen:0 
+          RX bytes:46 (46.0 B)  TX bytes:764 (764.0 B)
+
+eth100    Link encap:Ethernet  HWaddr 70:a9:83:0c:70:d4  
+          UP BROADCAST RUNNING MULTICAST  MTU:2500  Metric:1
+          RX packets:149489 errors:0 dropped:0 overruns:0 frame:0
+          TX packets:95357 errors:0 dropped:0 overruns:0 carrier:0
+          collisions:0 txqueuelen:1000 
+          RX bytes:16420659 (15.6 MiB)  TX bytes:81389537 (77.6 MiB)
+
+gre0      Link encap:UNSPEC  HWaddr 00-00-00-00-30-30-30-00-00-00-00-00-00-00-00-00  
+          NOARP  MTU:1476  Metric:1
+          RX packets:0 errors:0 dropped:0 overruns:0 frame:0
+          TX packets:0 errors:0 dropped:0 overruns:0 carrier:0
+          collisions:0 txqueuelen:0 
+          RX bytes:0 (0.0 B)  TX bytes:0 (0.0 B)
+
+gretap0   Link encap:Ethernet  HWaddr 00:00:00:00:00:00  
+          BROADCAST MULTICAST  MTU:1462  Metric:1
+          RX packets:0 errors:0 dropped:0 overruns:0 frame:0
+          TX packets:0 errors:0 dropped:0 overruns:0 carrier:0
+          collisions:0 txqueuelen:1000 
+          RX bytes:0 (0.0 B)  TX bytes:0 (0.0 B)
+
+ip6gre0   Link encap:UNSPEC  HWaddr 00-00-00-00-00-00-00-00-00-00-00-00-00-00-00-00  
+          NOARP  MTU:1448  Metric:1
+          RX packets:0 errors:0 dropped:0 overruns:0 frame:0
+          TX packets:0 errors:0 dropped:0 overruns:0 carrier:0
+          collisions:0 txqueuelen:0 
+          RX bytes:0 (0.0 B)  TX bytes:0 (0.0 B)
+
+ip6tnl0   Link encap:UNSPEC  HWaddr 00-00-00-00-00-00-00-00-00-00-00-00-00-00-00-00  
+          NOARP  MTU:1452  Metric:1
+          RX packets:0 errors:0 dropped:0 overruns:0 frame:0
+          TX packets:0 errors:0 dropped:0 overruns:0 carrier:0
+          collisions:0 txqueuelen:0 
+          RX bytes:0 (0.0 B)  TX bytes:0 (0.0 B)
+
+kim-data  Link encap:Ethernet  HWaddr 44:45:41:44:00:00  
+          UP BROADCAST RUNNING MULTICAST  MTU:9400  Metric:1
+          RX packets:394 errors:0 dropped:28 overruns:0 frame:0
+          TX packets:383 errors:0 dropped:8 overruns:0 carrier:0
+          collisions:0 txqueuelen:1000 
+          RX bytes:140264 (136.9 KiB)  TX bytes:114764 (112.0 KiB)
+
+kimctrl   Link encap:Ethernet  HWaddr 00:00:00:00:00:00  
+          BROADCAST MULTICAST  MTU:1500  Metric:1
+          RX packets:0 errors:0 dropped:0 overruns:0 frame:0
+          TX packets:0 errors:0 dropped:0 overruns:0 carrier:0
+          collisions:0 txqueuelen:1000 
+          RX bytes:0 (0.0 B)  TX bytes:0 (0.0 B)
+
+lcndgnl   Link encap:Ethernet  HWaddr 00:00:00:00:00:00  
+          BROADCAST MULTICAST  MTU:1500  Metric:1
+          RX packets:0 errors:0 dropped:0 overruns:0 frame:0
+          TX packets:0 errors:0 dropped:0 overruns:0 carrier:0
+          collisions:0 txqueuelen:1000 
+          RX bytes:0 (0.0 B)  TX bytes:0 (0.0 B)
+
+lo        Link encap:Local Loopback  
+          inet addr:127.0.0.1  Mask:255.255.0.0
+          inet6 addr: ::1/128 Scope:Host
+          UP LOOPBACK RUNNING  MTU:65536  Metric:1
+          RX packets:1701 errors:0 dropped:0 overruns:0 frame:0
+          TX packets:1701 errors:0 dropped:0 overruns:0 carrier:0
+          collisions:0 txqueuelen:0 
+          RX bytes:198529 (193.8 KiB)  TX bytes:198529 (193.8 KiB)
+
+md5dev    Link encap:Ethernet  HWaddr 00:00:00:00:00:00  
+          BROADCAST MULTICAST  MTU:1500  Metric:1
+          RX packets:0 errors:0 dropped:0 overruns:0 frame:0
+          TX packets:0 errors:0 dropped:0 overruns:0 carrier:0
+          collisions:0 txqueuelen:1000 
+          RX bytes:0 (0.0 B)  TX bytes:0 (0.0 B)
+
+mti       Link encap:Ethernet  HWaddr 00:00:00:00:1b:07  
+          UP BROADCAST  MTU:9212  Metric:1
+          RX packets:0 errors:0 dropped:0 overruns:0 frame:0
+          TX packets:0 errors:0 dropped:0 overruns:0 carrier:0
+          collisions:0 txqueuelen:100 
+          RX bytes:0 (0.0 B)  TX bytes:0 (0.0 B)
+
+muxif     Link encap:Ethernet  HWaddr 00:00:00:01:01:01  
+          UP BROADCAST RUNNING MULTICAST  MTU:1500  Metric:1
+          RX packets:0 errors:0 dropped:0 overruns:0 frame:0
+          TX packets:9 errors:0 dropped:0 overruns:0 carrier:0
+          collisions:0 txqueuelen:0 
+          RX bytes:0 (0.0 B)  TX bytes:990 (990.0 B)
+
+netflow-intf Link encap:Ethernet  HWaddr 00:00:00:00:1b:05  
+          UP BROADCAST  MTU:9212  Metric:1
+          RX packets:0 errors:0 dropped:0 overruns:0 frame:0
+          TX packets:0 errors:0 dropped:0 overruns:0 carrier:0
+          collisions:0 txqueuelen:100 
+          RX bytes:0 (0.0 B)  TX bytes:0 (0.0 B)
+
+pmn       Link encap:Ethernet  HWaddr 00:00:00:00:1b:06  
+          UP BROADCAST  MTU:9212  Metric:1
+          RX packets:0 errors:0 dropped:0 overruns:0 frame:0
+          TX packets:0 errors:0 dropped:0 overruns:0 carrier:0
+          collisions:0 txqueuelen:100 
+          RX bytes:0 (0.0 B)  TX bytes:0 (0.0 B)
+
+ps-diag   Link encap:Ethernet  HWaddr 00:00:00:00:1b:02  
+          UP BROADCAST RUNNING  MTU:9212  Metric:1
+          RX packets:0 errors:0 dropped:0 overruns:0 frame:0
+          TX packets:916 errors:0 dropped:0 overruns:0 carrier:0
+          collisions:0 txqueuelen:100 
+          RX bytes:0 (0.0 B)  TX bytes:596454 (582.4 KiB)
+
+ps-eobc   Link encap:Ethernet  HWaddr 00:00:00:00:01:01  
+          UP BROADCAST RUNNING MULTICAST  MTU:1500  Metric:1
+          RX packets:0 errors:0 dropped:0 overruns:0 frame:0
+          TX packets:0 errors:0 dropped:0 overruns:0 carrier:0
+          collisions:0 txqueuelen:1000 
+          RX bytes:0 (0.0 B)  TX bytes:0 (0.0 B)
+
+ps-inb    Link encap:Ethernet  HWaddr 00:00:00:01:01:01  
+          UP BROADCAST RUNNING MULTICAST  MTU:9400  Metric:1
+          RX packets:916 errors:0 dropped:0 overruns:0 frame:0
+          TX packets:925 errors:0 dropped:0 overruns:0 carrier:0
+          collisions:0 txqueuelen:1000 
+          RX bytes:589558 (575.7 KiB)  TX bytes:563068 (549.8 KiB)
+
+ps-sup-eth1 Link encap:Ethernet  HWaddr 00:00:00:00:1b:03  
+          UP BROADCAST RUNNING  MTU:9212  Metric:1
+          RX packets:0 errors:0 dropped:0 overruns:0 frame:0
+          TX packets:0 errors:0 dropped:0 overruns:0 carrier:0
+          collisions:0 txqueuelen:100 
+          RX bytes:0 (0.0 B)  TX bytes:0 (0.0 B)
+
+sflow     Link encap:Ethernet  HWaddr 00:00:00:00:1b:04  
+          UP BROADCAST RUNNING  MTU:9212  Metric:1
+          RX packets:0 errors:0 dropped:0 overruns:0 frame:0
+          TX packets:0 errors:0 dropped:0 overruns:0 carrier:0
+          collisions:0 txqueuelen:100 
+          RX bytes:0 (0.0 B)  TX bytes:0 (0.0 B)
+
+ssx-intf  Link encap:Ethernet  HWaddr 00:00:00:00:1b:06  
+          UP BROADCAST  MTU:9212  Metric:1
+          RX packets:0 errors:0 dropped:0 overruns:0 frame:0
+          TX packets:0 errors:0 dropped:0 overruns:0 carrier:0
+          collisions:0 txqueuelen:100 
+          RX bytes:0 (0.0 B)  TX bytes:0 (0.0 B)
+
+tahoe0    Link encap:Ethernet  HWaddr 44:45:41:44:42:45  
+          UP BROADCAST RUNNING MULTICAST  MTU:9400  Metric:1
+          RX packets:916 errors:0 dropped:0 overruns:0 frame:0
+          TX packets:925 errors:0 dropped:0 overruns:0 carrier:0
+          collisions:0 txqueuelen:1000 
+          RX bytes:606046 (591.8 KiB)  TX bytes:566768 (553.4 KiB)
+
+tap2000   Link encap:Ethernet  HWaddr c6:80:a5:bf:5a:7f  
+          inet addr:127.40.1.1  Bcast:127.40.1.255  Mask:255.255.255.0
+          UP BROADCAST RUNNING MULTICAST  MTU:1500  Metric:1
+          RX packets:0 errors:0 dropped:0 overruns:0 frame:0
+          TX packets:0 errors:0 dropped:0 overruns:0 carrier:0
+          collisions:0 txqueuelen:1000 
+          RX bytes:0 (0.0 B)  TX bytes:0 (0.0 B)
+
+tap-inb   Link encap:Ethernet  HWaddr 66:b1:41:4a:aa:a9  
+          UP BROADCAST MULTICAST  MTU:1500  Metric:1
+          RX packets:0 errors:0 dropped:0 overruns:0 frame:0
+          TX packets:0 errors:0 dropped:0 overruns:0 carrier:0
+          collisions:0 txqueuelen:500 
+          RX bytes:0 (0.0 B)  TX bytes:0 (0.0 B)
+
+tunl0     Link encap:IPIP Tunnel  HWaddr   
+          NOARP  MTU:1480  Metric:1
+          RX packets:0 errors:0 dropped:0 overruns:0 frame:0
+          TX packets:0 errors:0 dropped:0 overruns:0 carrier:0
+          collisions:0 txqueuelen:0 
+          RX bytes:0 (0.0 B)  TX bytes:0 (0.0 B)
+
+veobc     Link encap:Ethernet  HWaddr 00:00:00:00:01:01  
+          inet addr:127.1.1.250  Bcast:127.1.1.255  Mask:255.255.255.0
+          UP BROADCAST RUNNING  MTU:1494  Metric:1
+          RX packets:0 errors:0 dropped:0 overruns:0 frame:0
+          TX packets:259 errors:0 dropped:0 overruns:0 carrier:0
+          collisions:0 txqueuelen:0 
+          RX bytes:0 (0.0 B)  TX bytes:181170 (176.9 KiB)
+
+veobc:0   Link encap:Ethernet  HWaddr 00:00:00:00:01:01  
+          inet addr:127.15.1.250  Bcast:127.15.1.255  Mask:255.255.255.0
+          UP BROADCAST RUNNING  MTU:1494  Metric:1
+
+veth0-1   Link encap:Ethernet  HWaddr 4e:e4:6c:47:c5:b4  
+          UP BROADCAST MULTICAST  MTU:9216  Metric:1
+          RX packets:0 errors:0 dropped:0 overruns:0 frame:0
+          TX packets:0 errors:0 dropped:0 overruns:0 carrier:0
+          collisions:0 txqueuelen:1000 
+          RX bytes:0 (0.0 B)  TX bytes:0 (0.0 B)
+
+veth1-1   Link encap:Ethernet  HWaddr 66:f9:59:b5:68:e3  
+          BROADCAST MULTICAST  MTU:9216  Metric:1
+          RX packets:0 errors:0 dropped:0 overruns:0 frame:0
+          TX packets:0 errors:0 dropped:0 overruns:0 carrier:0
+          collisions:0 txqueuelen:1000 
+          RX bytes:0 (0.0 B)  TX bytes:0 (0.0 B)
+
+vlan4043  Link encap:Ethernet  HWaddr 00:00:00:01:01:01  
+          inet addr:127.7.254.1  Bcast:127.7.255.255  Mask:255.255.0.0
+          inet6 addr: fe80::200:ff:fe01:101/64 Scope:Link
+          UP BROADCAST RUNNING MULTICAST  MTU:1500  Metric:1
+          RX packets:0 errors:0 dropped:0 overruns:0 frame:0
+          TX packets:5 errors:0 dropped:0 overruns:0 carrier:0
+          collisions:0 txqueuelen:0 
+          RX bytes:0 (0.0 B)  TX bytes:450 (450.0 B)
+
+vlan4044  Link encap:Ethernet  HWaddr 00:00:00:01:01:01  
+          inet addr:127.5.254.1  Bcast:127.5.255.255  Mask:255.255.0.0
+          inet6 addr: fe80::200:ff:fe01:101/64 Scope:Link
+          UP BROADCAST RUNNING MULTICAST  MTU:1496  Metric:1
+          RX packets:0 errors:0 dropped:0 overruns:0 frame:0
+          TX packets:4 errors:0 dropped:0 overruns:0 carrier:0
+          collisions:0 txqueuelen:0 
+          RX bytes:0 (0.0 B)  TX bytes:360 (360.0 B)
+
+vlan4046  Link encap:Ethernet  HWaddr 00:00:00:01:01:01  
+          inet addr:127.14.254.1  Bcast:127.14.255.255  Mask:255.255.0.0
+          UP BROADCAST RUNNING MULTICAST  MTU:1496  Metric:1
+          RX packets:0 errors:0 dropped:0 overruns:0 frame:0
+          TX packets:0 errors:0 dropped:0 overruns:0 carrier:0
+          collisions:0 txqueuelen:0 
+          RX bytes:0 (0.0 B)  TX bytes:0 (0.0 B)
+
+vlan4047  Link encap:Ethernet  HWaddr 00:00:00:01:01:01  
+          inet addr:127.9.0.1  Bcast:127.9.255.255  Mask:255.255.0.0
+          UP BROADCAST RUNNING MULTICAST  MTU:1496  Metric:1
+          RX packets:0 errors:0 dropped:0 overruns:0 frame:0
+          TX packets:0 errors:0 dropped:0 overruns:0 carrier:0
+          collisions:0 txqueuelen:0 
+          RX bytes:0 (0.0 B)  TX bytes:0 (0.0 B)
+
+
+Management namespace
+-------------
+eth1      Link encap:Ethernet  HWaddr 70:a9:83:0c:70:d4  
+          inet addr:198.18.153.11  Bcast:198.18.191.255  Mask:255.255.192.0
+          inet6 addr: fe80::72a9:83ff:fe0c:70d4/64 Scope:Link
+          UP BROADCAST RUNNING MULTICAST  MTU:1500  Metric:1
+          RX packets:140883 errors:0 dropped:524 overruns:0 frame:0
+          TX packets:34915 errors:0 dropped:0 overruns:0 carrier:0
+          collisions:0 txqueuelen:0 
+          RX bytes:12312320 (11.7 MiB)  TX bytes:76144634 (72.6 MiB)
+
+gre0      Link encap:UNSPEC  HWaddr 00-00-00-00-30-30-30-00-00-00-00-00-00-00-00-00  
+          NOARP  MTU:1476  Metric:1
+          RX packets:0 errors:0 dropped:0 overruns:0 frame:0
+          TX packets:0 errors:0 dropped:0 overruns:0 carrier:0
+          collisions:0 txqueuelen:0 
+          RX bytes:0 (0.0 B)  TX bytes:0 (0.0 B)
+
+gretap0   Link encap:Ethernet  HWaddr 00:00:00:00:00:00  
+          BROADCAST MULTICAST  MTU:1462  Metric:1
+          RX packets:0 errors:0 dropped:0 overruns:0 frame:0
+          TX packets:0 errors:0 dropped:0 overruns:0 carrier:0
+          collisions:0 txqueuelen:1000 
+          RX bytes:0 (0.0 B)  TX bytes:0 (0.0 B)
+
+ip6gre0   Link encap:UNSPEC  HWaddr 00-00-00-00-00-00-00-00-00-00-00-00-00-00-00-00  
+          NOARP  MTU:1448  Metric:1
+          RX packets:0 errors:0 dropped:0 overruns:0 frame:0
+          TX packets:0 errors:0 dropped:0 overruns:0 carrier:0
+          collisions:0 txqueuelen:0 
+          RX bytes:0 (0.0 B)  TX bytes:0 (0.0 B)
+
+ip6tnl0   Link encap:UNSPEC  HWaddr 00-00-00-00-00-00-00-00-00-00-00-00-00-00-00-00  
+          NOARP  MTU:1452  Metric:1
+          RX packets:0 errors:0 dropped:0 overruns:0 frame:0
+          TX packets:0 errors:0 dropped:0 overruns:0 carrier:0
+          collisions:0 txqueuelen:0 
+          RX bytes:0 (0.0 B)  TX bytes:0 (0.0 B)
+
+lo        Link encap:Local Loopback  
+          inet addr:127.0.0.1  Mask:255.0.0.0
+          inet6 addr: ::1/128 Scope:Host
+          UP LOOPBACK RUNNING  MTU:65536  Metric:1
+          RX packets:3489 errors:0 dropped:0 overruns:0 frame:0
+          TX packets:3489 errors:0 dropped:0 overruns:0 carrier:0
+          collisions:0 txqueuelen:0 
+          RX bytes:5525326 (5.2 MiB)  TX bytes:5525326 (5.2 MiB)
+
+tap2001   Link encap:Ethernet  HWaddr b2:dd:89:11:93:72  
+          inet addr:127.40.1.2  Bcast:127.40.1.255  Mask:255.255.255.0
+          UP BROADCAST RUNNING MULTICAST  MTU:1500  Metric:1
+          RX packets:0 errors:0 dropped:0 overruns:0 frame:0
+          TX packets:0 errors:0 dropped:0 overruns:0 carrier:0
+          collisions:0 txqueuelen:1000 
+          RX bytes:0 (0.0 B)  TX bytes:0 (0.0 B)
+
+tunl0     Link encap:IPIP Tunnel  HWaddr   
+          NOARP  MTU:1480  Metric:1
+          RX packets:0 errors:0 dropped:0 overruns:0 frame:0
+          TX packets:0 errors:0 dropped:0 overruns:0 carrier:0
+          collisions:0 txqueuelen:0 
+          RX bytes:0 (0.0 B)  TX bytes:0 (0.0 B)
+
+

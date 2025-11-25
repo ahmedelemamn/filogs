@@ -1,0 +1,34 @@
+UCS Intersight Management
+Fetching the audit logs..
+
+{User:admin SessionID:gvtZmQwYGsEtV5klkMMZ2YkMemBQAJbKLssHkY6VDEE= Timestamp:2025-11-25 04:08:23.537700315 +0000 UTC Event:Created Type:API Request:/Login}
+{User:admin SessionID:gvtZmQwYGsEtV5klkMMZ2YkMemBQAJbKLssHkY6VDEE= Timestamp:2025-11-25 04:08:36.735773913 +0000 UTC Event:Created Type:API Request:/connector/Connect Body: {}}
+{User:admin SessionID:gvtZmQwYGsEtV5klkMMZ2YkMemBQAJbKLssHkY6VDEE= Timestamp:2025-11-25 04:09:02.767282702 +0000 UTC Event:Modified Type:API Request:/connector/CommConfigs Body: {"NtpServers":["198.18.128.1"]}}
+{User:admin SessionID:29032 Timestamp:2025-11-25 04:09:25.744826441 +0000 UTC Event:Created Type:CLI Request:Login}
+{User:admin SessionID:gvtZmQwYGsEtV5klkMMZ2YkMemBQAJbKLssHkY6VDEE= Timestamp:2025-11-25 04:09:49.974642308 +0000 UTC Event:Modified Type:API Request:/connector/CommConfigs Body: {"NtpServers":["198.18.128.1"]}}
+{User:admin SessionID:gvtZmQwYGsEtV5klkMMZ2YkMemBQAJbKLssHkY6VDEE= Timestamp:2025-11-25 04:09:51.058766998 +0000 UTC Event:Created Type:API Request:/connector/Connect Body: {}}
+{User:admin SessionID:29032 Timestamp:2025-11-25 04:11:07.923279079 +0000 UTC Event:Created Type:CLI Request:cluster-start}
+{User:admin SessionID:gvtZmQwYGsEtV5klkMMZ2YkMemBQAJbKLssHkY6VDEE= Timestamp:2025-11-25 04:11:13.035773423 +0000 UTC Event:Created Type:API Request:/connector/Connect Body: {}}
+{User:show SessionID:10024 Timestamp:2025-11-25 04:20:47.759970441 +0000 UTC Event:Created Type:CLI Request:Login}
+{User:pmon SessionID:10059 Timestamp:2025-11-25 04:20:48.091145425 +0000 UTC Event:Created Type:CLI Request:Login}
+{User:admin SessionID:gvtZmQwYGsEtV5klkMMZ2YkMemBQAJbKLssHkY6VDEE= Timestamp:2025-11-25 04:53:35.430112044 +0000 UTC Event:Created Type:API Request:/connector/Connect Body: {}}
+{User:admin SessionID:gvtZmQwYGsEtV5klkMMZ2YkMemBQAJbKLssHkY6VDEE= Timestamp:2025-11-25 04:57:34.900465576 +0000 UTC Event:Created Type:API Request:/connector/Connect Body: {}}
+{User:admin SessionID:22158 Timestamp:2025-11-25 05:01:58.120950681 +0000 UTC Event:Created Type:CLI Request:Login}
+{User:admin SessionID:15276 Timestamp:2025-11-25 06:33:15.180377056 +0000 UTC Event:Created Type:CLI Request:Login}
+{User:admin SessionID:q-EJ0qN0-ou6j-3J8N3OR2g72mHvDxFOV9LxYVrrezE= Timestamp:2025-11-25 06:44:30.724180897 +0000 UTC Event:Created Type:API Request:/Login}
+{User:admin SessionID:q-EJ0qN0-ou6j-3J8N3OR2g72mHvDxFOV9LxYVrrezE= Timestamp:2025-11-25 06:47:15.505542335 +0000 UTC Event:Modified Type:API Request:/connector/CommConfigs Body: {"NameServers":["198.18.133.1","1.1.1.1"],"DomainName":"dcloud.cisco.com"}}
+{User:admin SessionID:q-EJ0qN0-ou6j-3J8N3OR2g72mHvDxFOV9LxYVrrezE= Timestamp:2025-11-25 06:47:16.58829007 +0000 UTC Event:Created Type:API Request:/connector/Connect Body: {}}
+{User:admin SessionID:q-EJ0qN0-ou6j-3J8N3OR2g72mHvDxFOV9LxYVrrezE= Timestamp:2025-11-25 06:48:52.437105265 +0000 UTC Event:Modified Type:API Request:/connector/Systems Body: {"AdminState":false}}
+{User:admin SessionID:q-EJ0qN0-ou6j-3J8N3OR2g72mHvDxFOV9LxYVrrezE= Timestamp:2025-11-25 06:48:53.461444035 +0000 UTC Event:Created Type:API Request:/connector/Connect Body: {}}
+{User:admin SessionID:q-EJ0qN0-ou6j-3J8N3OR2g72mHvDxFOV9LxYVrrezE= Timestamp:2025-11-25 06:49:27.799333367 +0000 UTC Event:Modified Type:API Request:/connector/Systems Body: {"AdminState":true}}
+{User:admin SessionID:q-EJ0qN0-ou6j-3J8N3OR2g72mHvDxFOV9LxYVrrezE= Timestamp:2025-11-25 06:50:29.874968678 +0000 UTC Event:Modified Type:API Request:/connector/CommConfigs Body: {"NameServers":["198.18.133.1"],"DomainName":"dcloud.cisco.com"}}
+{User:admin SessionID:q-EJ0qN0-ou6j-3J8N3OR2g72mHvDxFOV9LxYVrrezE= Timestamp:2025-11-25 06:50:30.968658889 +0000 UTC Event:Created Type:API Request:/connector/Connect Body: {}}
+{User:admin SessionID:q-EJ0qN0-ou6j-3J8N3OR2g72mHvDxFOV9LxYVrrezE= Timestamp:2025-11-25 07:02:20.670579719 +0000 UTC Event:Modified Type:API Request:/connector/CommConfigs Body: {"NameServers":["198.18.133.1","9.9.9.9"],"DomainName":"dcloud.cisco.com"}}
+{User:admin SessionID:q-EJ0qN0-ou6j-3J8N3OR2g72mHvDxFOV9LxYVrrezE= Timestamp:2025-11-25 07:02:21.764997544 +0000 UTC Event:Created Type:API Request:/connector/Connect Body: {}}
+{User:admin SessionID:q-EJ0qN0-ou6j-3J8N3OR2g72mHvDxFOV9LxYVrrezE= Timestamp:2025-11-25 07:04:00.327393738 +0000 UTC Event:Created Type:API Request:/connector/Connect Body: {}}
+{User:admin SessionID:q-EJ0qN0-ou6j-3J8N3OR2g72mHvDxFOV9LxYVrrezE= Timestamp:2025-11-25 07:04:08.549503906 +0000 UTC Event:Created Type:API Request:/connector/Connect Body: {}}
+{User:admin SessionID:q-EJ0qN0-ou6j-3J8N3OR2g72mHvDxFOV9LxYVrrezE= Timestamp:2025-11-25 07:04:23.065758447 +0000 UTC Event:Modified Type:API Request:/connector/CommConfigs Body: {"NameServers":["198.18.133.1","8.8.8.8"],"DomainName":"dcloud.cisco.com"}}
+{User:admin SessionID:q-EJ0qN0-ou6j-3J8N3OR2g72mHvDxFOV9LxYVrrezE= Timestamp:2025-11-25 07:04:30.941875537 +0000 UTC Event:Modified Type:API Request:/connector/CommConfigs Body: {"NameServers":["198.18.133.1","8.8.8.8"],"DomainName":"dcloud.cisco.com"}}
+{User:admin SessionID:q-EJ0qN0-ou6j-3J8N3OR2g72mHvDxFOV9LxYVrrezE= Timestamp:2025-11-25 07:04:37.963328689 +0000 UTC Event:Created Type:API Request:/connector/Connect Body: {}}
+{User:admin SessionID:_nKChghAJg7wGWSv5neK5oFpjSJrNUCJgpQQQWh-4ek= Timestamp:2025-11-25 07:08:23.246680175 +0000 UTC Event:Created Type:API Request:/Login}
+{User:admin SessionID:_nKChghAJg7wGWSv5neK5oFpjSJrNUCJgpQQQWh-4ek= Timestamp:2025-11-25 07:08:35.642394925 +0000 UTC Event:Created Type:API Request:/connector/Connect Body: {}}

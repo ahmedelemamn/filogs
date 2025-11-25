@@ -1,0 +1,31 @@
+{
+  "AccountOwnershipState": "Not Claimed",
+  "AccountOwnershipUser": "",
+  "AccountOwnershipTime": "0001-01-01T00:00:00Z",
+  "AccountOwnershipId": "",
+  "DomainGroupMoid": "",
+  "AccountMoid": "",
+  "CloudDns": "svc.intersight.com",
+  "CloudDnsList": [
+    "svc.intersight.com",
+    "svc-static1.intersight.com",
+    "svc.ucs-connect.com",
+    "svc-static1.ucs-connect.com"
+  ],
+  "CloudCert": "",
+  "UserCloudCerts": {},
+  "Identity": "",
+  "CloudEnabled": true,
+  "ReadOnlyMode": false,
+  "LocalConfigLockout": false,
+  "TunneledKVM": false,
+  "HttpProxy": {
+    "ProxyHost": "",
+    "ProxyPort": 0,
+    "Preference": 0,
+    "ProxyType": "Disabled"
+  },
+  "LogLevel": "info",
+  "DbVersion": 1,
+  "AutoUpgradeAdminState": "Automatic"
+}

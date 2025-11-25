@@ -1,0 +1,1784 @@
++ declare -F set_pre_login_banner
++ set_pre_login_banner
++ local model
+++ awk -F= '/model/ {print $NF; exit}' /opt/db/sam.config
++ model=UCS-FI-6536
++ case "${model}" in
++ local file=/ucs/etc/issue.ucsdefault.5gfi
++ '[' -f /ucs/etc/issue.ucsdefault.5gfi ']'
++ tail -n1 /ucs/etc/issue.ucsdefault.5gfi
++ cp -f /etc/issue /etc/issue.console
++ '[' '!' -f /tmp/is_ism_startup ']'
++ touch /etc/ism-container
++ applyDnsConfig
+++ cat /opt/db/sam.config
+++ grep dnsServer
+++ awk -F = '{print $2}'
++ DNS_SERVER=198.18.133.1
++ '[' -z 198.18.133.1 ']'
++ DNS_CONFIG=/tmp/dnsConfig.vsh
++ echo 'vrf context management'
++ echo 'ip name-server 198.18.133.1'
++ /sbin/ip netns exec default /isan/bin/vsh -r /tmp/dnsConfig.vsh
+++ cat /opt/db/sam.config
+++ grep domainName
+++ awk -F = '{print $2}'
++ DOMAIN_NAME=dcloud.cisco.com
++ '[' -z dcloud.cisco.com ']'
++ DOMAIN_NAME_CONFIG=/tmp/dnsDomainConfig.vsh
++ echo 'vrf context management'
++ echo 'ip domain-name dcloud.cisco.com'
++ /sbin/ip netns exec default /isan/bin/vsh -r /tmp/dnsDomainConfig.vsh
++ /ism/bin/copy_iom_images.sh
+VSH FETCH
+SWITCH IMAGE NAME=ucs-6400-k9-system.9.3.5.I43.5d.bin
+SWITCH IMAGE DIRECTORY=/bootflash/intersight-cache/681c9e2f6567613101de8418/5c4a74693935687776d94f98
+CHASSIS4_IMG = /bootflash/intersight-cache/681c9e2f6567613101de8418/5c4a74693935687776d94f98/chassis4.img
+Chassis2.img not found, searching for chassis_soquel image
+CHASSIS_SOQUEL_IMG = /bootflash/intersight-cache/681c9e2f6567613101de8418/5c4a74693935687776d94f98/chassis_soquel.img
+CHASSIS5_IMG = /bootflash/intersight-cache/681c9e2f6567613101de8418/5c4a74693935687776d94f98/chassis5.img
+CHASSIS3_IMG = /bootflash/intersight-cache/681c9e2f6567613101de8418/5c4a74693935687776d94f98/chassis3.img
++ cp -f /isan/etc/ssh_host_rsa_key /isan/etc/ssh_host_rsa_key.pub /ism/etc/
++ '[' '!' -d /opt/ssh_keys/samdme ']'
++ chmod 600 /etc/ssh/ssh_host_rsa_key
++ /ism/etc/init.d/sshd-mgmt start
+Already started
++ echo 'Configuring internal network..'
+Configuring internal network..
++ '[' -f /isan/bin/show-tech-cmds-ucs.txt ']'
+++ cat /opt/db/sam.config
+++ grep switchFabric
+++ awk -F = '{print $2}'
++ FI_SIDE=B
++ echo 'executing infra nw setup with side B'
+executing infra nw setup with side B
++ /ism/bin/infra-nw-setup.sh B 1
++ grep UCSM_CMNDS_C /etc/sudoers
++ '[' 0 -ne 0 ']'
++ /ism/bin/initInterfaces.sh
+done
++ echo 'Configuring internal network completed..'
+Configuring internal network completed..
++ echo 1
+/ism/bin/ism_startup.sh: line 225: /proc/sys/net/ipv6/conf/all/kern_auto_lla: No such file or directory
++ echo 1
+/ism/bin/ism_startup.sh: line 226: /proc/sys/net/ipv6/conf/vlan4043/kern_auto_lla: No such file or directory
++ echo 1
+/ism/bin/ism_startup.sh: line 227: /proc/sys/net/ipv6/conf/vlan4044/kern_auto_lla: No such file or directory
++ echo 0
++ echo 0
++ echo 0
++ echo 1
+/ism/bin/ism_startup.sh: line 232: /proc/sys/net/ipv6/conf/vlan4044/kern_auto_lla: No such file or directory
+++ sysctl -n net.ipv4.tcp_syncookies
++ val=1
++ [[ 1 -ne 1 ]]
++ /sbin/ifconfig vlan4044 down
++ /sbin/ifconfig vlan4044 up
++ /sbin/ifconfig vlan4043 down
++ /sbin/ifconfig vlan4043 up
++ ln -s /bootflash/intersight-cache /var/sysmgr/ftp/intersight-cache
++ cat /isan/etc/pmon.conf.orig
++ echo ''
++ cat /ism/etc/pmon.conf.new /ism/etc/pmon.conf
+/********************************************************************
+ *
+ *      File:  pmon.conf.sam
+ *      Name:
+ *
+ *      Description:
+ *      List of services managed by pmon
+ *
+ *      Copyright (c) 2013-2017, 2023 by Cisco Systems, Inc.  All rights reserved.
+ *
+ *       ALL RIGHTS RESERVED. THESE SOURCE FILES ARE THE SOLE PROPERTY
+ *       OF NUOVA SYTEMS, Inc. AND CONTAIN CONFIDENTIAL  AND PROPRIETARY
+ *       INFORMATION.  REPRODUCTION OR DUPLICATION BY ANY MEANS OF ANY
+ *       PORTION OF THIS SOFTWARE WITHOUT PRIOR WRITTEN CONSENT OF
+ *       NUOVA SYSTEMS, Inc. IS STRICTLY PROHIBITED.
+ *
+ * $Id: $
+ * $Source: $
+ * ---------------------------------------------------------------
+ ********************************************************************/
+name=svc_sam_samcproxy
+cwd=/bootflash/sysdebug/coremgmt/sam_dump
+command=/ucs/isan/sam/bin/svc_sam_samcproxy
+args=--s proxy --x
+retries=4
+heapsize=288358400
+heapsize16g=1510503300
+nicepriority=3
+
+name=svc_sam_samcstatsproxy
+cwd=/bootflash/sysdebug/coremgmt/sam_dump
+command=/ucs/isan/sam/bin/svc_sam_samcproxy
+args=--s statsproxy --x
+retries=4
+heapsize=288358400
+heapsize16g=786432000
+nicepriority=3
+
+#VSZ limit ~99MB
+name=mtuTune
+cwd=/bootflash/sysdebug/coremgmt/sam_dump
+command=/isan/bin/mtuTune.py
+retries=10
+heapsize=99000000
+heapsize16g=99000000
+nicepriority=3
+
+name=svc_sam_samcproxy
+cwd=/bootflash/sysdebug/coremgmt/sam_dump
+command=/ucs/isan/sam/bin/svc_sam_samcproxy
+args=--s proxy --x
+retries=4
+heapsize=786432000
+heapsize16g=1510503300
+nicepriority=3
+
+name=svc_sam_samcstatsproxy
+cwd=/bootflash/sysdebug/coremgmt/sam_dump
+command=/ucs/isan/sam/bin/svc_sam_samcproxy
+args=--s statsproxy --x
+retries=4
+heapsize=786432000
+heapsize16g=786432000
+nicepriority=3
+
+name=proxyserver
+cwd=/bootflash/sysdebug/coremgmt/sam_dump
+command=/ism/bin/proxyserver
+retries=4
+heapsize=2883584400
+heapsize16g=7864322000
+nicepriority=3
+
+name=api-explorer
+cwd=/bootflash/sysdebug/coremgmt/sam_dump
+command=/ism/bin/api_explorer.sh
+retries=4
+heapsize=2883584400
+heapsize16g=7864322000
+nicepriority=3
+
+name=periodic-helper
+cwd=/bootflash/sysdebug/coremgmt/sam_dump
+command=/ism/bin/cleanup-satmgr-trace-log.sh
+retries=4
+heapsize=536870912
+heapsize16g=536870912
+nicepriority=3
++ '[' '!' -f /isan/etc/local-rest-cookie.txt ']'
++ '[' '!' -f /etc/pam.d/sshd.nxos ']'
++ cp /etc/pam.d/sshd /etc/pam.d/sshd.nxos
++ cp /etc/pam.d/login /etc/pam.d/login.nxos
++ cp /etc/pam.d/passwd /etc/pam.d/passwd.nxos
++ cp /etc/pam.d/passwd.ism /etc/pam.d/passwd
++ /usr/bin/chsh -s /ism/etc/ism-admin-shell admin
++ '[' -d /workspace/techsupport ']'
++ mkdir -p /workspace/techsupport
++ echo 'no feature ssh'
++ /isan/bin/vsh -r /bootflash/.disable-ssh
++ echo 'Executing Embedded event management policy '
+Executing Embedded event management policy 
++ chmod 755 /ism/etc/event_mgmt_policies
++ /isan/bin/vsh -r /ism/etc/event_mgmt_policies
++ RES=0
++ '[' 0 -eq 0 ']'
+++ date -u
++ echo 'Tue Nov 25 04:08:32 UTC 2025' ':Successfully executed vsh  and created event management policy'
++ declare -F set_default_syslog_configuration
++ set_default_syslog_configuration
++ local CFG_FILE=/bootflash/.default_syslog_cfg
++ echo 'logging logfile messages 2'
++ echo 'no logging monitor'
++ echo 'no logging console'
++ /isan/bin/vsh -r /bootflash/.default_syslog_cfg
++ sleep 1
++ '[' -f /isan/bin/show-tech-cmds-ucs.txt ']'
++ '[' -f /isan/bin/ucs_nx_64bit.txt ']'
++ echo 'Executing switch feature commands for iplusb'
+Executing switch feature commands for iplusb
++ /isan/bin/vsh -r /ism/etc/sam_virt_plugin_cmds_4gfi_iplusb
+
+ Stub Library libcli-fm.so could not be opened
+ *** /isan/lib/libcli-fm.so: undefined symbol: libsatmgr_file_logging_enabled ***
+
+ Stub Library libcli-fm.so could not be opened
+ *** /isan/lib/libcli-fm.so: undefined symbol: libsatmgr_file_logging_enabled ***
+Warning: Management ACLs configured will not be effective for HTTP services. Please use iptables to restrict access.
+Syntax error while parsing 'errdisable recovery cause dcbx-error'
+
+Syntax error while parsing 'errdisable recovery cause inline-power'
+
++ echo 'Enabling port security for KB'
+Enabling port security for KB
++ PS_URI=http://127.0.0.1:8080/api_local/mo/sys.json
++ PS_DATA='{portsecurityPortSecurity:{attributes:{dn:sys/portsec}}}'
++ REST_COOKIE=/isan/etc/local-rest-cookie.txt
++ /sbin/ip netns exec default /ism/bin/curl -g -b /isan/etc/local-rest-cookie.txt -X POST --data '{portsecurityPortSecurity:{attributes:{dn:sys/portsec}}}' http://127.0.0.1:8080/api_local/mo/sys.json
+  % Total    % Received % Xferd  Average Speed   Time    Time     Time  Current
+                                 Dload  Upload   Total   Spent    Left  Speed
+  0     0    0     0    0     0      0      0 --:--:-- --:--:-- --:--:--     0100    69    0    13  100    56   3250  14000 --:--:-- --:--:-- --:--:-- 17250
+{"imdata":[]}+ configureFexMgmtCmd
++ CMC_VLAN=4044
++ VLAN4044_SW_IPV4_ADDR=127.5.254.1
++ VLAN4044_SW_IPV6_ADDR=fe80::200:ff:fe01:101
++ MODE=2
++ EPDS_PORT=9753
++ CFG_FILE=/bootflash/.fex-mgmt.cmd
+++ cat /opt/db/sam.config
+++ grep systemID
+++ cut -d= -f 2
++ CLUSTER_ID=36860ae0-befb-4694-82bc-9cc8a18b7987
+++ cat /opt/db/sam.config
+++ grep switchFabric
+++ cut -d= -f 2
++ FI_SIDE=B
++ '[' B == A ']'
++ FI_SIDE_NUM=2
++ echo 'fex management-instance 36860ae0-befb-4694-82bc-9cc8a18b7987 fabric 2 rsvd-vlan 4044 mode 2 ipv4 127.5.254.1/16 ipv6 fe80::200:ff:fe01:101/64 epds-port 9753'
++ /isan/bin/vsh -r /bootflash/.fex-mgmt.cmd
++ getMaxVPGroups
++ VP_CMD='show system internal eltm vp-groups max-supported'
++ VP_GRP_COUNT_FILE=/tmp/max-vp-groups
++ /isan/bin/vsh -c 'show system internal eltm vp-groups max-supported'
+Max Supported VP Groups: 183
++ '[' 0 -eq 0 ']'
++ /isan/bin/vsh -c 'show system internal eltm vp-groups max-supported'
++ grep -o '[0-9]*'
++ /ism/bin/configureOui.sh /ism /ism/etc/oui_list.txt
++ /ism/bin/configureOui.sh /ism /opt/db/oui_manual_config.txt
++ chmod 755 /
++ chmod 755 /mnt/pss
++ /ism/bin/initMgmtInterface.sh
++ '[' '!' -f /opt/certstore/default.crt ']'
++ [[ -f /bootflash/.ucsx_direct ]]
+++ /sbin/ip -f inet6 add show dev vlan4044
+++ grep inet6
+++ awk '{ print $2 }'
+++ cut -d/ -f1
+++ xargs
++ ll_addr=fe80::200:ff:fe01:101
++ '[' -n fe80::200:ff:fe01:101 ']'
++ echo 'ucs-infra ipv6-mgmt-ip fe80::200:ff:fe01:101 infra-vlan 4044 adaptor-vlan 4043 epds-port 9753'
++ /isan/bin/vsh -r /bootflash/.config_ll_addr
++ INFRA_VLAN_CFG=/tmp/.infra_vlans
++ echo 'no vlan 4043-4047'
++ echo 'vlan 4043-4047'
++ /sbin/ip netns exec default /isan/bin/vsh -r /tmp/.infra_vlans
++ '[' -f /ism/bin/start-ina-handler.sh ']'
++ /ism/bin/start-ina-handler.sh
++ /ism/etc/init.d/ism_web start
+Running image is 64 bit nxos. Will use 64 bit ism webserver.
+Already started
++ ifconfig
++ echo 'Starting TFTPD'
+Starting TFTPD
++ /ism/etc/init.d/ism.tftp start
+Already started
++ echo 'Starting NTPD'
+Starting NTPD
++ rm -f /etc/ntp.conf
++ /ism/etc/init.d/ntpd start
+Already started
++ chmod 6555 /ism/bin/exec_connector_upgrade
++ chmod 6555 /ism/bin/exec_plugin_upgrade
++ extract_connector
++ echo 'Extracting connector'
+Extracting connector
++ tmpExtDir=/spare/tmpIsmConnector
++ '[' '!' -d /spare ']'
++ mkdir -p /spare/tmpIsmConnector
++ connector_img=/opt/tmpmgmtextractdir/isan/plugin_img/ucs-fi-ism-connector
++ '[' -f /opt/tmpmgmtextractdir/isan/plugin_img/ucs-fi-ism-connector ']'
++ '[' -f /opt/tmpmgmtextractdir/isan/plugin_img/connector.tgz ']'
++ /bin/tar zxpmvf /opt/tmpmgmtextractdir/isan/plugin_img/connector.tgz -C /spare/tmpIsmConnector
+/bin/tar: Removing leading `/' from member names
+/
+VERSION
+bin/
+bin/conn_process_state.sh
+bin/connector_ctl
+bin/nxos_ism
+bin/nxos_ism_dc
+etc/
+etc/messages/
+etc/messages/apollo/
+etc/messages/apollo/apollo-en.yaml
+etc/messages/dolphin/
+etc/messages/dolphin/dolphin-en.yaml
+etc/messages/infra/
+etc/messages/infra/en.yaml
+etc/pmon.conn.general.conf
+install-connector.sh
+startup.sh
+ui/
+ui/assets/
+ui/assets/fonts/
+ui/assets/fonts/Montserrat-normal-700.woff
+ui/assets/fonts/Roboto-normal-300.woff
+ui/assets/fonts/Roboto-normal-400.woff
+ui/assets/fonts/Roboto-normal-500.woff
+ui/assets/fonts/fonts.css
+ui/assets/fonts/roboto-mono-v22-latin-600.woff
+ui/assets/fonts/roboto-mono-v22-latin-regular.woff
+ui/assets/fonts.list
+ui/assets/framed-styles.scss
+ui/assets/new-theme.css
+ui/assets/styles/
+ui/assets/styles/framed-styles.scss
+ui/assets/styles/new-theme.css
+ui/build/
+ui/build/12475.js
+ui/build/12475.js.gz
+ui/build/72153.js
+ui/build/72153.js.gz
+ui/build/76191.js
+ui/build/76191.js.gz
+ui/build/base-bundle-light.js
+ui/build/base-bundle-light.js.LICENSE.txt
+ui/build/base-bundle-light.js.LICENSE.txt.gz
+ui/build/base-bundle-light.js.gz
+ui/build/base-bundle.js
+ui/build/base-bundle.js.LICENSE.txt
+ui/build/base-bundle.js.LICENSE.txt.gz
+ui/build/base-bundle.js.gz
+ui/build/ucs-icon-HPOA-dark.js
+ui/build/ucs-icon-HPOA-dark.js.gz
+ui/build/ucs-icon-HPOA.js
+ui/build/ucs-icon-HPOA.js.gz
+ui/build/ucs-icon-Validation-Failed.js
+ui/build/ucs-icon-Validation-Failed.js.gz
+ui/build/ucs-icon-Verified.js
+ui/build/ucs-icon-Verified.js.gz
+ui/build/ucs-icon-acknowledge.js
+ui/build/ucs-icon-acknowledge.js.gz
+ui/build/ucs-icon-action-required-animated.js
+ui/build/ucs-icon-action-required-animated.js.gz
+ui/build/ucs-icon-action-required-small.js
+ui/build/ucs-icon-action-required-small.js.gz
+ui/build/ucs-icon-action-required.js
+ui/build/ucs-icon-action-required.js.gz
+ui/build/ucs-icon-adapter.js
+ui/build/ucs-icon-adapter.js.gz
+ui/build/ucs-icon-adhoc-action.js
+ui/build/ucs-icon-adhoc-action.js.gz
+ui/build/ucs-icon-admin.js
+ui/build/ucs-icon-admin.js.gz
+ui/build/ucs-icon-administration-blue.js
+ui/build/ucs-icon-administration-blue.js.gz
+ui/build/ucs-icon-administration-isnd.js
+ui/build/ucs-icon-administration-isnd.js.gz
+ui/build/ucs-icon-administration-v2.js
+ui/build/ucs-icon-administration-v2.js.gz
+ui/build/ucs-icon-administration.js
+ui/build/ucs-icon-administration.js.gz
+ui/build/ucs-icon-align-flow.js
+ui/build/ucs-icon-align-flow.js.gz
+ui/build/ucs-icon-analyze.js
+ui/build/ucs-icon-analyze.js.gz
+ui/build/ucs-icon-api.js
+ui/build/ucs-icon-api.js.gz
+ui/build/ucs-icon-apic-dark.js
+ui/build/ucs-icon-apic-dark.js.gz
+ui/build/ucs-icon-apic.js
+ui/build/ucs-icon-apic.js.gz
+ui/build/ucs-icon-app-dynamic-full-dark.js
+ui/build/ucs-icon-app-dynamic-full-dark.js.gz
+ui/build/ucs-icon-app-dynamic-full.js
+ui/build/ucs-icon-app-dynamic-full.js.gz
+ui/build/ucs-icon-arrow-chevron-left.js
+ui/build/ucs-icon-arrow-chevron-left.js.gz
+ui/build/ucs-icon-arrow-dir-left.js
+ui/build/ucs-icon-arrow-dir-left.js.gz
+ui/build/ucs-icon-arrow-dir-right.js
+ui/build/ucs-icon-arrow-dir-right.js.gz
+ui/build/ucs-icon-arrow-jump-left.js
+ui/build/ucs-icon-arrow-jump-left.js.gz
+ui/build/ucs-icon-arrow-jump-right.js
+ui/build/ucs-icon-arrow-jump-right.js.gz
+ui/build/ucs-icon-arrow-left.js
+ui/build/ucs-icon-arrow-left.js.gz
+ui/build/ucs-icon-arrow-right-big.js
+ui/build/ucs-icon-arrow-right-big.js.gz
+ui/build/ucs-icon-arrow-right-short.js
+ui/build/ucs-icon-arrow-right-short.js.gz
+ui/build/ucs-icon-arrow-right.js
+ui/build/ucs-icon-arrow-right.js.gz
+ui/build/ucs-icon-arrow-up.js
+ui/build/ucs-icon-arrow-up.js.gz
+ui/build/ucs-icon-arrow.js
+ui/build/ucs-icon-arrow.js.gz
+ui/build/ucs-icon-asterisk.js
+ui/build/ucs-icon-asterisk.js.gz
+ui/build/ucs-icon-authentication.js
+ui/build/ucs-icon-authentication.js.gz
+ui/build/ucs-icon-aws-dark.js
+ui/build/ucs-icon-aws-dark.js.gz
+ui/build/ucs-icon-aws.js
+ui/build/ucs-icon-aws.js.gz
+ui/build/ucs-icon-azure-full-dark.js
+ui/build/ucs-icon-azure-full-dark.js.gz
+ui/build/ucs-icon-azure-full.js
+ui/build/ucs-icon-azure-full.js.gz
+ui/build/ucs-icon-back.js
+ui/build/ucs-icon-back.js.gz
+ui/build/ucs-icon-backup.js
+ui/build/ucs-icon-backup.js.gz
+ui/build/ucs-icon-bad.js
+ui/build/ucs-icon-bad.js.gz
+ui/build/ucs-icon-bar-chart.js
+ui/build/ucs-icon-bar-chart.js.gz
+ui/build/ucs-icon-bell-bk.js
+ui/build/ucs-icon-bell-bk.js.gz
+ui/build/ucs-icon-bell-crossed-out.js
+ui/build/ucs-icon-bell-crossed-out.js.gz
+ui/build/ucs-icon-bell-isnd-ga.js
+ui/build/ucs-icon-bell-isnd-ga.js.gz
+ui/build/ucs-icon-bell-isnd.js
+ui/build/ucs-icon-bell-isnd.js.gz
+ui/build/ucs-icon-bell-ringing.js
+ui/build/ucs-icon-bell-ringing.js.gz
+ui/build/ucs-icon-bell.js
+ui/build/ucs-icon-bell.js.gz
+ui/build/ucs-icon-blue-dot-bk.js
+ui/build/ucs-icon-blue-dot-bk.js.gz
+ui/build/ucs-icon-book.js
+ui/build/ucs-icon-book.js.gz
+ui/build/ucs-icon-broadcom-dark.js
+ui/build/ucs-icon-broadcom-dark.js.gz
+ui/build/ucs-icon-broadcom.js
+ui/build/ucs-icon-broadcom.js.gz
+ui/build/ucs-icon-bubbles.js
+ui/build/ucs-icon-bubbles.js.gz
+ui/build/ucs-icon-bulb-sm.js
+ui/build/ucs-icon-bulb-sm.js.gz
+ui/build/ucs-icon-bulb.js
+ui/build/ucs-icon-bulb.js.gz
+ui/build/ucs-icon-burger.js
+ui/build/ucs-icon-burger.js.gz
+ui/build/ucs-icon-calendar.js
+ui/build/ucs-icon-calendar.js.gz
+ui/build/ucs-icon-catalog.js
+ui/build/ucs-icon-catalog.js.gz
+ui/build/ucs-icon-change-sm.js
+ui/build/ucs-icon-change-sm.js.gz
+ui/build/ucs-icon-chart-add.js
+ui/build/ucs-icon-chart-add.js.gz
+ui/build/ucs-icon-chart.js
+ui/build/ucs-icon-chart.js.gz
+ui/build/ucs-icon-chassis.js
+ui/build/ucs-icon-chassis.js.gz
+ui/build/ucs-icon-chat.js
+ui/build/ucs-icon-chat.js.gz
+ui/build/ucs-icon-check-circle-bk.js
+ui/build/ucs-icon-check-circle-bk.js.gz
+ui/build/ucs-icon-check-spinner-bk.js
+ui/build/ucs-icon-check-spinner-bk.js.gz
+ui/build/ucs-icon-check-spinner-loader-70-bk.js
+ui/build/ucs-icon-check-spinner-loader-70-bk.js.gz
+ui/build/ucs-icon-check-spinner-positive-mark-bk.js
+ui/build/ucs-icon-check-spinner-positive-mark-bk.js.gz
+ui/build/ucs-icon-checkbox-check.js
+ui/build/ucs-icon-checkbox-check.js.gz
+ui/build/ucs-icon-checked.js
+ui/build/ucs-icon-checked.js.gz
+ui/build/ucs-icon-cisco-blue-dark.js
+ui/build/ucs-icon-cisco-blue-dark.js.gz
+ui/build/ucs-icon-cisco-blue.js
+ui/build/ucs-icon-cisco-blue.js.gz
+ui/build/ucs-icon-cisco-logo-bk.js
+ui/build/ucs-icon-cisco-logo-bk.js.gz
+ui/build/ucs-icon-cisco.js
+ui/build/ucs-icon-cisco.js.gz
+ui/build/ucs-icon-clipboard.js
+ui/build/ucs-icon-clipboard.js.gz
+ui/build/ucs-icon-clone.js
+ui/build/ucs-icon-clone.js.gz
+ui/build/ucs-icon-close.js
+ui/build/ucs-icon-close.js.gz
+ui/build/ucs-icon-cloud.js
+ui/build/ucs-icon-cloud.js.gz
+ui/build/ucs-icon-cluster.js
+ui/build/ucs-icon-cluster.js.gz
+ui/build/ucs-icon-collapse.js
+ui/build/ucs-icon-collapse.js.gz
+ui/build/ucs-icon-connect-to-cloud.js
+ui/build/ucs-icon-connect-to-cloud.js.gz
+ui/build/ucs-icon-contains.js
+ui/build/ucs-icon-contains.js.gz
+ui/build/ucs-icon-critical-lg.js
+ui/build/ucs-icon-critical-lg.js.gz
+ui/build/ucs-icon-critical-sm.js
+ui/build/ucs-icon-critical-sm.js.gz
+ui/build/ucs-icon-critical.js
+ui/build/ucs-icon-critical.js.gz
+ui/build/ucs-icon-dashlet.js
+ui/build/ucs-icon-dashlet.js.gz
+ui/build/ucs-icon-decommission.js
+ui/build/ucs-icon-decommission.js.gz
+ui/build/ucs-icon-dell-dark.js
+ui/build/ucs-icon-dell-dark.js.gz
+ui/build/ucs-icon-dell.js
+ui/build/ucs-icon-dell.js.gz
+ui/build/ucs-icon-dell_emc-dark.js
+ui/build/ucs-icon-dell_emc-dark.js.gz
+ui/build/ucs-icon-dell_emc.js
+ui/build/ucs-icon-dell_emc.js.gz
+ui/build/ucs-icon-device-big.js
+ui/build/ucs-icon-device-big.js.gz
+ui/build/ucs-icon-device-small.js
+ui/build/ucs-icon-device-small.js.gz
+ui/build/ucs-icon-director.js
+ui/build/ucs-icon-director.js.gz
+ui/build/ucs-icon-disconnect-large.js
+ui/build/ucs-icon-disconnect-large.js.gz
+ui/build/ucs-icon-disconnect.js
+ui/build/ucs-icon-disconnect.js.gz
+ui/build/ucs-icon-down-arrow.js
+ui/build/ucs-icon-down-arrow.js.gz
+ui/build/ucs-icon-download-bundle.js
+ui/build/ucs-icon-download-bundle.js.gz
+ui/build/ucs-icon-download-cloud.js
+ui/build/ucs-icon-download-cloud.js.gz
+ui/build/ucs-icon-download.js
+ui/build/ucs-icon-download.js.gz
+ui/build/ucs-icon-drag-block.js
+ui/build/ucs-icon-drag-block.js.gz
+ui/build/ucs-icon-drag-item.js
+ui/build/ucs-icon-drag-item.js.gz
+ui/build/ucs-icon-drag.js
+ui/build/ucs-icon-drag.js.gz
+ui/build/ucs-icon-edit-sm.js
+ui/build/ucs-icon-edit-sm.js.gz
+ui/build/ucs-icon-edit.js
+ui/build/ucs-icon-edit.js.gz
+ui/build/ucs-icon-ends-with.js
+ui/build/ucs-icon-ends-with.js.gz
+ui/build/ucs-icon-eq.js
+ui/build/ucs-icon-eq.js.gz
+ui/build/ucs-icon-ethernet.js
+ui/build/ucs-icon-ethernet.js.gz
+ui/build/ucs-icon-execute.js
+ui/build/ucs-icon-execute.js.gz
+ui/build/ucs-icon-expand.js
+ui/build/ucs-icon-expand.js.gz
+ui/build/ucs-icon-export.js
+ui/build/ucs-icon-export.js.gz
+ui/build/ucs-icon-eye.js
+ui/build/ucs-icon-eye.js.gz
+ui/build/ucs-icon-f5-dark.js
+ui/build/ucs-icon-f5-dark.js.gz
+ui/build/ucs-icon-f5.js
+ui/build/ucs-icon-f5.js.gz
+ui/build/ucs-icon-feedback-dashboard.js
+ui/build/ucs-icon-feedback-dashboard.js.gz
+ui/build/ucs-icon-feedback.js
+ui/build/ucs-icon-feedback.js.gz
+ui/build/ucs-icon-field-notice-isnd-ga.js
+ui/build/ucs-icon-field-notice-isnd-ga.js.gz
+ui/build/ucs-icon-field-notice-isnd.js
+ui/build/ucs-icon-field-notice-isnd.js.gz
+ui/build/ucs-icon-field-notice.js
+ui/build/ucs-icon-field-notice.js.gz
+ui/build/ucs-icon-filter-new.js
+ui/build/ucs-icon-filter-new.js.gz
+ui/build/ucs-icon-filter.js
+ui/build/ucs-icon-filter.js.gz
+ui/build/ucs-icon-filters.js
+ui/build/ucs-icon-filters.js.gz
+ui/build/ucs-icon-firmware-estimateImpact-downgrade.js
+ui/build/ucs-icon-firmware-estimateImpact-downgrade.js.gz
+ui/build/ucs-icon-firmware-estimateImpact-none.js
+ui/build/ucs-icon-firmware-estimateImpact-none.js.gz
+ui/build/ucs-icon-firmware-estimateImpact-upgrade.js
+ui/build/ucs-icon-firmware-estimateImpact-upgrade.js.gz
+ui/build/ucs-icon-firmware-version-recommended.js
+ui/build/ucs-icon-firmware-version-recommended.js.gz
+ui/build/ucs-icon-flash.js
+ui/build/ucs-icon-flash.js.gz
+ui/build/ucs-icon-flow-blueprint.js
+ui/build/ucs-icon-flow-blueprint.js.gz
+ui/build/ucs-icon-flow-catalog.js
+ui/build/ucs-icon-flow-catalog.js.gz
+ui/build/ucs-icon-flow-cluster.js
+ui/build/ucs-icon-flow-cluster.js.gz
+ui/build/ucs-icon-flow-device-assignment.js
+ui/build/ucs-icon-flow-device-assignment.js.gz
+ui/build/ucs-icon-flow-intentions.js
+ui/build/ucs-icon-flow-intentions.js.gz
+ui/build/ucs-icon-flow-settings.js
+ui/build/ucs-icon-flow-settings.js.gz
+ui/build/ucs-icon-flow-summary.js
+ui/build/ucs-icon-flow-summary.js.gz
+ui/build/ucs-icon-flow-whats-new.js
+ui/build/ucs-icon-flow-whats-new.js.gz
+ui/build/ucs-icon-flowchart-v2.js
+ui/build/ucs-icon-flowchart-v2.js.gz
+ui/build/ucs-icon-flowchart.js
+ui/build/ucs-icon-flowchart.js.gz
+ui/build/ucs-icon-flowtask.js
+ui/build/ucs-icon-flowtask.js.gz
+ui/build/ucs-icon-ge.js
+ui/build/ucs-icon-ge.js.gz
+ui/build/ucs-icon-gh-fork.js
+ui/build/ucs-icon-gh-fork.js.gz
+ui/build/ucs-icon-gh-star.js
+ui/build/ucs-icon-gh-star.js.gz
+ui/build/ucs-icon-globe.js
+ui/build/ucs-icon-globe.js.gz
+ui/build/ucs-icon-good.js
+ui/build/ucs-icon-good.js.gz
+ui/build/ucs-icon-graph.js
+ui/build/ucs-icon-graph.js.gz
+ui/build/ucs-icon-great.js
+ui/build/ucs-icon-great.js.gz
+ui/build/ucs-icon-groups.js
+ui/build/ucs-icon-groups.js.gz
+ui/build/ucs-icon-gt.js
+ui/build/ucs-icon-gt.js.gz
+ui/build/ucs-icon-hamburger-bk.js
+ui/build/ucs-icon-hamburger-bk.js.gz
+ui/build/ucs-icon-hardware.js
+ui/build/ucs-icon-hardware.js.gz
+ui/build/ucs-icon-healthy-lg.js
+ui/build/ucs-icon-healthy-lg.js.gz
+ui/build/ucs-icon-healthy.js
+ui/build/ucs-icon-healthy.js.gz
+ui/build/ucs-icon-heart.js
+ui/build/ucs-icon-heart.js.gz
+ui/build/ucs-icon-help-lg-isnd-ga.js
+ui/build/ucs-icon-help-lg-isnd-ga.js.gz
+ui/build/ucs-icon-help-lg-isnd.js
+ui/build/ucs-icon-help-lg-isnd.js.gz
+ui/build/ucs-icon-help-lg.js
+ui/build/ucs-icon-help-lg.js.gz
+ui/build/ucs-icon-help.js
+ui/build/ucs-icon-help.js.gz
+ui/build/ucs-icon-hewlett-packard-dark.js
+ui/build/ucs-icon-hewlett-packard-dark.js.gz
+ui/build/ucs-icon-hewlett-packard.js
+ui/build/ucs-icon-hewlett-packard.js.gz
+ui/build/ucs-icon-home-small.js
+ui/build/ucs-icon-home-small.js.gz
+ui/build/ucs-icon-hourglass.js
+ui/build/ucs-icon-hourglass.js.gz
+ui/build/ucs-icon-hyper-V-dark.js
+ui/build/ucs-icon-hyper-V-dark.js.gz
+ui/build/ucs-icon-hyper-V.js
+ui/build/ucs-icon-hyper-V.js.gz
+ui/build/ucs-icon-hyperflex-blu.js
+ui/build/ucs-icon-hyperflex-blu.js.gz
+ui/build/ucs-icon-hyperflex-blue.js
+ui/build/ucs-icon-hyperflex-blue.js.gz
+ui/build/ucs-icon-ibm-dark.js
+ui/build/ucs-icon-ibm-dark.js.gz
+ui/build/ucs-icon-ibm.js
+ui/build/ucs-icon-ibm.js.gz
+ui/build/ucs-icon-image.js
+ui/build/ucs-icon-image.js.gz
+ui/build/ucs-icon-import.js
+ui/build/ucs-icon-import.js.gz
+ui/build/ucs-icon-info-lg.js
+ui/build/ucs-icon-info-lg.js.gz
+ui/build/ucs-icon-info-o.js
+ui/build/ucs-icon-info-o.js.gz
+ui/build/ucs-icon-info.js
+ui/build/ucs-icon-info.js.gz
+ui/build/ucs-icon-infrastructure-service-v2.js
+ui/build/ucs-icon-infrastructure-service-v2.js.gz
+ui/build/ucs-icon-intersight-dark.js
+ui/build/ucs-icon-intersight-dark.js.gz
+ui/build/ucs-icon-intersight-logo.js
+ui/build/ucs-icon-intersight-logo.js.gz
+ui/build/ucs-icon-intersight.js
+ui/build/ucs-icon-intersight.js.gz
+ui/build/ucs-icon-isnd-VM-service-dark.js
+ui/build/ucs-icon-isnd-VM-service-dark.js.gz
+ui/build/ucs-icon-isnd-VM-service.js
+ui/build/ucs-icon-isnd-VM-service.js.gz
+ui/build/ucs-icon-isnd-access.js
+ui/build/ucs-icon-isnd-access.js.gz
+ui/build/ucs-icon-isnd-action-required.js
+ui/build/ucs-icon-isnd-action-required.js.gz
+ui/build/ucs-icon-isnd-administration-blue.js
+ui/build/ucs-icon-isnd-administration-blue.js.gz
+ui/build/ucs-icon-isnd-align-flow.js
+ui/build/ucs-icon-isnd-align-flow.js.gz
+ui/build/ucs-icon-isnd-arrow-chevron-left.js
+ui/build/ucs-icon-isnd-arrow-chevron-left.js.gz
+ui/build/ucs-icon-isnd-arrow-clockwise.js
+ui/build/ucs-icon-isnd-arrow-clockwise.js.gz
+ui/build/ucs-icon-isnd-arrow-dir-left.js
+ui/build/ucs-icon-isnd-arrow-dir-left.js.gz
+ui/build/ucs-icon-isnd-arrow-dir-right.js
+ui/build/ucs-icon-isnd-arrow-dir-right.js.gz
+ui/build/ucs-icon-isnd-arrow-jump-left.js
+ui/build/ucs-icon-isnd-arrow-jump-left.js.gz
+ui/build/ucs-icon-isnd-arrow-jump-right.js
+ui/build/ucs-icon-isnd-arrow-jump-right.js.gz
+ui/build/ucs-icon-isnd-arrow-left-circle.js
+ui/build/ucs-icon-isnd-arrow-left-circle.js.gz
+ui/build/ucs-icon-isnd-arrow-left.js
+ui/build/ucs-icon-isnd-arrow-left.js.gz
+ui/build/ucs-icon-isnd-arrow-right-big.js
+ui/build/ucs-icon-isnd-arrow-right-big.js.gz
+ui/build/ucs-icon-isnd-arrow-right.js
+ui/build/ucs-icon-isnd-arrow-right.js.gz
+ui/build/ucs-icon-isnd-arrow.js
+ui/build/ucs-icon-isnd-arrow.js.gz
+ui/build/ucs-icon-isnd-arrows-reverse.js
+ui/build/ucs-icon-isnd-arrows-reverse.js.gz
+ui/build/ucs-icon-isnd-asterisk.js
+ui/build/ucs-icon-isnd-asterisk.js.gz
+ui/build/ucs-icon-isnd-burger.js
+ui/build/ucs-icon-isnd-burger.js.gz
+ui/build/ucs-icon-isnd-calendar.js
+ui/build/ucs-icon-isnd-calendar.js.gz
+ui/build/ucs-icon-isnd-chart-line-error.js
+ui/build/ucs-icon-isnd-chart-line-error.js.gz
+ui/build/ucs-icon-isnd-chart-line.js
+ui/build/ucs-icon-isnd-chart-line.js.gz
+ui/build/ucs-icon-isnd-chassis.js
+ui/build/ucs-icon-isnd-chassis.js.gz
+ui/build/ucs-icon-isnd-checkbox-check.js
+ui/build/ucs-icon-isnd-checkbox-check.js.gz
+ui/build/ucs-icon-isnd-checkbox-mixed.js
+ui/build/ucs-icon-isnd-checkbox-mixed.js.gz
+ui/build/ucs-icon-isnd-clipboard.js
+ui/build/ucs-icon-isnd-clipboard.js.gz
+ui/build/ucs-icon-isnd-clock.js
+ui/build/ucs-icon-isnd-clock.js.gz
+ui/build/ucs-icon-isnd-clone.js
+ui/build/ucs-icon-isnd-clone.js.gz
+ui/build/ucs-icon-isnd-close.js
+ui/build/ucs-icon-isnd-close.js.gz
+ui/build/ucs-icon-isnd-collapse.js
+ui/build/ucs-icon-isnd-collapse.js.gz
+ui/build/ucs-icon-isnd-configure.js
+ui/build/ucs-icon-isnd-configure.js.gz
+ui/build/ucs-icon-isnd-copy.js
+ui/build/ucs-icon-isnd-copy.js.gz
+ui/build/ucs-icon-isnd-critical-dark.js
+ui/build/ucs-icon-isnd-critical-dark.js.gz
+ui/build/ucs-icon-isnd-critical-error.js
+ui/build/ucs-icon-isnd-critical-error.js.gz
+ui/build/ucs-icon-isnd-critical-lg.js
+ui/build/ucs-icon-isnd-critical-lg.js.gz
+ui/build/ucs-icon-isnd-critical-sm.js
+ui/build/ucs-icon-isnd-critical-sm.js.gz
+ui/build/ucs-icon-isnd-critical.js
+ui/build/ucs-icon-isnd-critical.js.gz
+ui/build/ucs-icon-isnd-device-group.js
+ui/build/ucs-icon-isnd-device-group.js.gz
+ui/build/ucs-icon-isnd-down-arrow.js
+ui/build/ucs-icon-isnd-down-arrow.js.gz
+ui/build/ucs-icon-isnd-download.js
+ui/build/ucs-icon-isnd-download.js.gz
+ui/build/ucs-icon-isnd-drag-item.js
+ui/build/ucs-icon-isnd-drag-item.js.gz
+ui/build/ucs-icon-isnd-expand.js
+ui/build/ucs-icon-isnd-expand.js.gz
+ui/build/ucs-icon-isnd-export.js
+ui/build/ucs-icon-isnd-export.js.gz
+ui/build/ucs-icon-isnd-eye.js
+ui/build/ucs-icon-isnd-eye.js.gz
+ui/build/ucs-icon-isnd-fex.js
+ui/build/ucs-icon-isnd-fex.js.gz
+ui/build/ucs-icon-isnd-flash.js
+ui/build/ucs-icon-isnd-flash.js.gz
+ui/build/ucs-icon-isnd-flowchart.js
+ui/build/ucs-icon-isnd-flowchart.js.gz
+ui/build/ucs-icon-isnd-healthy-dark.js
+ui/build/ucs-icon-isnd-healthy-dark.js.gz
+ui/build/ucs-icon-isnd-healthy.js
+ui/build/ucs-icon-isnd-healthy.js.gz
+ui/build/ucs-icon-isnd-help.js
+ui/build/ucs-icon-isnd-help.js.gz
+ui/build/ucs-icon-isnd-hyperflex-blue.js
+ui/build/ucs-icon-isnd-hyperflex-blue.js.gz
+ui/build/ucs-icon-isnd-info-dark.js
+ui/build/ucs-icon-isnd-info-dark.js.gz
+ui/build/ucs-icon-isnd-info-lg.js
+ui/build/ucs-icon-isnd-info-lg.js.gz
+ui/build/ucs-icon-isnd-info-o.js
+ui/build/ucs-icon-isnd-info-o.js.gz
+ui/build/ucs-icon-isnd-info.js
+ui/build/ucs-icon-isnd-info.js.gz
+ui/build/ucs-icon-isnd-licensing-blue.js
+ui/build/ucs-icon-isnd-licensing-blue.js.gz
+ui/build/ucs-icon-isnd-lightning-slash.js
+ui/build/ucs-icon-isnd-lightning-slash.js.gz
+ui/build/ucs-icon-isnd-link.js
+ui/build/ucs-icon-isnd-link.js.gz
+ui/build/ucs-icon-isnd-list.js
+ui/build/ucs-icon-isnd-list.js.gz
+ui/build/ucs-icon-isnd-loading.js
+ui/build/ucs-icon-isnd-loading.js.gz
+ui/build/ucs-icon-isnd-maximize.js
+ui/build/ucs-icon-isnd-maximize.js.gz
+ui/build/ucs-icon-isnd-minimize.js
+ui/build/ucs-icon-isnd-minimize.js.gz
+ui/build/ucs-icon-isnd-minus.js
+ui/build/ucs-icon-isnd-minus.js.gz
+ui/build/ucs-icon-isnd-more.js
+ui/build/ucs-icon-isnd-more.js.gz
+ui/build/ucs-icon-isnd-na.js
+ui/build/ucs-icon-isnd-na.js.gz
+ui/build/ucs-icon-isnd-ok.js
+ui/build/ucs-icon-isnd-ok.js.gz
+ui/build/ucs-icon-isnd-operate.js
+ui/build/ucs-icon-isnd-operate.js.gz
+ui/build/ucs-icon-isnd-out-of-sync.js
+ui/build/ucs-icon-isnd-out-of-sync.js.gz
+ui/build/ucs-icon-isnd-pause.js
+ui/build/ucs-icon-isnd-pause.js.gz
+ui/build/ucs-icon-isnd-pencil.js
+ui/build/ucs-icon-isnd-pencil.js.gz
+ui/build/ucs-icon-isnd-placeholder.js
+ui/build/ucs-icon-isnd-placeholder.js.gz
+ui/build/ucs-icon-isnd-plus.js
+ui/build/ucs-icon-isnd-plus.js.gz
+ui/build/ucs-icon-isnd-pools-blue.js
+ui/build/ucs-icon-isnd-pools-blue.js.gz
+ui/build/ucs-icon-isnd-power-off.js
+ui/build/ucs-icon-isnd-power-off.js.gz
+ui/build/ucs-icon-isnd-power-on.js
+ui/build/ucs-icon-isnd-power-on.js.gz
+ui/build/ucs-icon-isnd-preview-blue.js
+ui/build/ucs-icon-isnd-preview-blue.js.gz
+ui/build/ucs-icon-isnd-question-blue.js
+ui/build/ucs-icon-isnd-question-blue.js.gz
+ui/build/ucs-icon-isnd-rocket-blue.js
+ui/build/ucs-icon-isnd-rocket-blue.js.gz
+ui/build/ucs-icon-isnd-search.js
+ui/build/ucs-icon-isnd-search.js.gz
+ui/build/ucs-icon-isnd-server.js
+ui/build/ucs-icon-isnd-server.js.gz
+ui/build/ucs-icon-isnd-settings.js
+ui/build/ucs-icon-isnd-settings.js.gz
+ui/build/ucs-icon-isnd-slide-burger-left.js
+ui/build/ucs-icon-isnd-slide-burger-left.js.gz
+ui/build/ucs-icon-isnd-slide-burger.js
+ui/build/ucs-icon-isnd-slide-burger.js.gz
+ui/build/ucs-icon-isnd-star.js
+ui/build/ucs-icon-isnd-star.js.gz
+ui/build/ucs-icon-isnd-trash.js
+ui/build/ucs-icon-isnd-trash.js.gz
+ui/build/ucs-icon-isnd-ucs-blue.js
+ui/build/ucs-icon-isnd-ucs-blue.js.gz
+ui/build/ucs-icon-isnd-up-arrow.js
+ui/build/ucs-icon-isnd-up-arrow.js.gz
+ui/build/ucs-icon-isnd-upload.js
+ui/build/ucs-icon-isnd-upload.js.gz
+ui/build/ucs-icon-isnd-user.js
+ui/build/ucs-icon-isnd-user.js.gz
+ui/build/ucs-icon-isnd-warn.js
+ui/build/ucs-icon-isnd-warn.js.gz
+ui/build/ucs-icon-isnd-warning-dark.js
+ui/build/ucs-icon-isnd-warning-dark.js.gz
+ui/build/ucs-icon-isnd-warning.js
+ui/build/ucs-icon-isnd-warning.js.gz
+ui/build/ucs-icon-isnd-wavy-check.js
+ui/build/ucs-icon-isnd-wavy-check.js.gz
+ui/build/ucs-icon-isnd-whats-new-blue-hashicorp.js
+ui/build/ucs-icon-isnd-whats-new-blue-hashicorp.js.gz
+ui/build/ucs-icon-isnd-whats-new-blue-ico.js
+ui/build/ucs-icon-isnd-whats-new-blue-ico.js.gz
+ui/build/ucs-icon-isnd-whats-new-blue-iks.js
+ui/build/ucs-icon-isnd-whats-new-blue-iks.js.gz
+ui/build/ucs-icon-isnd-whats-new-blue-wo.js
+ui/build/ucs-icon-isnd-whats-new-blue-wo.js.gz
+ui/build/ucs-icon-isnd-whats-new-blue.js
+ui/build/ucs-icon-isnd-whats-new-blue.js.gz
+ui/build/ucs-icon-isnd-x-circle.js
+ui/build/ucs-icon-isnd-x-circle.js.gz
+ui/build/ucs-icon-json.js
+ui/build/ucs-icon-json.js.gz
+ui/build/ucs-icon-key.js
+ui/build/ucs-icon-key.js.gz
+ui/build/ucs-icon-keys.js
+ui/build/ucs-icon-keys.js.gz
+ui/build/ucs-icon-kubernetes.js
+ui/build/ucs-icon-kubernetes.js.gz
+ui/build/ucs-icon-le.js
+ui/build/ucs-icon-le.js.gz
+ui/build/ucs-icon-led-off.js
+ui/build/ucs-icon-led-off.js.gz
+ui/build/ucs-icon-led-on.js
+ui/build/ucs-icon-led-on.js.gz
+ui/build/ucs-icon-license-register.js
+ui/build/ucs-icon-license-register.js.gz
+ui/build/ucs-icon-license.js
+ui/build/ucs-icon-license.js.gz
+ui/build/ucs-icon-licensing-blue.js
+ui/build/ucs-icon-licensing-blue.js.gz
+ui/build/ucs-icon-licensing.js
+ui/build/ucs-icon-licensing.js.gz
+ui/build/ucs-icon-link.js
+ui/build/ucs-icon-link.js.gz
+ui/build/ucs-icon-list-check-bk.js
+ui/build/ucs-icon-list-check-bk.js.gz
+ui/build/ucs-icon-loader-bk.js
+ui/build/ucs-icon-loader-bk.js.gz
+ui/build/ucs-icon-loading-sm.js
+ui/build/ucs-icon-loading-sm.js.gz
+ui/build/ucs-icon-loading.js
+ui/build/ucs-icon-loading.js.gz
+ui/build/ucs-icon-location.js
+ui/build/ucs-icon-location.js.gz
+ui/build/ucs-icon-lock-lg.js
+ui/build/ucs-icon-lock-lg.js.gz
+ui/build/ucs-icon-lock.js
+ui/build/ucs-icon-lock.js.gz
+ui/build/ucs-icon-logical.js
+ui/build/ucs-icon-logical.js.gz
+ui/build/ucs-icon-lt.js
+ui/build/ucs-icon-lt.js.gz
+ui/build/ucs-icon-magnetic-admin.js
+ui/build/ucs-icon-magnetic-admin.js.gz
+ui/build/ucs-icon-magnetic-archive-filled.js
+ui/build/ucs-icon-magnetic-archive-filled.js.gz
+ui/build/ucs-icon-magnetic-archive.js
+ui/build/ucs-icon-magnetic-archive.js.gz
+ui/build/ucs-icon-magnetic-arrows-in-bold.js
+ui/build/ucs-icon-magnetic-arrows-in-bold.js.gz
+ui/build/ucs-icon-magnetic-arrows-in-filled.js
+ui/build/ucs-icon-magnetic-arrows-in-filled.js.gz
+ui/build/ucs-icon-magnetic-arrows-in-light.js
+ui/build/ucs-icon-magnetic-arrows-in-light.js.gz
+ui/build/ucs-icon-magnetic-arrows-in-regular.js
+ui/build/ucs-icon-magnetic-arrows-in-regular.js.gz
+ui/build/ucs-icon-magnetic-arrows-in-thin.js
+ui/build/ucs-icon-magnetic-arrows-in-thin.js.gz
+ui/build/ucs-icon-magnetic-arrows-out-bold.js
+ui/build/ucs-icon-magnetic-arrows-out-bold.js.gz
+ui/build/ucs-icon-magnetic-arrows-out-filled.js
+ui/build/ucs-icon-magnetic-arrows-out-filled.js.gz
+ui/build/ucs-icon-magnetic-arrows-out-light.js
+ui/build/ucs-icon-magnetic-arrows-out-light.js.gz
+ui/build/ucs-icon-magnetic-arrows-out-regular.js
+ui/build/ucs-icon-magnetic-arrows-out-regular.js.gz
+ui/build/ucs-icon-magnetic-arrows-out-thin.js
+ui/build/ucs-icon-magnetic-arrows-out-thin.js.gz
+ui/build/ucs-icon-magnetic-assurance.js
+ui/build/ucs-icon-magnetic-assurance.js.gz
+ui/build/ucs-icon-magnetic-brackets-curly-bold.js
+ui/build/ucs-icon-magnetic-brackets-curly-bold.js.gz
+ui/build/ucs-icon-magnetic-brackets-curly-filled.js
+ui/build/ucs-icon-magnetic-brackets-curly-filled.js.gz
+ui/build/ucs-icon-magnetic-brackets-curly-light.js
+ui/build/ucs-icon-magnetic-brackets-curly-light.js.gz
+ui/build/ucs-icon-magnetic-brackets-curly-regular.js
+ui/build/ucs-icon-magnetic-brackets-curly-regular.js.gz
+ui/build/ucs-icon-magnetic-brackets-curly-thin.js
+ui/build/ucs-icon-magnetic-brackets-curly-thin.js.gz
+ui/build/ucs-icon-magnetic-brackets-square-bold.js
+ui/build/ucs-icon-magnetic-brackets-square-bold.js.gz
+ui/build/ucs-icon-magnetic-brackets-square-filled.js
+ui/build/ucs-icon-magnetic-brackets-square-filled.js.gz
+ui/build/ucs-icon-magnetic-brackets-square-light.js
+ui/build/ucs-icon-magnetic-brackets-square-light.js.gz
+ui/build/ucs-icon-magnetic-brackets-square-regular.js
+ui/build/ucs-icon-magnetic-brackets-square-regular.js.gz
+ui/build/ucs-icon-magnetic-brackets-square-thin.js
+ui/build/ucs-icon-magnetic-brackets-square-thin.js.gz
+ui/build/ucs-icon-magnetic-calendar-blank.js
+ui/build/ucs-icon-magnetic-calendar-blank.js.gz
+ui/build/ucs-icon-magnetic-caret-down-bold.js
+ui/build/ucs-icon-magnetic-caret-down-bold.js.gz
+ui/build/ucs-icon-magnetic-caret-down-filled.js
+ui/build/ucs-icon-magnetic-caret-down-filled.js.gz
+ui/build/ucs-icon-magnetic-caret-down-light.js
+ui/build/ucs-icon-magnetic-caret-down-light.js.gz
+ui/build/ucs-icon-magnetic-caret-down-regular.js
+ui/build/ucs-icon-magnetic-caret-down-regular.js.gz
+ui/build/ucs-icon-magnetic-caret-down-thin.js
+ui/build/ucs-icon-magnetic-caret-down-thin.js.gz
+ui/build/ucs-icon-magnetic-caret-down.js
+ui/build/ucs-icon-magnetic-caret-down.js.gz
+ui/build/ucs-icon-magnetic-caret-right.js
+ui/build/ucs-icon-magnetic-caret-right.js.gz
+ui/build/ucs-icon-magnetic-changelog.js
+ui/build/ucs-icon-magnetic-changelog.js.gz
+ui/build/ucs-icon-magnetic-check-square-bold.js
+ui/build/ucs-icon-magnetic-check-square-bold.js.gz
+ui/build/ucs-icon-magnetic-check-square-filled.js
+ui/build/ucs-icon-magnetic-check-square-filled.js.gz
+ui/build/ucs-icon-magnetic-check-square-light.js
+ui/build/ucs-icon-magnetic-check-square-light.js.gz
+ui/build/ucs-icon-magnetic-check-square-regular.js
+ui/build/ucs-icon-magnetic-check-square-regular.js.gz
+ui/build/ucs-icon-magnetic-check-square-thicker.js
+ui/build/ucs-icon-magnetic-check-square-thicker.js.gz
+ui/build/ucs-icon-magnetic-check-square-thin.js
+ui/build/ucs-icon-magnetic-check-square-thin.js.gz
+ui/build/ucs-icon-magnetic-check-square.js
+ui/build/ucs-icon-magnetic-check-square.js.gz
+ui/build/ucs-icon-magnetic-check.js
+ui/build/ucs-icon-magnetic-check.js.gz
+ui/build/ucs-icon-magnetic-code.js
+ui/build/ucs-icon-magnetic-code.js.gz
+ui/build/ucs-icon-magnetic-copy-bold.js
+ui/build/ucs-icon-magnetic-copy-bold.js.gz
+ui/build/ucs-icon-magnetic-copy-filled.js
+ui/build/ucs-icon-magnetic-copy-filled.js.gz
+ui/build/ucs-icon-magnetic-copy-light.js
+ui/build/ucs-icon-magnetic-copy-light.js.gz
+ui/build/ucs-icon-magnetic-copy-regular.js
+ui/build/ucs-icon-magnetic-copy-regular.js.gz
+ui/build/ucs-icon-magnetic-copy-thin.js
+ui/build/ucs-icon-magnetic-copy-thin.js.gz
+ui/build/ucs-icon-magnetic-cross-org.js
+ui/build/ucs-icon-magnetic-cross-org.js.gz
+ui/build/ucs-icon-magnetic-crosshair-simple.js
+ui/build/ucs-icon-magnetic-crosshair-simple.js.gz
+ui/build/ucs-icon-magnetic-crosshair.js
+ui/build/ucs-icon-magnetic-crosshair.js.gz
+ui/build/ucs-icon-magnetic-database-bold.js
+ui/build/ucs-icon-magnetic-database-bold.js.gz
+ui/build/ucs-icon-magnetic-database-filled.js
+ui/build/ucs-icon-magnetic-database-filled.js.gz
+ui/build/ucs-icon-magnetic-database-light.js
+ui/build/ucs-icon-magnetic-database-light.js.gz
+ui/build/ucs-icon-magnetic-database-regular.js
+ui/build/ucs-icon-magnetic-database-regular.js.gz
+ui/build/ucs-icon-magnetic-database-thin.js
+ui/build/ucs-icon-magnetic-database-thin.js.gz
+ui/build/ucs-icon-magnetic-diamonds-four-bold.js
+ui/build/ucs-icon-magnetic-diamonds-four-bold.js.gz
+ui/build/ucs-icon-magnetic-diamonds-four-filled.js
+ui/build/ucs-icon-magnetic-diamonds-four-filled.js.gz
+ui/build/ucs-icon-magnetic-diamonds-four-light.js
+ui/build/ucs-icon-magnetic-diamonds-four-light.js.gz
+ui/build/ucs-icon-magnetic-diamonds-four-regular.js
+ui/build/ucs-icon-magnetic-diamonds-four-regular.js.gz
+ui/build/ucs-icon-magnetic-diamonds-four-thin.js
+ui/build/ucs-icon-magnetic-diamonds-four-thin.js.gz
+ui/build/ucs-icon-magnetic-dot-six-vertical-bold.js
+ui/build/ucs-icon-magnetic-dot-six-vertical-bold.js.gz
+ui/build/ucs-icon-magnetic-dot-six-vertical-filled.js
+ui/build/ucs-icon-magnetic-dot-six-vertical-filled.js.gz
+ui/build/ucs-icon-magnetic-dot-six-vertical-light.js
+ui/build/ucs-icon-magnetic-dot-six-vertical-light.js.gz
+ui/build/ucs-icon-magnetic-dot-six-vertical-regular.js
+ui/build/ucs-icon-magnetic-dot-six-vertical-regular.js.gz
+ui/build/ucs-icon-magnetic-dot-six-vertical-thin.js
+ui/build/ucs-icon-magnetic-dot-six-vertical-thin.js.gz
+ui/build/ucs-icon-magnetic-files.js
+ui/build/ucs-icon-magnetic-files.js.gz
+ui/build/ucs-icon-magnetic-folder-bold.js
+ui/build/ucs-icon-magnetic-folder-bold.js.gz
+ui/build/ucs-icon-magnetic-folder-filled.js
+ui/build/ucs-icon-magnetic-folder-filled.js.gz
+ui/build/ucs-icon-magnetic-folder-light.js
+ui/build/ucs-icon-magnetic-folder-light.js.gz
+ui/build/ucs-icon-magnetic-folder-regular.js
+ui/build/ucs-icon-magnetic-folder-regular.js.gz
+ui/build/ucs-icon-magnetic-folder-thin.js
+ui/build/ucs-icon-magnetic-folder-thin.js.gz
+ui/build/ucs-icon-magnetic-gear-six-bold.js
+ui/build/ucs-icon-magnetic-gear-six-bold.js.gz
+ui/build/ucs-icon-magnetic-gear-six-filled.js
+ui/build/ucs-icon-magnetic-gear-six-filled.js.gz
+ui/build/ucs-icon-magnetic-gear-six-light.js
+ui/build/ucs-icon-magnetic-gear-six-light.js.gz
+ui/build/ucs-icon-magnetic-gear-six-regular.js
+ui/build/ucs-icon-magnetic-gear-six-regular.js.gz
+ui/build/ucs-icon-magnetic-gear-six-thin.js
+ui/build/ucs-icon-magnetic-gear-six-thin.js.gz
+ui/build/ucs-icon-magnetic-hash-bold.js
+ui/build/ucs-icon-magnetic-hash-bold.js.gz
+ui/build/ucs-icon-magnetic-hash-filled.js
+ui/build/ucs-icon-magnetic-hash-filled.js.gz
+ui/build/ucs-icon-magnetic-hash-light.js
+ui/build/ucs-icon-magnetic-hash-light.js.gz
+ui/build/ucs-icon-magnetic-hash-regular.js
+ui/build/ucs-icon-magnetic-hash-regular.js.gz
+ui/build/ucs-icon-magnetic-hash-thin.js
+ui/build/ucs-icon-magnetic-hash-thin.js.gz
+ui/build/ucs-icon-magnetic-hash.js
+ui/build/ucs-icon-magnetic-hash.js.gz
+ui/build/ucs-icon-magnetic-info-bold.js
+ui/build/ucs-icon-magnetic-info-bold.js.gz
+ui/build/ucs-icon-magnetic-info-filled.js
+ui/build/ucs-icon-magnetic-info-filled.js.gz
+ui/build/ucs-icon-magnetic-info-light.js
+ui/build/ucs-icon-magnetic-info-light.js.gz
+ui/build/ucs-icon-magnetic-info-regular.js
+ui/build/ucs-icon-magnetic-info-regular.js.gz
+ui/build/ucs-icon-magnetic-info-thin.js
+ui/build/ucs-icon-magnetic-info-thin.js.gz
+ui/build/ucs-icon-magnetic-list-bullets-bold.js
+ui/build/ucs-icon-magnetic-list-bullets-bold.js.gz
+ui/build/ucs-icon-magnetic-list-bullets-filled.js
+ui/build/ucs-icon-magnetic-list-bullets-filled.js.gz
+ui/build/ucs-icon-magnetic-list-bullets-light.js
+ui/build/ucs-icon-magnetic-list-bullets-light.js.gz
+ui/build/ucs-icon-magnetic-list-bullets-regular.js
+ui/build/ucs-icon-magnetic-list-bullets-regular.js.gz
+ui/build/ucs-icon-magnetic-list-bullets-thin.js
+ui/build/ucs-icon-magnetic-list-bullets-thin.js.gz
+ui/build/ucs-icon-magnetic-list-bullets.js
+ui/build/ucs-icon-magnetic-list-bullets.js.gz
+ui/build/ucs-icon-magnetic-magic-wand.js
+ui/build/ucs-icon-magnetic-magic-wand.js.gz
+ui/build/ucs-icon-magnetic-map-pin-bold.js
+ui/build/ucs-icon-magnetic-map-pin-bold.js.gz
+ui/build/ucs-icon-magnetic-map-pin-filled.js
+ui/build/ucs-icon-magnetic-map-pin-filled.js.gz
+ui/build/ucs-icon-magnetic-map-pin-light.js
+ui/build/ucs-icon-magnetic-map-pin-light.js.gz
+ui/build/ucs-icon-magnetic-map-pin-regular.js
+ui/build/ucs-icon-magnetic-map-pin-regular.js.gz
+ui/build/ucs-icon-magnetic-minus-bold.js
+ui/build/ucs-icon-magnetic-minus-bold.js.gz
+ui/build/ucs-icon-magnetic-minus-filled.js
+ui/build/ucs-icon-magnetic-minus-filled.js.gz
+ui/build/ucs-icon-magnetic-minus-light.js
+ui/build/ucs-icon-magnetic-minus-light.js.gz
+ui/build/ucs-icon-magnetic-minus-regular.js
+ui/build/ucs-icon-magnetic-minus-regular.js.gz
+ui/build/ucs-icon-magnetic-minus-thin.js
+ui/build/ucs-icon-magnetic-minus-thin.js.gz
+ui/build/ucs-icon-magnetic-minus.js
+ui/build/ucs-icon-magnetic-minus.js.gz
+ui/build/ucs-icon-magnetic-overview.js
+ui/build/ucs-icon-magnetic-overview.js.gz
+ui/build/ucs-icon-magnetic-plus-bold.js
+ui/build/ucs-icon-magnetic-plus-bold.js.gz
+ui/build/ucs-icon-magnetic-plus-filled.js
+ui/build/ucs-icon-magnetic-plus-filled.js.gz
+ui/build/ucs-icon-magnetic-plus-light.js
+ui/build/ucs-icon-magnetic-plus-light.js.gz
+ui/build/ucs-icon-magnetic-plus-regular.js
+ui/build/ucs-icon-magnetic-plus-regular.js.gz
+ui/build/ucs-icon-magnetic-plus-thin.js
+ui/build/ucs-icon-magnetic-plus-thin.js.gz
+ui/build/ucs-icon-magnetic-plus.js
+ui/build/ucs-icon-magnetic-plus.js.gz
+ui/build/ucs-icon-magnetic-question-bold.js
+ui/build/ucs-icon-magnetic-question-bold.js.gz
+ui/build/ucs-icon-magnetic-question-filled.js
+ui/build/ucs-icon-magnetic-question-filled.js.gz
+ui/build/ucs-icon-magnetic-question-light.js
+ui/build/ucs-icon-magnetic-question-light.js.gz
+ui/build/ucs-icon-magnetic-question-regular.js
+ui/build/ucs-icon-magnetic-question-regular.js.gz
+ui/build/ucs-icon-magnetic-question-thin.js
+ui/build/ucs-icon-magnetic-question-thin.js.gz
+ui/build/ucs-icon-magnetic-radio-button-bold.js
+ui/build/ucs-icon-magnetic-radio-button-bold.js.gz
+ui/build/ucs-icon-magnetic-radio-button-filled.js
+ui/build/ucs-icon-magnetic-radio-button-filled.js.gz
+ui/build/ucs-icon-magnetic-radio-button-light.js
+ui/build/ucs-icon-magnetic-radio-button-light.js.gz
+ui/build/ucs-icon-magnetic-radio-button-regular.js
+ui/build/ucs-icon-magnetic-radio-button-regular.js.gz
+ui/build/ucs-icon-magnetic-radio-button-thicker.js
+ui/build/ucs-icon-magnetic-radio-button-thicker.js.gz
+ui/build/ucs-icon-magnetic-radio-button-thin.js
+ui/build/ucs-icon-magnetic-radio-button-thin.js.gz
+ui/build/ucs-icon-magnetic-radio-button.js
+ui/build/ucs-icon-magnetic-radio-button.js.gz
+ui/build/ucs-icon-magnetic-sample-outline.js
+ui/build/ucs-icon-magnetic-sample-outline.js.gz
+ui/build/ucs-icon-magnetic-sample.js
+ui/build/ucs-icon-magnetic-sample.js.gz
+ui/build/ucs-icon-magnetic-selection-plus-bold.js
+ui/build/ucs-icon-magnetic-selection-plus-bold.js.gz
+ui/build/ucs-icon-magnetic-selection-plus-filled.js
+ui/build/ucs-icon-magnetic-selection-plus-filled.js.gz
+ui/build/ucs-icon-magnetic-selection-plus-light.js
+ui/build/ucs-icon-magnetic-selection-plus-light.js.gz
+ui/build/ucs-icon-magnetic-selection-plus-regular.js
+ui/build/ucs-icon-magnetic-selection-plus-regular.js.gz
+ui/build/ucs-icon-magnetic-selection-plus-thin.js
+ui/build/ucs-icon-magnetic-selection-plus-thin.js.gz
+ui/build/ucs-icon-magnetic-status-disabled.js
+ui/build/ucs-icon-magnetic-status-disabled.js.gz
+ui/build/ucs-icon-magnetic-status-dormant.js
+ui/build/ucs-icon-magnetic-status-dormant.js.gz
+ui/build/ucs-icon-magnetic-status-excellent.js
+ui/build/ucs-icon-magnetic-status-excellent.js.gz
+ui/build/ucs-icon-magnetic-status-in-progress.js
+ui/build/ucs-icon-magnetic-status-in-progress.js.gz
+ui/build/ucs-icon-magnetic-status-info.js
+ui/build/ucs-icon-magnetic-status-info.js.gz
+ui/build/ucs-icon-magnetic-status-low-warning.js
+ui/build/ucs-icon-magnetic-status-low-warning.js.gz
+ui/build/ucs-icon-magnetic-status-negative.js
+ui/build/ucs-icon-magnetic-status-negative.js.gz
+ui/build/ucs-icon-magnetic-status-positive.js
+ui/build/ucs-icon-magnetic-status-positive.js.gz
+ui/build/ucs-icon-magnetic-status-severe-warning.js
+ui/build/ucs-icon-magnetic-status-severe-warning.js.gz
+ui/build/ucs-icon-magnetic-status-warning.js
+ui/build/ucs-icon-magnetic-status-warning.js.gz
+ui/build/ucs-icon-magnetic-target.js
+ui/build/ucs-icon-magnetic-target.js.gz
+ui/build/ucs-icon-magnetic-text-aa-bold.js
+ui/build/ucs-icon-magnetic-text-aa-bold.js.gz
+ui/build/ucs-icon-magnetic-text-aa-filled.js
+ui/build/ucs-icon-magnetic-text-aa-filled.js.gz
+ui/build/ucs-icon-magnetic-text-aa-light.js
+ui/build/ucs-icon-magnetic-text-aa-light.js.gz
+ui/build/ucs-icon-magnetic-text-aa-regular.js
+ui/build/ucs-icon-magnetic-text-aa-regular.js.gz
+ui/build/ucs-icon-magnetic-text-aa-thin.js
+ui/build/ucs-icon-magnetic-text-aa-thin.js.gz
+ui/build/ucs-icon-magnetic-text-align-justify-thicker.js
+ui/build/ucs-icon-magnetic-text-align-justify-thicker.js.gz
+ui/build/ucs-icon-magnetic-text-align-left-bold.js
+ui/build/ucs-icon-magnetic-text-align-left-bold.js.gz
+ui/build/ucs-icon-magnetic-text-align-left-filled.js
+ui/build/ucs-icon-magnetic-text-align-left-filled.js.gz
+ui/build/ucs-icon-magnetic-text-align-left-light.js
+ui/build/ucs-icon-magnetic-text-align-left-light.js.gz
+ui/build/ucs-icon-magnetic-text-align-left-regular.js
+ui/build/ucs-icon-magnetic-text-align-left-regular.js.gz
+ui/build/ucs-icon-magnetic-text-align-left-thicker.js
+ui/build/ucs-icon-magnetic-text-align-left-thicker.js.gz
+ui/build/ucs-icon-magnetic-text-align-left-thin.js
+ui/build/ucs-icon-magnetic-text-align-left-thin.js.gz
+ui/build/ucs-icon-magnetic-text-align-left.js
+ui/build/ucs-icon-magnetic-text-align-left.js.gz
+ui/build/ucs-icon-magnetic-text-box-thicker.js
+ui/build/ucs-icon-magnetic-text-box-thicker.js.gz
+ui/build/ucs-icon-magnetic-text-box.js
+ui/build/ucs-icon-magnetic-text-box.js.gz
+ui/build/ucs-icon-magnetic-text-h-one-bold.js
+ui/build/ucs-icon-magnetic-text-h-one-bold.js.gz
+ui/build/ucs-icon-magnetic-text-h-one-filled.js
+ui/build/ucs-icon-magnetic-text-h-one-filled.js.gz
+ui/build/ucs-icon-magnetic-text-h-one-light.js
+ui/build/ucs-icon-magnetic-text-h-one-light.js.gz
+ui/build/ucs-icon-magnetic-text-h-one-regular.js
+ui/build/ucs-icon-magnetic-text-h-one-regular.js.gz
+ui/build/ucs-icon-magnetic-text-h-one-thin.js
+ui/build/ucs-icon-magnetic-text-h-one-thin.js.gz
+ui/build/ucs-icon-magnetic-text-h-one.js
+ui/build/ucs-icon-magnetic-text-h-one.js.gz
+ui/build/ucs-icon-magnetic-text-t-bold.js
+ui/build/ucs-icon-magnetic-text-t-bold.js.gz
+ui/build/ucs-icon-magnetic-text-t-filled.js
+ui/build/ucs-icon-magnetic-text-t-filled.js.gz
+ui/build/ucs-icon-magnetic-text-t-light.js
+ui/build/ucs-icon-magnetic-text-t-light.js.gz
+ui/build/ucs-icon-magnetic-text-t-regular.js
+ui/build/ucs-icon-magnetic-text-t-regular.js.gz
+ui/build/ucs-icon-magnetic-text-t-thin.js
+ui/build/ucs-icon-magnetic-text-t-thin.js.gz
+ui/build/ucs-icon-magnetic-text-t.js
+ui/build/ucs-icon-magnetic-text-t.js.gz
+ui/build/ucs-icon-magnetic-textbox-bold.js
+ui/build/ucs-icon-magnetic-textbox-bold.js.gz
+ui/build/ucs-icon-magnetic-textbox-filled.js
+ui/build/ucs-icon-magnetic-textbox-filled.js.gz
+ui/build/ucs-icon-magnetic-textbox-light.js
+ui/build/ucs-icon-magnetic-textbox-light.js.gz
+ui/build/ucs-icon-magnetic-textbox-regular.js
+ui/build/ucs-icon-magnetic-textbox-regular.js.gz
+ui/build/ucs-icon-magnetic-textbox-thin.js
+ui/build/ucs-icon-magnetic-textbox-thin.js.gz
+ui/build/ucs-icon-magnetic-user-bold.js
+ui/build/ucs-icon-magnetic-user-bold.js.gz
+ui/build/ucs-icon-magnetic-user-circle-check.js
+ui/build/ucs-icon-magnetic-user-circle-check.js.gz
+ui/build/ucs-icon-magnetic-user-filled.js
+ui/build/ucs-icon-magnetic-user-filled.js.gz
+ui/build/ucs-icon-magnetic-user-light.js
+ui/build/ucs-icon-magnetic-user-light.js.gz
+ui/build/ucs-icon-magnetic-user-regular.js
+ui/build/ucs-icon-magnetic-user-regular.js.gz
+ui/build/ucs-icon-magnetic-users-bold.js
+ui/build/ucs-icon-magnetic-users-bold.js.gz
+ui/build/ucs-icon-magnetic-users-filled.js
+ui/build/ucs-icon-magnetic-users-filled.js.gz
+ui/build/ucs-icon-magnetic-users-light.js
+ui/build/ucs-icon-magnetic-users-light.js.gz
+ui/build/ucs-icon-magnetic-users-regular.js
+ui/build/ucs-icon-magnetic-users-regular.js.gz
+ui/build/ucs-icon-magnetic-workflow.js
+ui/build/ucs-icon-magnetic-workflow.js.gz
+ui/build/ucs-icon-magnetic-x.js
+ui/build/ucs-icon-magnetic-x.js.gz
+ui/build/ucs-icon-mail.js
+ui/build/ucs-icon-mail.js.gz
+ui/build/ucs-icon-map.js
+ui/build/ucs-icon-map.js.gz
+ui/build/ucs-icon-marketing-dashboard.js
+ui/build/ucs-icon-marketing-dashboard.js.gz
+ui/build/ucs-icon-matomo.js
+ui/build/ucs-icon-matomo.js.gz
+ui/build/ucs-icon-maximize.js
+ui/build/ucs-icon-maximize.js.gz
+ui/build/ucs-icon-megaphone-bk.js
+ui/build/ucs-icon-megaphone-bk.js.gz
+ui/build/ucs-icon-microsoft-dark.js
+ui/build/ucs-icon-microsoft-dark.js.gz
+ui/build/ucs-icon-microsoft-full-dark.js
+ui/build/ucs-icon-microsoft-full-dark.js.gz
+ui/build/ucs-icon-microsoft-full.js
+ui/build/ucs-icon-microsoft-full.js.gz
+ui/build/ucs-icon-microsoft.js
+ui/build/ucs-icon-microsoft.js.gz
+ui/build/ucs-icon-minimize.js
+ui/build/ucs-icon-minimize.js.gz
+ui/build/ucs-icon-minus-frame.js
+ui/build/ucs-icon-minus-frame.js.gz
+ui/build/ucs-icon-minus.js
+ui/build/ucs-icon-minus.js.gz
+ui/build/ucs-icon-monitor.js
+ui/build/ucs-icon-monitor.js.gz
+ui/build/ucs-icon-more.js
+ui/build/ucs-icon-more.js.gz
+ui/build/ucs-icon-msc_converged-dark.js
+ui/build/ucs-icon-msc_converged-dark.js.gz
+ui/build/ucs-icon-msc_converged.js
+ui/build/ucs-icon-msc_converged.js.gz
+ui/build/ucs-icon-na.js
+ui/build/ucs-icon-na.js.gz
+ui/build/ucs-icon-ne.js
+ui/build/ucs-icon-ne.js.gz
+ui/build/ucs-icon-netapp-dark.js
+ui/build/ucs-icon-netapp-dark.js.gz
+ui/build/ucs-icon-netapp-full-dark.js
+ui/build/ucs-icon-netapp-full-dark.js.gz
+ui/build/ucs-icon-netapp-full.js
+ui/build/ucs-icon-netapp-full.js.gz
+ui/build/ucs-icon-netapp.js
+ui/build/ucs-icon-netapp.js.gz
+ui/build/ucs-icon-network.js
+ui/build/ucs-icon-network.js.gz
+ui/build/ucs-icon-neutral.js
+ui/build/ucs-icon-neutral.js.gz
+ui/build/ucs-icon-new-sign-out.js
+ui/build/ucs-icon-new-sign-out.js.gz
+ui/build/ucs-icon-not-assigned.js
+ui/build/ucs-icon-not-assigned.js.gz
+ui/build/ucs-icon-not-complete.js
+ui/build/ucs-icon-not-complete.js.gz
+ui/build/ucs-icon-not-filterable.js
+ui/build/ucs-icon-not-filterable.js.gz
+ui/build/ucs-icon-note.js
+ui/build/ucs-icon-note.js.gz
+ui/build/ucs-icon-oauth.js
+ui/build/ucs-icon-oauth.js.gz
+ui/build/ucs-icon-offline.js
+ui/build/ucs-icon-offline.js.gz
+ui/build/ucs-icon-ok.js
+ui/build/ucs-icon-ok.js.gz
+ui/build/ucs-icon-online-lg.js
+ui/build/ucs-icon-online-lg.js.gz
+ui/build/ucs-icon-online.js
+ui/build/ucs-icon-online.js.gz
+ui/build/ucs-icon-organizations.js
+ui/build/ucs-icon-organizations.js.gz
+ui/build/ucs-icon-other-services.js
+ui/build/ucs-icon-other-services.js.gz
+ui/build/ucs-icon-overview.js
+ui/build/ucs-icon-overview.js.gz
+ui/build/ucs-icon-pause.js
+ui/build/ucs-icon-pause.js.gz
+ui/build/ucs-icon-pdf.js
+ui/build/ucs-icon-pdf.js.gz
+ui/build/ucs-icon-pending.js
+ui/build/ucs-icon-pending.js.gz
+ui/build/ucs-icon-plus-frame.js
+ui/build/ucs-icon-plus-frame.js.gz
+ui/build/ucs-icon-plus.js
+ui/build/ucs-icon-plus.js.gz
+ui/build/ucs-icon-policy-fi.js
+ui/build/ucs-icon-policy-fi.js.gz
+ui/build/ucs-icon-policy-hx.js
+ui/build/ucs-icon-policy-hx.js.gz
+ui/build/ucs-icon-policy-managment.js
+ui/build/ucs-icon-policy-managment.js.gz
+ui/build/ucs-icon-policy-standalone.js
+ui/build/ucs-icon-policy-standalone.js.gz
+ui/build/ucs-icon-policy-switch.js
+ui/build/ucs-icon-policy-switch.js.gz
+ui/build/ucs-icon-policy-ucs.js
+ui/build/ucs-icon-policy-ucs.js.gz
+ui/build/ucs-icon-policy.js
+ui/build/ucs-icon-policy.js.gz
+ui/build/ucs-icon-pools-blue.js
+ui/build/ucs-icon-pools-blue.js.gz
+ui/build/ucs-icon-popular.js
+ui/build/ucs-icon-popular.js.gz
+ui/build/ucs-icon-power-off-sm.js
+ui/build/ucs-icon-power-off-sm.js.gz
+ui/build/ucs-icon-power-off.js
+ui/build/ucs-icon-power-off.js.gz
+ui/build/ucs-icon-power-on-sm.js
+ui/build/ucs-icon-power-on-sm.js.gz
+ui/build/ucs-icon-power.js
+ui/build/ucs-icon-power.js.gz
+ui/build/ucs-icon-preview-blue.js
+ui/build/ucs-icon-preview-blue.js.gz
+ui/build/ucs-icon-preview.js
+ui/build/ucs-icon-preview.js.gz
+ui/build/ucs-icon-profile.js
+ui/build/ucs-icon-profile.js.gz
+ui/build/ucs-icon-pure-full-dark.js
+ui/build/ucs-icon-pure-full-dark.js.gz
+ui/build/ucs-icon-pure-full.js
+ui/build/ucs-icon-pure-full.js.gz
+ui/build/ucs-icon-question-bk.js
+ui/build/ucs-icon-question-bk.js.gz
+ui/build/ucs-icon-question-blue.js
+ui/build/ucs-icon-question-blue.js.gz
+ui/build/ucs-icon-recomm.js
+ui/build/ucs-icon-recomm.js.gz
+ui/build/ucs-icon-recommended.js
+ui/build/ucs-icon-recommended.js.gz
+ui/build/ucs-icon-red-dot-bk.js
+ui/build/ucs-icon-red-dot-bk.js.gz
+ui/build/ucs-icon-redhat-dark.js
+ui/build/ucs-icon-redhat-dark.js.gz
+ui/build/ucs-icon-redhat.js
+ui/build/ucs-icon-redhat.js.gz
+ui/build/ucs-icon-replacement-needed.js
+ui/build/ucs-icon-replacement-needed.js.gz
+ui/build/ucs-icon-reporting.js
+ui/build/ucs-icon-reporting.js.gz
+ui/build/ucs-icon-resources.js
+ui/build/ucs-icon-resources.js.gz
+ui/build/ucs-icon-rocket-blue.js
+ui/build/ucs-icon-rocket-blue.js.gz
+ui/build/ucs-icon-rocket.js
+ui/build/ucs-icon-rocket.js.gz
+ui/build/ucs-icon-roles.js
+ui/build/ucs-icon-roles.js.gz
+ui/build/ucs-icon-scale.js
+ui/build/ucs-icon-scale.js.gz
+ui/build/ucs-icon-schedule.js
+ui/build/ucs-icon-schedule.js.gz
+ui/build/ucs-icon-search-bk.js
+ui/build/ucs-icon-search-bk.js.gz
+ui/build/ucs-icon-search-clear-isnd-ga.js
+ui/build/ucs-icon-search-clear-isnd-ga.js.gz
+ui/build/ucs-icon-search-isnd-ga.js
+ui/build/ucs-icon-search-isnd-ga.js.gz
+ui/build/ucs-icon-search-isnd.js
+ui/build/ucs-icon-search-isnd.js.gz
+ui/build/ucs-icon-search.js
+ui/build/ucs-icon-search.js.gz
+ui/build/ucs-icon-security.js
+ui/build/ucs-icon-security.js.gz
+ui/build/ucs-icon-service-admin.js
+ui/build/ucs-icon-service-admin.js.gz
+ui/build/ucs-icon-service-catalog.js
+ui/build/ucs-icon-service-catalog.js.gz
+ui/build/ucs-icon-service-dashboard-v2.js
+ui/build/ucs-icon-service-dashboard-v2.js.gz
+ui/build/ucs-icon-service-dashboard.js
+ui/build/ucs-icon-service-dashboard.js.gz
+ui/build/ucs-icon-service-infrastructure.js
+ui/build/ucs-icon-service-infrastructure.js.gz
+ui/build/ucs-icon-service-kubernetes.js
+ui/build/ucs-icon-service-kubernetes.js.gz
+ui/build/ucs-icon-service-nexus.js
+ui/build/ucs-icon-service-nexus.js.gz
+ui/build/ucs-icon-service-optimizer.js
+ui/build/ucs-icon-service-optimizer.js.gz
+ui/build/ucs-icon-service-orchestrator.js
+ui/build/ucs-icon-service-orchestrator.js.gz
+ui/build/ucs-icon-service-system.js
+ui/build/ucs-icon-service-system.js.gz
+ui/build/ucs-icon-service.js
+ui/build/ucs-icon-service.js.gz
+ui/build/ucs-icon-settings-blued.js
+ui/build/ucs-icon-settings-blued.js.gz
+ui/build/ucs-icon-settings-isnd.js
+ui/build/ucs-icon-settings-isnd.js.gz
+ui/build/ucs-icon-settings-sm.js
+ui/build/ucs-icon-settings-sm.js.gz
+ui/build/ucs-icon-settings.js
+ui/build/ucs-icon-settings.js.gz
+ui/build/ucs-icon-shield-warning.js
+ui/build/ucs-icon-shield-warning.js.gz
+ui/build/ucs-icon-sign-in.js
+ui/build/ucs-icon-sign-in.js.gz
+ui/build/ucs-icon-sign-out.js
+ui/build/ucs-icon-sign-out.js.gz
+ui/build/ucs-icon-slide-burger-left.js
+ui/build/ucs-icon-slide-burger-left.js.gz
+ui/build/ucs-icon-slide-burger.js
+ui/build/ucs-icon-slide-burger.js.gz
+ui/build/ucs-icon-smart-tip.js
+ui/build/ucs-icon-smart-tip.js.gz
+ui/build/ucs-icon-solutions.js
+ui/build/ucs-icon-solutions.js.gz
+ui/build/ucs-icon-sort-big-down.js
+ui/build/ucs-icon-sort-big-down.js.gz
+ui/build/ucs-icon-sort-big-up.js
+ui/build/ucs-icon-sort-big-up.js.gz
+ui/build/ucs-icon-star-filled.js
+ui/build/ucs-icon-star-filled.js.gz
+ui/build/ucs-icon-star.js
+ui/build/ucs-icon-star.js.gz
+ui/build/ucs-icon-startbuy.js
+ui/build/ucs-icon-startbuy.js.gz
+ui/build/ucs-icon-starts-with.js
+ui/build/ucs-icon-starts-with.js.gz
+ui/build/ucs-icon-storage-backup.js
+ui/build/ucs-icon-storage-backup.js.gz
+ui/build/ucs-icon-storage-cloud.js
+ui/build/ucs-icon-storage-cloud.js.gz
+ui/build/ucs-icon-storage.js
+ui/build/ucs-icon-storage.js.gz
+ui/build/ucs-icon-summary.js
+ui/build/ucs-icon-summary.js.gz
+ui/build/ucs-icon-switch.js
+ui/build/ucs-icon-switch.js.gz
+ui/build/ucs-icon-sync.js
+ui/build/ucs-icon-sync.js.gz
+ui/build/ucs-icon-table.js
+ui/build/ucs-icon-table.js.gz
+ui/build/ucs-icon-tac-bundle.js
+ui/build/ucs-icon-tac-bundle.js.gz
+ui/build/ucs-icon-tag-sm.js
+ui/build/ucs-icon-tag-sm.js.gz
+ui/build/ucs-icon-tag.js
+ui/build/ucs-icon-tag.js.gz
+ui/build/ucs-icon-task-isnd-ga.js
+ui/build/ucs-icon-task-isnd-ga.js.gz
+ui/build/ucs-icon-task-isnd.js
+ui/build/ucs-icon-task-isnd.js.gz
+ui/build/ucs-icon-task.js
+ui/build/ucs-icon-task.js.gz
+ui/build/ucs-icon-template.js
+ui/build/ucs-icon-template.js.gz
+ui/build/ucs-icon-terrible.js
+ui/build/ucs-icon-terrible.js.gz
+ui/build/ucs-icon-throttle.js
+ui/build/ucs-icon-throttle.js.gz
+ui/build/ucs-icon-time-lg.js
+ui/build/ucs-icon-time-lg.js.gz
+ui/build/ucs-icon-time.js
+ui/build/ucs-icon-time.js.gz
+ui/build/ucs-icon-trash-short.js
+ui/build/ucs-icon-trash-short.js.gz
+ui/build/ucs-icon-trash.js
+ui/build/ucs-icon-trash.js.gz
+ui/build/ucs-icon-trend-down.js
+ui/build/ucs-icon-trend-down.js.gz
+ui/build/ucs-icon-trend-up.js
+ui/build/ucs-icon-trend-up.js.gz
+ui/build/ucs-icon-trends.js
+ui/build/ucs-icon-trends.js.gz
+ui/build/ucs-icon-ucs-blue.js
+ui/build/ucs-icon-ucs-blue.js.gz
+ui/build/ucs-icon-unacknowledge.js
+ui/build/ucs-icon-unacknowledge.js.gz
+ui/build/ucs-icon-unclaimed.js
+ui/build/ucs-icon-unclaimed.js.gz
+ui/build/ucs-icon-up-arrow.js
+ui/build/ucs-icon-up-arrow.js.gz
+ui/build/ucs-icon-upgrade-arrow.js
+ui/build/ucs-icon-upgrade-arrow.js.gz
+ui/build/ucs-icon-upgrade-length.js
+ui/build/ucs-icon-upgrade-length.js.gz
+ui/build/ucs-icon-upgrade.js
+ui/build/ucs-icon-upgrade.js.gz
+ui/build/ucs-icon-upload-growing.js
+ui/build/ucs-icon-upload-growing.js.gz
+ui/build/ucs-icon-upload.js
+ui/build/ucs-icon-upload.js.gz
+ui/build/ucs-icon-url.js
+ui/build/ucs-icon-url.js.gz
+ui/build/ucs-icon-user-bk.js
+ui/build/ucs-icon-user-bk.js.gz
+ui/build/ucs-icon-user-isnd-ga.js
+ui/build/ucs-icon-user-isnd-ga.js.gz
+ui/build/ucs-icon-user-isnd.js
+ui/build/ucs-icon-user-isnd.js.gz
+ui/build/ucs-icon-user.js
+ui/build/ucs-icon-user.js.gz
+ui/build/ucs-icon-validation.js
+ui/build/ucs-icon-validation.js.gz
+ui/build/ucs-icon-vblock-dark.js
+ui/build/ucs-icon-vblock-dark.js.gz
+ui/build/ucs-icon-vblock.js
+ui/build/ucs-icon-vblock.js.gz
+ui/build/ucs-icon-video-blue.js
+ui/build/ucs-icon-video-blue.js.gz
+ui/build/ucs-icon-videos.js
+ui/build/ucs-icon-videos.js.gz
+ui/build/ucs-icon-view-device.js
+ui/build/ucs-icon-view-device.js.gz
+ui/build/ucs-icon-virtualization.js
+ui/build/ucs-icon-virtualization.js.gz
+ui/build/ucs-icon-vmware-dark.js
+ui/build/ucs-icon-vmware-dark.js.gz
+ui/build/ucs-icon-vmware.js
+ui/build/ucs-icon-vmware.js.gz
+ui/build/ucs-icon-vnic.js
+ui/build/ucs-icon-vnic.js.gz
+ui/build/ucs-icon-wait.js
+ui/build/ucs-icon-wait.js.gz
+ui/build/ucs-icon-warn.js
+ui/build/ucs-icon-warn.js.gz
+ui/build/ucs-icon-warning-lg.js
+ui/build/ucs-icon-warning-lg.js.gz
+ui/build/ucs-icon-warning.js
+ui/build/ucs-icon-warning.js.gz
+ui/build/ucs-icon-whats-new-blue.js
+ui/build/ucs-icon-whats-new-blue.js.gz
+ui/build/ucs-icon-whats-new.js
+ui/build/ucs-icon-whats-new.js.gz
+ui/build/ucs-icon-whiptail-dark.js
+ui/build/ucs-icon-whiptail-dark.js.gz
+ui/build/ucs-icon-whiptail.js
+ui/build/ucs-icon-whiptail.js.gz
+ui/build/ucs-icon-x-circle-bk.js
+ui/build/ucs-icon-x-circle-bk.js.gz
+ui/i18n/
+ui/i18n/locales-de.js
+ui/i18n/locales-de.json
+ui/i18n/locales-en.js
+ui/i18n/locales-en.json
+ui/i18n/locales-es.js
+ui/i18n/locales-es.json
+ui/i18n/locales-fr.js
+ui/i18n/locales-fr.json
+ui/i18n/locales-it.js
+ui/i18n/locales-it.json
+ui/i18n/locales-ja.js
+ui/i18n/locales-ja.json
+ui/i18n/locales-ko.js
+ui/i18n/locales-ko.json
+ui/i18n/locales-ru.js
+ui/i18n/locales-ru.json
+ui/i18n/locales-zh.js
+ui/i18n/locales-zh.json
+ui/i18n/locales.js
+ui/images/
+ui/images/error.svg
+ui/images/loading.svg
+ui/images/success.svg
+ui/images/warning.svg
+ui/index.html
+ui/libs/
+ui/libs/@webcomponents/
+ui/libs/@webcomponents/webcomponentsjs/
+ui/libs/@webcomponents/webcomponentsjs/webcomponents-bundle.js
+ui/libs/headjs/
+ui/libs/headjs/dist/
+ui/libs/headjs/dist/1.0.0/
+ui/libs/headjs/dist/1.0.0/head.load.min.js
+ui/package.json
+ui/report.json
+ui/scripts/
+ui/scripts/index.js
+ui/scripts/loader.js
++ '[' 0 '!=' 0 ']'
++ install_connector
++ tmpExtDir=/spare/tmpIsmConnector
++ '[' '!' -d /spare ']'
++ '[' '!' -d /spare/tmpIsmConnector ']'
++ '[' '!' -f /spare/tmpIsmConnector/install-connector.sh ']'
++ connectorUiDir=/usr/share/nginx/html
++ echo 'Starting connector install'
+Starting connector install
++ DO_VERIFY=true
++ /spare/tmpIsmConnector/install-connector.sh /spare/tmpIsmConnector /opt/ismconnector/connector /opt/ismconnector/runtime/logs /usr/share/nginx/html
++ DO_VERIFY=no
++ '[' 4 -eq 4 ']'
++ DO_VERIFY=yes
++ SOURCE_DIR=/opt/tmpIsmConnector/
++ '[' -d /spare/tmpIsmConnector ']'
++ SOURCE_DIR=/spare/tmpIsmConnector/
++ PS=/bin/ps
++ GREP=/bin/grep
++ RM=/bin/rm
++ MV=/bin/mv
++ CP=/bin/cp
++ KILL=/bin/kill
++ SLEEP=/bin/sleep
++ LN=/bin/ln
++ ECHO=/bin/echo
++ CAT=/bin/cat
++ DATE=/bin/date
++ SED=/bin/sed
++ CHMOD=/bin/chmod
++ MKDIR=/bin/mkdir
++ INSTALL_DIR=/opt/ismconnector/connector
++ LOG_DIR=/opt/ismconnector/logs/device_connector.log
++ CORE_DIR=/bootflash/sysdebug/coremgmt/sam_dump
++ UI_DIR=/opt/ismroot/html
++ SW_DIR=/opt/ismconnector/connector/sw
++ DB_DIR=/opt/ismconnector/connector/db/
++ RB_SW_DIR=/opt/ismconnector/connector/sw-old
++ VERSION_FILE_OLD=/opt/ismconnector/connector/sw/VERSION
++ VERSION_FILE_NEW=/spare/tmpIsmConnector//VERSION
++ CONN_GENERAL_CONF=pmon.conn.general.conf
++ CONN_START_CONF=pmon.conn.start.conf
++ CONN_STOP_CONF=pmon.conn.stop.conf
++ CONN_CONF=pmon.conn.conf
++ CONN_CONF_OLD=pmon.conn.conf.old
++ SED_SCRIPT_FILE=/tmp/sed_script.txt
++ CONN_CONF_DIR=/opt/ismconnector/connector/sw/etc
++ CONN_CONF_FILE=/opt/ismconnector/connector/sw/etc/pmon.conn.conf
++ CMD_BIN=/usr/bin/nohup
++ CONN_BIN=/opt/ismconnector/connector/sw/bin/nxos_ism
++ LOG_FILE=/opt/ismconnector/logs/ism_connector_install.txt
++ PEER_INSTALL=/opt/ismconnector/PEER_INSTALL
++ pid_file=/var/run/pmon.pid
++ '[' -f /opt/ismconnector/logs/ism_connector_install.txt ']'
+++ /bin/date '+%m:%d:%y %H:%M:%S'
++ /bin/echo '11:25:25 04:08:50: Install running'
++ '[' -d /opt/ismconnector/connector/sw ']'
+++ /bin/date '+%m:%d:%y %H:%M:%S'
++ /bin/echo '11:25:25 04:08:50: Install dir does not exist'
++ install
++ /bin/rm -rf /opt/ismconnector/connector
++ /bin/mkdir -p /opt/ismconnector/connector/sw
++ /bin/cp -r /spare/tmpIsmConnector//VERSION /spare/tmpIsmConnector//bin /spare/tmpIsmConnector//etc /spare/tmpIsmConnector//install-connector.sh /spare/tmpIsmConnector//startup.sh /spare/tmpIsmConnector//ui /opt/ismconnector/connector/sw
++ /bin/mkdir /opt/ismconnector/connector/db/
++ /bin/chmod 600 /opt/ismconnector/connector/db/
++ install_pmon_files
++ /bin/mkdir -p /bootflash/sysdebug/coremgmt/sam_dump
++ create_conn_action_conf start
++ cd /opt/ismconnector/connector/sw/etc
++ CONN_ACTION_CONF=pmon.conn.start.conf
++ /bin/cat
++ /bin/sed -f /tmp/sed_script.txt pmon.conn.general.conf
++ create_conn_action_conf stop
++ cd /opt/ismconnector/connector/sw/etc
++ CONN_ACTION_CONF=pmon.conn.stop.conf
++ /bin/cat
++ /bin/sed -f /tmp/sed_script.txt pmon.conn.general.conf
++ /bin/cp -f /opt/ismconnector/connector/sw/etc/pmon.conn.start.conf /opt/ismconnector/connector/sw/etc/pmon.conn.conf
++ startup
++ install_ui
++ mkdir -p /opt/ismroot/html
++ /bin/rm -rf /opt/ismroot/html/uiconnector
++ /bin/ln -s /opt/ismconnector/connector/sw/ui /opt/ismroot/html/uiconnector
++ is_running
++ '[' -f /var/run/pmon.pid ']'
++ /ism/etc/init.d/pmon start
+Starting pmon
++ /bin/sleep 15
++ cleanup
+++ /bin/date '+%m:%d:%y %H:%M:%S'
++ /bin/echo '11:25:25 04:09:05: cleaning up source dir'
++ /bin/rm -rf /spare/tmpIsmConnector/
++ /bin/rm -rf /opt/ismconnector/PEER_INSTALL
++ '[' 0 '!=' 0 ']'
++ SAMDME_SUDO_CMD_LIST=/etc/sudoers.d/1_samdme_allowed_commands
++ '[' '!' -f /etc/sudoers.d/1_samdme_allowed_commands ']'
++ grep -q '#includedir /etc/sudoers.d' /etc/sudoers
++ echo '#includedir /etc/sudoers.d exists at /etc/sudoers'
+#includedir /etc/sudoers.d exists at /etc/sudoers
++ grep -q '%network-operator\s*ALL\s*=\s*(ALL)\s*NOPASSWD:ALL' /etc/sudoers
++ echo 'sudoers updated for network-operator at /etc/sudoers'
+sudoers updated for network-operator at /etc/sudoers
++ '[' -f /tmp/is_ism_startup ']'
++ echo
++ echo 'Starting Intersight managed UCS Processes..'
++ exit 0

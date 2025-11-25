@@ -1,0 +1,9 @@
+UCS Intersight Management
+
+SERVICE NAME                       STATE     RETRY(MAX)    EXITCODE    SIGNAL    CORE
+------------                       -----     ----------    --------    ------    ----
+svc_sam_samcproxy                running           0(4)           0         0      no 
+svc_sam_samcstatsproxy           running           0(4)           0         0      no 
+proxyserver                      running           0(4)           0         0      no 
+api-explorer                     running           0(4)           0         0      no 
+periodic-helper                  running           0(4)           0         0      no 

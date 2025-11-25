@@ -1,0 +1,40 @@
+Active Internet connections (servers and established)
+Proto Recv-Q Send-Q Local Address           Foreign Address         State       PID/Program name
+tcp        0      0 127.0.0.1:8002          0.0.0.0:*               LISTEN      28701/api-explorer
+tcp        0      0 0.0.0.0:8080            0.0.0.0:*               LISTEN      28295/sysmgr_nxapi
+tcp        0      0 127.0.0.1:9876          0.0.0.0:*               LISTEN      28695/nxos_ism_dc
+tcp        0      0 0.0.0.0:22              0.0.0.0:*               LISTEN      23989/sshd-mgmt_con
+tcp        0      0 127.0.0.1:8887          0.0.0.0:*               LISTEN      28695/nxos_ism_dc
+tcp        0      0 127.0.0.1:8889          0.0.0.0:*               LISTEN      28695/nxos_ism_dc
+tcp        0      0 198.18.153.12:49220     3.92.151.78:443         TIME_WAIT   -               
+tcp        0      0 127.0.0.1:8889          127.0.0.1:43603         ESTABLISHED 28695/nxos_ism_dc
+tcp        0      0 127.0.0.1:55803         127.0.0.1:8080          ESTABLISHED 28695/nxos_ism_dc
+tcp        0      0 198.18.153.12:33578     3.208.204.228:443       ESTABLISHED 28695/nxos_ism_dc
+tcp        0      0 127.0.0.1:43687         127.0.0.1:8889          ESTABLISHED 25535/ism_web64 
+tcp        0      0 127.0.0.1:8080          127.0.0.1:55803         ESTABLISHED 28571/nginx_f worke
+tcp        0      0 127.0.0.1:43603         127.0.0.1:8889          ESTABLISHED 25535/ism_web64 
+tcp        0      0 127.0.0.1:8889          127.0.0.1:43687         ESTABLISHED 28695/nxos_ism_dc
+tcp6       0      0 :::8080                 :::*                    LISTEN      28295/sysmgr_nxapi
+tcp6       0      0 :::22                   :::*                    LISTEN      23989/sshd-mgmt_con
+tcp6       0      0 :::443                  :::*                    LISTEN      25535/ism_web64 
+tcp6       0      0 198.18.153.12:443       10.16.51.76:55505       ESTABLISHED 25535/ism_web64 
+tcp6       0      0 198.18.153.12:443       10.16.51.76:55919       ESTABLISHED 25535/ism_web64 
+tcp6       0      0 198.18.153.12:443       10.16.51.76:55920       ESTABLISHED 25535/ism_web64 
+tcp6       0      0 198.18.153.12:443       10.16.51.76:56219       ESTABLISHED 25535/ism_web64 
+tcp6       0      0 198.18.153.12:443       10.16.51.76:55914       ESTABLISHED 25535/ism_web64 
+tcp6       0      0 198.18.153.12:443       10.16.51.76:55918       ESTABLISHED 25535/ism_web64 
+tcp6       0      0 198.18.153.12:443       10.16.51.76:56235       ESTABLISHED 25535/ism_web64 
+Active UNIX domain sockets (servers and established)
+Proto RefCnt Flags       Type       State         I-Node   PID/Program name    Path
+unix  3      [ ]         STREAM     CONNECTED     185541   28695/nxos_ism_dc   
+unix  3      [ ]         STREAM     CONNECTED     188656   28695/nxos_ism_dc   
+unix  3      [ ]         STREAM     CONNECTED     156478   28695/nxos_ism_dc   
+unix  3      [ ]         STREAM     CONNECTED     156479   28686/svc_sam_samcp /bootflash/crpc_socket_proxy
+unix  3      [ ]         STREAM     CONNECTED     184616   28295/sysmgr_nxapi  
+unix  3      [ ]         STREAM     CONNECTED     179983   28687/svc_sam_samcs /bootflash/crpc_socket_statspro
+unix  3      [ ]         STREAM     CONNECTED     185489   28686/svc_sam_samcp /bootflash/crpc_socket_proxy
+unix  3      [ ]         STREAM     CONNECTED     186554   28687/svc_sam_samcs /bootflash/crpc_socket_statspro
+unix  3      [ ]         STREAM     CONNECTED     173881   28695/nxos_ism_dc   
+unix  3      [ ]         STREAM     CONNECTED     156477   28695/nxos_ism_dc   
+unix  3      [ ]         STREAM     CONNECTED     184617   28295/sysmgr_nxapi  
+unix  3      [ ]         STREAM     CONNECTED     186555   28686/svc_sam_samcp /bootflash/crpc_socket_proxy

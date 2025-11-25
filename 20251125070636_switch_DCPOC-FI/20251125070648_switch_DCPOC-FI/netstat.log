@@ -1,0 +1,262 @@
+Active Internet connections (servers and established)
+Proto Recv-Q Send-Q Local Address           Foreign Address         State       PID/Program name
+tcp        0      0 127.12.0.1:8003         0.0.0.0:*               LISTEN      28336/proxyserver
+tcp        0      0 127.12.0.1:8004         0.0.0.0:*               LISTEN      28336/proxyserver
+tcp        0      0 0.0.0.0:111             0.0.0.0:*               LISTEN      14714/portmap   
+tcp        0      0 0.0.0.0:8080            0.0.0.0:*               LISTEN      25912/nginx_1_fe
+tcp        0      0 0.0.0.0:48372           0.0.0.0:*               LISTEN      31549/cisco     
+tcp        0      0 0.0.0.0:22              0.0.0.0:*               LISTEN      14518/sshd [listene
+tcp        0      0 0.0.0.0:27000           0.0.0.0:*               LISTEN      31501/lmgrd     
+tcp        0      0 127.12.0.1:8890         0.0.0.0:*               LISTEN      28339/nxos_ism_dc
+tcp        0      0 0.0.0.0:443             0.0.0.0:*               LISTEN      25912/nginx_1_fe
+tcp        0      0 127.0.0.1:7581          0.0.0.0:*               LISTEN      31499/nginx     
+tcp        0      0 0.0.0.0:32765           0.0.0.0:*               LISTEN      14852/rpc.statd 
+tcp        0      0 0.0.0.0:32767           0.0.0.0:*               LISTEN      14850/rpc.mountd
+tcp        0      0 0.0.0.0:32768           0.0.0.0:*               LISTEN      -               
+tcp        0      0 0.0.0.0:2049            0.0.0.0:*               LISTEN      -               
+tcp        0      0 127.12.0.1:55124        127.12.0.2:8890         ESTABLISHED 28339/nxos_ism_dc
+tcp        0      0 127.0.0.1:33608         127.0.0.1:8080          TIME_WAIT   -               
+tcp        0      0 127.12.0.1:8890         127.12.0.2:25813        ESTABLISHED 28339/nxos_ism_dc
+tcp6       0      0 fe80::200:ff:fe01::8008 :::*                    LISTEN      28339/nxos_ism_dc
+tcp6       0      0 :::873                  :::*                    LISTEN      31376/xinetd    
+tcp6       0      0 :::8080                 :::*                    LISTEN      25912/nginx_1_fe
+tcp6       0      0 :::21                   :::*                    LISTEN      31376/xinetd    
+tcp6       0      0 :::22                   :::*                    LISTEN      14518/sshd [listene
+tcp6       0      0 fe80::200:ff:fe01::9753 :::*                    LISTEN      28339/nxos_ism_dc
+tcp6       0      0 fe80::200:ff:fe01::9754 :::*                    LISTEN      28339/nxos_ism_dc
+tcp6       0      0 :::443                  :::*                    LISTEN      25912/nginx_1_fe
+tcp6       0      0 :::512                  :::*                    LISTEN      31376/xinetd    
+tcp6       0      0 :::8001                 :::*                    LISTEN      28339/nxos_ism_dc
+tcp6       0      0 :::513                  :::*                    LISTEN      31376/xinetd    
+tcp6       0      0 fe80::200:ff:fe01::8002 :::*                    LISTEN      28872/api-explorer
+tcp6       0      0 :::514                  :::*                    LISTEN      31376/xinetd    
+tcp6       0      0 fe80::200:ff:fe01:45224 fe80::200:ff:fe01::9753 TIME_WAIT   -               
+udp        0      0 127.1.1.250:6688        0.0.0.0:*                           31609/core_daemon
+udp        0      0 127.0.0.1:15999         0.0.0.0:*                           31499/nginx     
+udp        0      0 0.0.0.0:32765           0.0.0.0:*                           14852/rpc.statd 
+udp        0      0 0.0.0.0:32767           0.0.0.0:*                           14850/rpc.mountd
+udp        0      0 0.0.0.0:32768           0.0.0.0:*                           -               
+udp        0      0 0.0.0.0:69              0.0.0.0:*                           31377/in.tftpd  
+udp        0      0 0.0.0.0:111             0.0.0.0:*                           14714/portmap   
+udp        0      0 127.5.254.1:123         0.0.0.0:*                           22843/ntpd64    
+udp        0      0 127.0.0.1:123           0.0.0.0:*                           22843/ntpd64    
+udp        0      0 0.0.0.0:514             0.0.0.0:*                           31485/syslogd   
+udp        0      0 127.0.0.1:613           0.0.0.0:*                           14852/rpc.statd 
+udp        0      0 0.0.0.0:2049            0.0.0.0:*                           -               
+udp6       0      0 :::69                   :::*                                22853/ism.tftpd 
+udp6       0      0 fe80::200:ff:fe01:1:123 :::*                                22843/ntpd64    
+udp6       0      0 ::1:123                 :::*                                22843/ntpd64    
+raw        0      0 0.0.0.0:1               0.0.0.0:*               7           31499/nginx     
+raw        0      0 0.0.0.0:255             0.0.0.0:*               7           31610/clk_mgr   
+Active UNIX domain sockets (servers and established)
+Proto RefCnt Flags       Type       State         I-Node   PID/Program name    Path
+unix  2      [ ACC ]     STREAM     LISTENING     169499   28335/svc_sam_samcs /bootflash/crpc_socket_statspro
+unix  2      [ ACC ]     STREAM     LISTENING     178774   28334/svc_sam_samcp /bootflash/crpc_socket_proxy
+unix  2      [ ACC ]     STREAM     LISTENING     133206   12403/snmpd         /bootflash/snmp_agentx
+unix  2      [ ACC ]     STREAM     LISTENING     82973    31499/nginx         /var/run/nginx_1_be_dme.sock
+unix  179    [ ]         DGRAM                    80426    31485/syslogd       /dev/log
+unix  2      [ ACC ]     STREAM     LISTENING     82991    31580/tamd_proc     /tmp/tamd_listener_swtam1_id
+unix  2      [ ACC ]     STREAM     LISTENING     42834    18935/mcelog        /var/run/mcelog-client
+unix  2      [ ACC ]     STREAM     LISTENING     39526    20623/libvirtd      /var/run/libvirt/libvirt-sock
+unix  2      [ ACC ]     STREAM     LISTENING     39528    20623/libvirtd      /var/run/libvirt/libvirt-sock-ro
+unix  2      [ ACC ]     STREAM     LISTENING     39530    20623/libvirtd      /var/run/libvirt/libvirt-admin-sock
+unix  2      [ ACC ]     STREAM     LISTENING     178578   25922/uwsgi         /tmp/uwsgi.sock
+unix  5      [ ]         DGRAM                    81044    31418/svc_ifc_event /var/run/mgmt/syslog_socket
+unix  2      [ ]         DGRAM                    127903   12482/ntpd          /tmp/ntpd_1
+unix  2      [ ACC ]     STREAM     LISTENING     58562    31520/              /tmp/tams_client_listener_id
+unix  2      [ ACC ]     STREAM     LISTENING     58564    31520/              /tmp/tams_mgmt_listener_id
+unix  2      [ ]         DGRAM                    130273   12409/ntp           /tmp/ntp_client_1
+unix  2      [ ACC ]     STREAM     LISTENING     56581    31418/svc_ifc_event @":3:0
+unix  2      [ ACC ]     STREAM     LISTENING     58608    31499/nginx         @":4:0
+unix  2      [ ACC ]     STREAM     LISTENING     54629    31420/svc_ifc_polic @":5:0
+unix  2      [ ]         DGRAM                    54883    31611/bios_daemon   
+unix  2      [ ]         DGRAM                    167220   31485/syslogd       
+unix  2      [ ]         DGRAM                    129410   12483/eltm          
+unix  2      [ ]         DGRAM                    126912   12423/securityd     
+unix  2      [ ]         DGRAM                    81081    31593/plugin        
+unix  2      [ ]         DGRAM                    130272   12409/ntp           
+unix  3      [ ]         STREAM     CONNECTED     178592   25922/uwsgi         
+unix  2      [ ]         DGRAM                    132106   12643/vim           
+unix  2      [ ]         DGRAM                    58691    31585/vdc_mgr       
+unix  2      [ ]         DGRAM                    56646    31498/pixm_gl       
+unix  2      [ ]         DGRAM                    78836    31492/vshd          
+unix  3      [ ]         STREAM     CONNECTED     166908   25912/nginx_1_fe    
+unix  2      [ ]         DGRAM                    128491   12410/nbproxy       
+unix  2      [ ]         DGRAM                    80448    31507/psshelper     
+unix  2      [ ]         DGRAM                    137390   14176/vntagc        
+unix  2      [ ]         DGRAM                    129533   12677/copp          
+unix  2      [ ]         DGRAM                    126863   12406/pltfm_config  
+unix  2      [ ]         DGRAM                    83026    31681/evmc          
+unix  2      [ ]         DGRAM                    130399   12710/mcm           
+unix  2      [ ]         DGRAM                    54653    31502/fs_daemon     
+unix  2      [ ]         DGRAM                    131412   14222/xbar_client   
+unix  2      [ ]         DGRAM                    56724    31600/kim           
+unix  2      [ ]         DGRAM                    128911   12642/stripcl       
+unix  2      [ ]         DGRAM                    80472    31527/licmgr        
+unix  2      [ ]         DGRAM                    132463   14178/mtm           
+unix  2      [ ]         DGRAM                    82384    31599/lcm           
+unix  2      [ ]         DGRAM                    83090    31922/cdpd          
+unix  2      [ ]         DGRAM                    130629   12785/assoc_mgr     
+unix  2      [ ]         DGRAM                    131137   12733/m2rib         
+unix  2      [ ]         DGRAM                    186420   12425/pmon          
+unix  2      [ ]         DGRAM                    167957   22843/ntpd64        
+unix  2      [ ]         DGRAM                    82955    31505/capability    
+unix  2      [ ]         DGRAM                    141154   13483/tahusd        
+unix  2      [ ]         DGRAM                    125652   12405/rpm           
+unix  2      [ ]         DGRAM                    83998    31601/kafka         
+unix  2      [ ]         DGRAM                    126861   12426/ldapd         
+unix  2      [ ]         DGRAM                    132274   13469/mvsh          
+unix  2      [ ]         DGRAM                    82094    31586/usbhsd        
+unix  2      [ ]         DGRAM                    135264   13465/psshelper     
+unix  2      [ ]         DGRAM                    80666    31721/diagmgr       
+unix  2      [ ]         DGRAM                    128478   31618/aclmgr        
+unix  2      [ ]         DGRAM                    133172   12773/npv           
+unix  2      [ ]         DGRAM                    81151    31647/urib          
+unix  2      [ ]         DGRAM                    85404    31844/incrond       
+unix  2      [ ]         DGRAM                    125667   12412/mld           
+unix  2      [ ]         DGRAM                    135777   14221/nf            
+unix  2      [ ]         DGRAM                    80730    31926/otm           
+unix  2      [ ]         DGRAM                    132113   12708/mrib          
+unix  2      [ ]         DGRAM                    128551   12511/callhome      
+unix  2      [ ]         DGRAM                    54879    31617/obfl_sup      
+unix  2      [ ]         DGRAM                    81082    31596/mvsh          
+unix  2      [ ]         DGRAM                    123832   12427/cert_enrolld  
+unix  2      [ ]         DGRAM                    80459    31504/confcheck     
+unix  2      [ ]         DGRAM                    129527   12418/enm           
+unix  2      [ ]         DGRAM                    125743   12765/port-resource 
+unix  2      [ ]         DGRAM                    133137   31503/feature_mgr   
+unix  2      [ ]         DGRAM                    127900   12420/adbm          
+unix  2      [ ]         DGRAM                    56622    31418/svc_ifc_event 
+unix  2      [ ]         DGRAM                    78812    31496/psshelper     
+unix  2      [ ]         DGRAM                    166865   25813/satmgr        
+unix  2      [ ]         DGRAM                    135250   13451/bloggerd      
+unix  2      [ ]         DGRAM                    83030    31720/crdclient     
+unix  2      [ ]         DGRAM                    81072    31383/pfm           
+unix  2      [ ]         DGRAM                    131281   13464/psshelper     
+unix  2      [ ]         DGRAM                    141215   14219/fcoelc        
+unix  2      [ ]         DGRAM                    80617    31612/ascii_cfg_ser 
+unix  2      [ ]         DGRAM                    82423    31858/pm            
+unix  2      [ ]         DGRAM                    129580   12775/port-channel  
+unix  2      [ ]         DGRAM                    126888   12505/eth_dstats    
+unix  3      [ ]         STREAM     CONNECTED     178595   25922/uwsgi         
+unix  2      [ ]         DGRAM                    58703    31671/l3vm          
+unix  2      [ ]         DGRAM                    56723    31600/kim           
+unix  2      [ ]         DGRAM                    132457   14170/fcpc          
+unix  2      [ ]         DGRAM                    131084   12506/ipqosmgr      
+unix  2      [ ]         DGRAM                    82960    31497/pixm_vl       
+unix  2      [ ]         DGRAM                    133791   14220/monitorc      
+unix  2      [ ]         DGRAM                    131155   12506/ipqosmgr      
+unix  2      [ ]         DGRAM                    82113    31589/snmpmib_proc  
+unix  2      [ ]         DGRAM                    80674    31829/u6rib         
+unix  2      [ ]         DGRAM                    137947   20898/udld          
+unix  2      [ ]         DGRAM                    141188   14174/port_client   
+unix  2      [ ]         DGRAM                    125629   12402/spm           
+unix  2      [ ]         DGRAM                    130618   12764/vsan          
+unix  2      [ ]         DGRAM                    83982    31606/diagclient    
+unix  2      [ ]         DGRAM                    125736   12712/l2pt          
+unix  2      [ ]         DGRAM                    135773   14184/aclqos        
+unix  2      [ ]         DGRAM                    81157    31693/xbm           
+unix  2      [ ]         STREAM     CONNECTED     58609    31580/tamd_proc     /tmp/tams_mgmt_listener_id
+unix  2      [ ]         DGRAM                    130784   13468/obfl_lc       
+unix  2      [ ]         DGRAM                    85375    31719/bootvar       
+unix  2      [ ]         DGRAM                    137945   20894/lacp          
+unix  2      [ ]         DGRAM                    127941   12612/ethpm         
+unix  2      [ ]         DGRAM                    129392   12403/snmpd         
+unix  2      [ ]         DGRAM                    125666   12429/aaad          
+unix  2      [ ]         DGRAM                    172468   25812/vntag_mgr     
+unix  2      [ ]         DGRAM                    92578    31502/fs_daemon     
+unix  2      [ ]         DGRAM                    56678    31587/ttyd          
+unix  2      [ ]         DGRAM                    123833   12411/eth_span      
+unix  2      [ ]         DGRAM                    128504   12428/cssmgr        
+unix  2      [ ]         DGRAM                    80462    31506/bloggerd      
+unix  2      [ ]         DGRAM                    87144    31722/ifmgr         
+unix  2      [ ]         DGRAM                    164729   20907/svi           
+unix  2      [ ]         DGRAM                    126974   12585/vlan_mgr      
+unix  2      [ ]         DGRAM                    125750   12782/fcoe_mgr      
+unix  2      [ ]         DGRAM                    130179   12392/ppm           
+unix  2      [ ]         STREAM                   35591    -                   
+unix  2      [ ]         DGRAM                    131286   13471/dt_helper     
+unix  3      [ ]         STREAM     CONNECTED     370581   31420/svc_ifc_polic @":5:0
+unix  3      [ ]         STREAM     CONNECTED     178594   25922/uwsgi         
+unix  2      [ ]         DGRAM                    141195   14181/ipfib         
+unix  2      [ ]         DGRAM                    128996   31612/ascii_cfg_ser 
+unix  2      [ ]         DGRAM                    80644    31692/device_test   
+unix  2      [ ]         DGRAM                    132974   20819/eth_port_sec  
+unix  2      [ ]         DGRAM                    82434    31885/netstack      
+unix  2      [ ]         DGRAM                    54628    31420/svc_ifc_polic 
+unix  2      [ ]         DGRAM                    129554   12709/mfdm          
+unix  2      [ ]         DGRAM                    126878   12403/snmpd         
+unix  2      [ ]         DGRAM                    83045    31607/dhclient      
+unix  2      [ ]         DGRAM                    81076    31583/xmlma         
+unix  2      [ ]         DGRAM                    54871    31526/clis          
+unix  2      [ ]         DGRAM                    130294   12424/radiusd       
+unix  2      [ ]         DGRAM                    137309   13470/evmc          
+unix  2      [ ]         DGRAM                    127942   12613/l2fm          
+unix  2      [ ]         DGRAM                    125660   12429/aaad          
+unix  2      [ ]         DGRAM                    85372    31778/stats_client  
+unix  2      [ ]         DGRAM                    132280   13473/crdcfg_server 
+unix  2      [ ]         DGRAM                    82128    31633/klogd         
+unix  2      [ ]         DGRAM                    80677    31852/icmpv6        
+unix  2      [ ]         DGRAM                    130288   12413/lim           
+unix  2      [ ]         DGRAM                    131111   12641/stp           
+unix  2      [ ]         DGRAM                    133375   13476/device_test   
+unix  2      [ ]         DGRAM                    126851   12419/ecp           
+unix  2      [ ]         DGRAM                    82964    31526/clis          
+unix  2      [ ]         DGRAM                    141189   14177/zonelc        
+unix  2      [ ]         DGRAM                    85507    31923/cfs           
+unix  2      [ ]         DGRAM                    125708   12611/diag_port_lb  
+unix  2      [ ]         DGRAM                    127902   12421/acllog        
+unix  2      [ ]         DGRAM                    158378   22853/ism.tftpd     
+unix  2      [ ]         DGRAM                    135723   14185/ptplc         
+unix  2      [ ]         DGRAM                    82059    31495/smm           
+unix  2      [ ]         DGRAM                    130789   13472/diagclient    
+unix  2      [ ]         DGRAM                    164721   20905/tacacsd       
+unix  2      [ ]         DGRAM                    129372   12415/ipfib         
+unix  2      [ ]         DGRAM                    81172    31851/arp           
+unix  2      [ ]         DGRAM                    120820   12408/pfstat        
+unix  2      [ ]         DGRAM                    123863   12593/aclqos        
+unix  2      [ ]         DGRAM                    80469    31503/feature_mgr   
+unix  2      [ ]         DGRAM                    129586   12777/port          
+unix  2      [ ]         DGRAM                    126913   12423/securityd     
+unix  3      [ ]         STREAM     CONNECTED     178593   25922/uwsgi         
+unix  2      [ ]         DGRAM                    58687    31592/res_mgr       
+unix  2      [ ]         DGRAM                    56668    31594/plog_sup      
+unix  2      [ ]         DGRAM                    130268   31376/xinetd        
+unix  3      [ ]         STREAM     CONNECTED     166909   25912/nginx_1_fe    
+unix  2      [ ]         DGRAM                    128492   12407/plcmgr        
+unix  2      [ ]         DGRAM                    54891    31608/crdcfg_server 
+unix  2      [ ]         DGRAM                    81144    31618/aclmgr        
+unix  2      [ ]         DGRAM                    83002    31609/core_daemon   
+unix  2      [ ]         DGRAM                    80652    31610/clk_mgr       
+unix  2      [ ]         DGRAM                    129534   12677/copp          
+unix  2      [ ]         DGRAM                    126874   12417/eth_pcm       
+unix  2      [ ]         DGRAM                    130394   12707/sal           
+unix  2      [ ]         DGRAM                    78841    31494/tamnw         
+unix  2      [ ]         DGRAM                    137319   13482/dc3_sensor    
+unix  2      [ ]         DGRAM                    56725    31603/evms          
+unix  2      [ ]         DGRAM                    58607    31499/nginx         
+unix  2      [ ]         DGRAM                    128933   12711/m6rib         
+unix  2      [ ]         DGRAM                    83053    31776/npacl         
+unix  2      [ ]         DGRAM                    81080    31584/vmm           
+unix  2      [ ]         DGRAM                    131400   14171/iftmc         
+unix  2      [ ]         DGRAM                    54869    31493/template_mana 
+unix  2      [ ]         DGRAM                    82132    31590/sksd          
+unix  2      [ ]         DGRAM                    80690    31929/dcos-xinetd   
+unix  2      [ ]         DGRAM                    134204   31885/netstack      
+unix  2      [ ]         DGRAM                    125656   12482/ntpd          
+unix  2      [ ]         DGRAM                    130623   12774/epp           
+unix  2      [ ]         DGRAM                    83999    31597/mts_mgr       
+unix  2      [ ]         DGRAM                    163808   20891/lldp          
+unix  2      [ ]         DGRAM                    133363   13474/capability    
+unix  2      [ ]         DGRAM                    132276   13466/plog_lc       
+unix  2      [ ]         DGRAM                    135266   13479/crdclient     
+unix  2      [ ]         DGRAM                    131130   12704/ufdm          
+unix  2      [ ]         DGRAM                    126852   12419/ecp           
+unix  2      [ ]         DGRAM                    158055   20932/pvlan         
+unix  2      [ ]         DGRAM                    82083    31500/mmode         
+unix  3      [ ]         STREAM     CONNECTED     371971   31499/nginx         
+unix  2      [ ]         DGRAM                    85407    31828/am            
+unix  2      [ ]         DGRAM                    125672   12416/igmp          
+unix  2      [ ]         DGRAM                    135701   14175/stats_client  
+unix  2      [ ]         DGRAM                    132193   12763/wwn           
+unix  2      [ ]         DGRAM                    120811   12414/l2rib         

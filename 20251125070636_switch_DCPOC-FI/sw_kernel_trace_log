@@ -1,0 +1,651 @@
+`show logging onboard kernel-trace | no-more`
+`show logging onboard obfl-history | no-more`
+----------------------------
+    Module:  1
+----------------------------
+
+    Switch OBFL Log:                                    Enabled
+`show logging onboard stack-trace | no-more`
+----------------------------
+    Module:  1
+----------------------------
+
+    Switch OBFL Log:                                    Enabled
+`show logging onboard internal kernel | no-more`
+----------------------------
+    Module:  1
+----------------------------
+
+    Switch OBFL Log:                                    Enabled
+
+
+Thu Dec 19 15:26:42 2024 ( 56447 us) 
+smhb_sm_reg: Sysmgr registering with KLM at 4294931825, pid 21010 hb_intvl 60 max_hb_loss 4
+
+
+Thu Dec 19 15:26:42 2024 ( 57745 us) 
+MTS state 'offline': last_sync_msg opc=0, seq_no=0x0, next_seqno=0x0
+
+
+Thu Dec 19 15:26:42 2024 ( 57833 us) 
+MTS node 4: state changed from 'offline' to 'supervisor'
+
+
+Thu Dec 19 15:26:43 2024 (686434 us) 
+smhb_sm_reg: Sysmgr registering with KLM at 4294932314, pid 21011 hb_intvl 60 max_hb_loss 4
+
+
+Thu Dec 19 15:26:43 2024 (687591 us) 
+MTS state 'offline': last_sync_msg opc=0, seq_no=0x0, next_seqno=0x0
+
+
+Thu Dec 19 15:26:43 2024 (687617 us) 
+MTS node 3: state changed from 'offline' to 'line card'
+
+
+Thu Dec 19 15:26:44 2024 (802308 us) 
+MTS node 4: state changed from 'supervisor' to 'active alone'
+
+
+Thu Dec 19 15:55:56 2024 (338357 us) 
+dump_state: Sysmgr disappeared. Starting recovery.. at 4295444044
+
+
+Thu Dec 19 15:55:57 2024 (345017 us) 
+dump_state: Sysmgr disappeared. Starting recovery.. at 4295444346
+
+
+Thu Dec 19 16:00:25 2024 (558919 us) 
+smhb_sm_reg: Sysmgr registering with KLM at 4294922076, pid 20903 hb_intvl 60 max_hb_loss 4
+
+
+Thu Dec 19 16:00:25 2024 (560802 us) 
+MTS state 'offline': last_sync_msg opc=0, seq_no=0x0, next_seqno=0x0
+
+
+Thu Dec 19 16:00:25 2024 (560915 us) 
+MTS node 4: state changed from 'offline' to 'supervisor'
+
+
+Thu Dec 19 16:00:27 2024 (414081 us) 
+smhb_sm_reg: Sysmgr registering with KLM at 4294922632, pid 20904 hb_intvl 60 max_hb_loss 4
+
+
+Thu Dec 19 16:00:27 2024 (415322 us) 
+MTS state 'offline': last_sync_msg opc=0, seq_no=0x0, next_seqno=0x0
+
+
+Thu Dec 19 16:00:27 2024 (415351 us) 
+MTS node 3: state changed from 'offline' to 'line card'
+
+
+Thu Dec 19 16:00:28 2024 (303844 us) 
+MTS node 4: state changed from 'supervisor' to 'active alone'
+
+
+Thu Dec 19 16:04:39 2024 (117854 us) 
+dump_state: Sysmgr disappeared. Starting recovery.. at 4294998144
+
+
+Thu Dec 19 16:04:39 2024 (617847 us) 
+dump_state: Sysmgr disappeared. Starting recovery.. at 4294998294
+
+
+Wed May  7 06:01:08 2025 (523679 us) 
+smhb_sm_reg: Sysmgr registering with KLM at 4294925366, pid 20869 hb_intvl 60 max_hb_loss 4
+
+
+Wed May  7 06:01:08 2025 (525114 us) 
+MTS state 'offline': last_sync_msg opc=0, seq_no=0x0, next_seqno=0x0
+
+
+Wed May  7 06:01:08 2025 (525204 us) 
+MTS node 4: state changed from 'offline' to 'supervisor'
+
+
+Wed May  7 06:01:08 2025 (552897 us) 
+smhb_sm_reg: Sysmgr registering with KLM at 4294925375, pid 20870 hb_intvl 60 max_hb_loss 4
+
+
+Wed May  7 06:01:08 2025 (554385 us) 
+MTS state 'offline': last_sync_msg opc=0, seq_no=0x0, next_seqno=0x0
+
+
+Wed May  7 06:01:08 2025 (554412 us) 
+MTS node 3: state changed from 'offline' to 'line card'
+
+
+Wed May  7 06:01:11 2025 (289928 us) 
+MTS node 4: state changed from 'supervisor' to 'active alone'
+
+
+Wed May  7 06:31:42 2025 (428192 us) 
+smhb_sm_reg: Sysmgr registering with KLM at 4294924137, pid 20898 hb_intvl 60 max_hb_loss 4
+
+
+Wed May  7 06:31:42 2025 (429670 us) 
+MTS state 'offline': last_sync_msg opc=0, seq_no=0x0, next_seqno=0x0
+
+
+Wed May  7 06:31:42 2025 (429723 us) 
+MTS node 4: state changed from 'offline' to 'supervisor'
+
+
+Wed May  7 06:31:44 2025 (120148 us) 
+smhb_sm_reg: Sysmgr registering with KLM at 4294924644, pid 20899 hb_intvl 60 max_hb_loss 4
+
+
+Wed May  7 06:31:44 2025 (121311 us) 
+MTS state 'offline': last_sync_msg opc=0, seq_no=0x0, next_seqno=0x0
+
+
+Wed May  7 06:31:44 2025 (121366 us) 
+MTS node 3: state changed from 'offline' to 'line card'
+
+
+Wed May  7 06:31:45 2025 (173028 us) 
+MTS node 4: state changed from 'supervisor' to 'active alone'
+
+
+Thu May  8 04:13:06 2025 (763567 us) 
+dump_state: Sysmgr disappeared. Starting recovery.. at 4318349440
+
+
+Thu May  8 04:13:07 2025 (470022 us) 
+dump_state: Sysmgr disappeared. Starting recovery.. at 4318349652
+
+
+Thu May  8 04:17:00 2025 (172714 us) 
+smhb_sm_reg: Sysmgr registering with KLM at 4294926461, pid 20898 hb_intvl 60 max_hb_loss 4
+
+
+Thu May  8 04:17:00 2025 (174330 us) 
+MTS state 'offline': last_sync_msg opc=0, seq_no=0x0, next_seqno=0x0
+
+
+Thu May  8 04:17:00 2025 (174383 us) 
+MTS node 4: state changed from 'offline' to 'supervisor'
+
+
+Thu May  8 04:17:02 2025 ( 54503 us) 
+smhb_sm_reg: Sysmgr registering with KLM at 4294927026, pid 20899 hb_intvl 60 max_hb_loss 4
+
+
+Thu May  8 04:17:02 2025 ( 55715 us) 
+MTS state 'offline': last_sync_msg opc=0, seq_no=0x0, next_seqno=0x0
+
+
+Thu May  8 04:17:02 2025 ( 55745 us) 
+MTS node 3: state changed from 'offline' to 'line card'
+
+
+Thu May  8 04:17:02 2025 (905219 us) 
+MTS node 4: state changed from 'supervisor' to 'active alone'
+
+
+Thu May  8 13:01:58 2025 (268572 us) 
+dump_state: Sysmgr disappeared. Starting recovery.. at 4304335150
+
+
+Thu May  8 13:01:59 2025 (528375 us) 
+dump_state: Sysmgr disappeared. Starting recovery.. at 4304335528
+
+
+Thu May  8 13:05:54 2025 (  9168 us) 
+smhb_sm_reg: smhb(0): Sysmgr registering with KLM at 4294927908, pid 20715 hb_intvl 60 max_hb_loss 4
+
+
+Thu May  8 13:05:54 2025 ( 11118 us) 
+MTS state 'offline': last_sync_msg opc=0, seq_no=0x0, next_seqno=0x0
+
+
+Thu May  8 13:05:54 2025 ( 11215 us) 
+MTS node 4: state changed from 'offline' to 'supervisor'
+
+
+Thu May  8 13:05:54 2025 (617061 us) 
+smhb_sm_reg: smhb(0): Sysmgr registering with KLM at 4294928090, pid 20716 hb_intvl 60 max_hb_loss 4
+
+
+Thu May  8 13:05:54 2025 (618229 us) 
+MTS state 'offline': last_sync_msg opc=0, seq_no=0x0, next_seqno=0x0
+
+
+Thu May  8 13:05:54 2025 (618290 us) 
+MTS node 3: state changed from 'offline' to 'line card'
+
+
+Thu May  8 13:05:56 2025 (807926 us) 
+MTS node 4: state changed from 'supervisor' to 'active alone'
+
+
+Wed Jun  4 05:42:28 2025 (887189 us) 
+smhb_sm_reg: smhb(0): Sysmgr registering with KLM at 4294927871, pid 20707 hb_intvl 60 max_hb_loss 4
+
+
+Wed Jun  4 05:42:28 2025 (888658 us) 
+MTS state 'offline': last_sync_msg opc=0, seq_no=0x0, next_seqno=0x0
+
+
+Wed Jun  4 05:42:28 2025 (888707 us) 
+MTS node 4: state changed from 'offline' to 'supervisor'
+
+
+Wed Jun  4 05:42:29 2025 ( 26788 us) 
+smhb_sm_reg: smhb(0): Sysmgr registering with KLM at 4294927913, pid 20708 hb_intvl 60 max_hb_loss 4
+
+
+Wed Jun  4 05:42:29 2025 ( 27973 us) 
+MTS state 'offline': last_sync_msg opc=0, seq_no=0x0, next_seqno=0x0
+
+
+Wed Jun  4 05:42:29 2025 ( 28000 us) 
+MTS node 3: state changed from 'offline' to 'line card'
+
+
+Wed Jun  4 05:42:31 2025 (682050 us) 
+MTS node 4: state changed from 'supervisor' to 'active alone'
+
+
+Sun Jun 15 21:53:09 2025 (495689 us) 
+smhb_sm_reg: smhb(0): Sysmgr registering with KLM at 4294924754, pid 20706 hb_intvl 60 max_hb_loss 4
+
+
+Sun Jun 15 21:53:09 2025 (498152 us) 
+MTS state 'offline': last_sync_msg opc=0, seq_no=0x0, next_seqno=0x0
+
+
+Sun Jun 15 21:53:09 2025 (498201 us) 
+MTS node 4: state changed from 'offline' to 'supervisor'
+
+
+Sun Jun 15 21:53:10 2025 (182923 us) 
+smhb_sm_reg: smhb(0): Sysmgr registering with KLM at 4294924960, pid 20707 hb_intvl 60 max_hb_loss 4
+
+
+Sun Jun 15 21:53:10 2025 (184084 us) 
+MTS state 'offline': last_sync_msg opc=0, seq_no=0x0, next_seqno=0x0
+
+
+Sun Jun 15 21:53:10 2025 (184110 us) 
+MTS node 3: state changed from 'offline' to 'line card'
+
+
+Sun Jun 15 21:53:12 2025 (265136 us) 
+MTS node 4: state changed from 'supervisor' to 'active alone'
+
+
+Tue Jun 17 01:23:31 2025 (686622 us) 
+smhb_sm_reg: smhb(0): Sysmgr registering with KLM at 4294928411, pid 20704 hb_intvl 60 max_hb_loss 4
+
+
+Tue Jun 17 01:23:31 2025 (689323 us) 
+MTS state 'offline': last_sync_msg opc=0, seq_no=0x0, next_seqno=0x0
+
+
+Tue Jun 17 01:23:31 2025 (689409 us) 
+MTS node 4: state changed from 'offline' to 'supervisor'
+
+
+Tue Jun 17 01:23:32 2025 (169176 us) 
+smhb_sm_reg: smhb(0): Sysmgr registering with KLM at 4294928556, pid 20705 hb_intvl 60 max_hb_loss 4
+
+
+Tue Jun 17 01:23:32 2025 (170328 us) 
+MTS state 'offline': last_sync_msg opc=0, seq_no=0x0, next_seqno=0x0
+
+
+Tue Jun 17 01:23:32 2025 (170387 us) 
+MTS node 3: state changed from 'offline' to 'line card'
+
+
+Tue Jun 17 01:23:34 2025 (479104 us) 
+MTS node 4: state changed from 'supervisor' to 'active alone'
+
+
+Thu Oct 16 10:06:28 2025 (880445 us) 
+smhb_sm_reg: smhb(0): Sysmgr registering with KLM at 4294926369, pid 20706 hb_intvl 60 max_hb_loss 4
+
+
+Thu Oct 16 10:06:28 2025 (882590 us) 
+MTS state 'offline': last_sync_msg opc=0, seq_no=0x0, next_seqno=0x0
+
+
+Thu Oct 16 10:06:28 2025 (882675 us) 
+MTS node 4: state changed from 'offline' to 'supervisor'
+
+
+Thu Oct 16 10:06:29 2025 (106422 us) 
+smhb_sm_reg: smhb(0): Sysmgr registering with KLM at 4294926437, pid 20707 hb_intvl 60 max_hb_loss 4
+
+
+Thu Oct 16 10:06:29 2025 (107584 us) 
+MTS state 'offline': last_sync_msg opc=0, seq_no=0x0, next_seqno=0x0
+
+
+Thu Oct 16 10:06:29 2025 (107611 us) 
+MTS node 3: state changed from 'offline' to 'line card'
+
+
+Thu Oct 16 10:06:31 2025 (678827 us) 
+MTS node 4: state changed from 'supervisor' to 'active alone'
+
+
+Tue Nov 18 04:17:39 2025 (463040 us) 
+smhb_sm_reg: smhb(0): Sysmgr registering with KLM at 4294952944, pid 21491 hb_intvl 60 max_hb_loss 4
+
+
+Tue Nov 18 04:17:39 2025 (464942 us) 
+MTS state 'offline': last_sync_msg opc=0, seq_no=0x0, next_seqno=0x0
+
+
+Tue Nov 18 04:17:39 2025 (465027 us) 
+MTS node 4: state changed from 'offline' to 'supervisor'
+
+
+Tue Nov 18 04:17:41 2025 ( 16009 us) 
+smhb_sm_reg: smhb(0): Sysmgr registering with KLM at 4294953410, pid 21492 hb_intvl 60 max_hb_loss 4
+
+
+Tue Nov 18 04:17:41 2025 ( 17188 us) 
+MTS state 'offline': last_sync_msg opc=0, seq_no=0x0, next_seqno=0x0
+
+
+Tue Nov 18 04:17:41 2025 ( 17215 us) 
+MTS node 3: state changed from 'offline' to 'line card'
+
+
+Tue Nov 18 04:17:42 2025 (237414 us) 
+MTS node 4: state changed from 'supervisor' to 'active alone'
+
+
+Mon Nov 24 04:44:52 2025 (526354 us) 
+smhb_sm_reg: smhb(0): Sysmgr registering with KLM at 4294926863, pid 21515 hb_intvl 60 max_hb_loss 4
+
+
+Mon Nov 24 04:44:52 2025 (530502 us) 
+MTS state 'offline': last_sync_msg opc=0, seq_no=0x0, next_seqno=0x0
+
+
+Mon Nov 24 04:44:52 2025 (530550 us) 
+MTS node 4: state changed from 'offline' to 'supervisor'
+
+
+Mon Nov 24 04:44:53 2025 (511384 us) 
+smhb_sm_reg: smhb(0): Sysmgr registering with KLM at 4294927159, pid 21516 hb_intvl 60 max_hb_loss 4
+
+
+Mon Nov 24 04:44:53 2025 (512553 us) 
+MTS state 'offline': last_sync_msg opc=0, seq_no=0x0, next_seqno=0x0
+
+
+Mon Nov 24 04:44:53 2025 (512613 us) 
+MTS node 3: state changed from 'offline' to 'line card'
+
+
+Mon Nov 24 04:44:55 2025 (315013 us) 
+MTS node 4: state changed from 'supervisor' to 'active alone'
+
+
+Tue Nov 25 01:37:08 2025 (954977 us) 
+smhb_sm_reg: smhb(0): Sysmgr registering with KLM at 4294992092, pid 21479 hb_intvl 60 max_hb_loss 4
+
+
+Tue Nov 25 01:37:08 2025 (956974 us) 
+MTS state 'offline': last_sync_msg opc=0, seq_no=0x0, next_seqno=0x0
+
+
+Tue Nov 25 01:37:08 2025 (957056 us) 
+MTS node 4: state changed from 'offline' to 'supervisor'
+
+
+Tue Nov 25 01:37:10 2025 (271588 us) 
+smhb_sm_reg: smhb(0): Sysmgr registering with KLM at 4294992487, pid 21480 hb_intvl 60 max_hb_loss 4
+
+
+Tue Nov 25 01:37:10 2025 (272773 us) 
+MTS state 'offline': last_sync_msg opc=0, seq_no=0x0, next_seqno=0x0
+
+
+Tue Nov 25 01:37:10 2025 (272874 us) 
+MTS node 3: state changed from 'offline' to 'line card'
+
+
+Tue Nov 25 01:37:11 2025 (734039 us) 
+MTS node 4: state changed from 'supervisor' to 'active alone'
+
+
+Tue Nov 25 03:04:04 2025 (358210 us) 
+smhb_sm_reg: smhb(0): Sysmgr registering with KLM at 4294925613, pid 20668 hb_intvl 60 max_hb_loss 4
+
+
+Tue Nov 25 03:04:04 2025 (360073 us) 
+MTS state 'offline': last_sync_msg opc=0, seq_no=0x0, next_seqno=0x0
+
+
+Tue Nov 25 03:04:04 2025 (360122 us) 
+MTS node 4: state changed from 'offline' to 'supervisor'
+
+
+Tue Nov 25 03:04:04 2025 (838737 us) 
+smhb_sm_reg: smhb(0): Sysmgr registering with KLM at 4294925757, pid 20669 hb_intvl 60 max_hb_loss 4
+
+
+Tue Nov 25 03:04:04 2025 (839873 us) 
+MTS state 'offline': last_sync_msg opc=0, seq_no=0x0, next_seqno=0x0
+
+
+Tue Nov 25 03:04:04 2025 (839931 us) 
+MTS node 3: state changed from 'offline' to 'line card'
+
+
+Tue Nov 25 03:04:07 2025 (168737 us) 
+MTS node 4: state changed from 'supervisor' to 'active alone'
+
+
+Tue Nov 25 03:58:20 2025 (703412 us) 
+smhb_sm_reg: smhb(0): Sysmgr registering with KLM at 4294922716, pid 20664 hb_intvl 60 max_hb_loss 4
+
+
+Tue Nov 25 03:58:20 2025 (706697 us) 
+MTS state 'offline': last_sync_msg opc=0, seq_no=0x0, next_seqno=0x0
+
+
+Tue Nov 25 03:58:20 2025 (706747 us) 
+MTS node 4: state changed from 'offline' to 'supervisor'
+
+
+Tue Nov 25 03:58:22 2025 (597918 us) 
+smhb_sm_reg: smhb(0): Sysmgr registering with KLM at 4294923285, pid 20665 hb_intvl 60 max_hb_loss 4
+
+
+Tue Nov 25 03:58:22 2025 (599076 us) 
+MTS state 'offline': last_sync_msg opc=0, seq_no=0x0, next_seqno=0x0
+
+
+Tue Nov 25 03:58:22 2025 (599102 us) 
+MTS node 3: state changed from 'offline' to 'line card'
+
+
+Tue Nov 25 03:58:23 2025 (473918 us) 
+MTS node 4: state changed from 'supervisor' to 'active alone'
+
+`show logging onboard internal kernel-big | no-more`
+Syntax error while parsing 'show logging onboard internal kernel-big | no-more'
+
+`show logging onboard internal platform | no-more`
+----------------------------
+    Module:  1
+----------------------------
+
+    Switch OBFL Log:                                    Enabled
+
+
+Tue Nov 25 03:58:28 2025 (636524 us) 
+<<%PLATFORM-2-PS_RED_MODE_CHG>> Power supply operational redundancy mode changed to non-redundant
+
+Tue Nov 25 03:58:28 2025 (636464 us) 
+<<%PLATFORM-2-PS_ABSENT>> Power supply 2 is absent/shutdown, ps-redundancy might be affected
+
+Tue Nov 18 04:17:47 2025 ( 44736 us) 
+<<%PLATFORM-2-PS_RED_MODE_CHG>> Power supply operational redundancy mode changed to non-redundant
+
+Tue Nov 18 04:17:47 2025 ( 44675 us) 
+<<%PLATFORM-2-PS_ABSENT>> Power supply 2 is absent/shutdown, ps-redundancy might be affected
+
+Thu May  8 04:17:08 2025 ( 47795 us) 
+<<%PLATFORM-2-PS_RED_MODE_CHG>> Power supply operational redundancy mode changed to non-redundant
+
+Thu May  8 04:17:08 2025 ( 47682 us) 
+<<%PLATFORM-2-PS_ABSENT>> Power supply 1 is absent/shutdown, ps-redundancy might be affected
+
+Wed May  7 06:31:50 2025 (103088 us) 
+<<%PLATFORM-2-PS_RED_MODE_CHG>> Power supply operational redundancy mode changed to non-redundant
+
+Wed May  7 06:31:50 2025 (103025 us) 
+<<%PLATFORM-2-PS_ABSENT>> Power supply 1 is absent/shutdown, ps-redundancy might be affected
+`show logging onboard internal reset-reason | no-more`
+----------------------------
+    Module:  1
+----------------------------
+
+    Switch OBFL Log:                                    Enabled
+	Last log in OBFL was written at time Tue Nov 25 06:58:53 2025
+
+
+
+Reset Reason for this card:
+	Image Version : 9.3(5)I43(5d)
+	Reset Reason (LCM): Unknown (0) at time Tue Nov 25 03:59:45 2025
+	Reset Reason (SW): Reset Requested by CLI command reload (9) at time Tue Nov 25 03:54:42 2025
+	  Service (Additional Info): Reset Requested by CLI command r
+	Reset Reason (HW): Kernel Reboot (1) at time Tue Nov 25 03:59:45 2025
+
+
+Reset Reason for this card:
+	Image Version : 9.3(5)I43(5d)
+	Reset Reason (LCM): Unknown (0) at time Tue Nov 25 03:05:29 2025
+	Reset Reason (SW): Reset Requested by CLI command reload (9) at time Thu May  8 13:01:56 2025
+	  Service (Additional Info): Reset Requested by CLI command r
+	Reset Reason (HW): Module PowerCycled (112) at time Tue Nov 25 03:05:29 2025
+	Last log in OBFL was written at time Tue Nov 25 02:37:24 2025
+
+
+
+Reset Reason for this card:
+	Image Version : 9.3(5)I43(5d)
+	Reset Reason (LCM): Unknown (0) at time Tue Nov 25 01:38:34 2025
+	Reset Reason (SW): Reset Requested by CLI command reload (9) at time Thu May  8 13:01:56 2025
+	  Service (Additional Info): Reset Requested by CLI command r
+	Reset Reason (HW): Module PowerCycled (112) at time Tue Nov 25 01:38:34 2025
+	Last log in OBFL was written at time Tue Nov 25 00:47:47 2025
+
+
+
+Reset Reason for this card:
+	Image Version : 9.3(5)I43(5d)
+	Reset Reason (LCM): Unknown (0) at time Mon Nov 24 04:46:16 2025
+	Reset Reason (SW): Reset Requested by CLI command reload (9) at time Thu May  8 13:01:56 2025
+	  Service (Additional Info): Reset Requested by CLI command r
+	Reset Reason (HW): Module PowerCycled (112) at time Mon Nov 24 04:46:16 2025
+	Last log in OBFL was written at time Mon Nov 24 04:38:02 2025
+
+
+
+Reset Reason for this card:
+	Image Version : 9.3(5)I43(5d)
+	Reset Reason (LCM): Unknown (0) at time Tue Nov 18 04:19:04 2025
+	Reset Reason (SW): Reset Requested by CLI command reload (9) at time Thu May  8 13:01:56 2025
+	  Service (Additional Info): Reset Requested by CLI command r
+	Reset Reason (HW): Module PowerCycled (112) at time Tue Nov 18 04:19:04 2025
+	Last log in OBFL was written at time Tue Nov 18 03:56:04 2025
+
+
+
+Reset Reason for this card:
+	Image Version : 9.3(5)I43(5d)
+	Reset Reason (LCM): Unknown (0) at time Thu Oct 16 10:07:53 2025
+	Reset Reason (SW): Reset Requested by CLI command reload (9) at time Thu May  8 13:01:56 2025
+	  Service (Additional Info): Reset Requested by CLI command r
+	Reset Reason (HW): Module PowerCycled (112) at time Thu Oct 16 10:07:53 2025
+	Last log in OBFL was written at time Thu Oct 16 09:08:40 2025
+
+
+
+Reset Reason for this card:
+	Image Version : 9.3(5)I43(5d)
+	Reset Reason (LCM): Unknown (0) at time Tue Jun 17 01:24:56 2025
+	Reset Reason (SW): Reset Requested by CLI command reload (9) at time Thu May  8 13:01:56 2025
+	  Service (Additional Info): Reset Requested by CLI command r
+	Reset Reason (HW): Module PowerCycled (112) at time Tue Jun 17 01:24:56 2025
+	Last log in OBFL was written at time Sun Jun 15 08:19:34 2025
+
+
+
+Reset Reason for this card:
+	Image Version : 9.3(5)I43(5d)
+	Reset Reason (LCM): Unknown (0) at time Wed Jun  4 05:43:54 2025
+	Reset Reason (SW): Reset Requested by CLI command reload (9) at time Thu May  8 13:01:56 2025
+	  Service (Additional Info): Reset Requested by CLI command r
+	Reset Reason (HW): Module PowerCycled (112) at time Wed Jun  4 05:43:54 2025
+	Last log in OBFL was written at time Tue Jun  3 05:31:37 2025
+
+
+
+Reset Reason for this card:
+	Image Version : 9.3(5)I43(5d)
+	Reset Reason (LCM): Unknown (0) at time Thu May  8 13:07:18 2025
+	Reset Reason (SW): Reset Requested by CLI command reload (9) at time Thu May  8 13:01:56 2025
+	  Service (Additional Info): Reset Requested by CLI command r
+	Reset Reason (HW): Kernel Reboot (1) at time Thu May  8 13:07:18 2025
+	Last log in OBFL was written at time Thu May  8 12:20:30 2025
+
+
+
+Reset Reason for this card:
+	Image Version : 9.3(5)I42(3b)
+	Reset Reason (LCM): Unknown (0) at time Thu May  8 04:18:22 2025
+	Reset Reason (SW): Reset Requested by CLI command reload (9) at time Thu May  8 04:13:04 2025
+	  Service (Additional Info): Reset Requested by CLI command r
+	Reset Reason (HW): Kernel Reboot (1) at time Thu May  8 04:18:22 2025
+	Last log in OBFL was written at time Thu May  8 03:34:46 2025
+
+
+
+Reset Reason for this card:
+	Image Version : 9.3(5)I42(3b)
+	Reset Reason (LCM): Unknown (0) at time Wed May  7 06:33:05 2025
+	Reset Reason (SW): Reset Requested by CLI command reload (9) at time Thu Dec 19 15:55:54 2024
+	  Service (Additional Info): Reset Requested by CLI command r
+	Reset Reason (HW): Module PowerCycled (112) at time Wed May  7 06:33:05 2025
+
+
+Reset Reason for this card:
+	Image Version : 9.3(5)I42(3b)
+	Reset Reason (LCM): Unknown (0) at time Wed May  7 06:02:31 2025
+	Reset Reason (SW): Reset Requested by CLI command reload (9) at time Thu Dec 19 15:55:54 2024
+	  Service (Additional Info): Reset Requested by CLI command r
+	Reset Reason (HW): Module PowerCycled (112) at time Wed May  7 06:02:31 2025
+
+
+Reset Reason for this card:
+	Image Version : 9.3(5)I42(3b)
+	Reset Reason (LCM): Unknown (0) at time Thu Dec 19 16:01:48 2024
+	Reset Reason (SW): Reset Requested by CLI command reload (9) at time Thu Dec 19 15:55:54 2024
+	  Service (Additional Info): Reset Requested by CLI command r
+	Reset Reason (HW): Module PowerCycled (112) at time Thu Dec 19 16:01:48 2024
+
+
+Reset Reason for this card:
+	Image Version : 9.3(5)I42(3b)
+	Reset Reason (LCM): Unknown (0) at time Thu Dec 19 15:28:04 2024
+	Reset Reason (SW): Reset Requested by CLI command reload (9) at time Thu Oct 31 01:47:01 2024
+	  Service (Additional Info): Reset Requested by CLI command r
+	Reset Reason (HW): Module PowerCycled (112) at time Thu Dec 19 15:28:04 2024
+`show service-pack install-status | no-more`
+Version:
+Image file is: N/A
+Status: Not Installed
+Components: Security
+`show service-pack error | no-more`
+No service-pack errors!

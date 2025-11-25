@@ -1,0 +1,1739 @@
+[INFO][ 0xF739270][Nov 25 04:09:00.806][][main]                 Version = 4.3(5a) [gdb] Built on Sat Oct 12 14:03:49 UTC 2024 by ? on 36f5ce195057, pid=28686 server name = samcrpc_server_proxy
+[INFO][ 0xF739270][Nov 25 04:09:00.806][][main]                 Configured module log level:INFO
+[INFO][ 0xF739270][Nov 25 04:09:00.806][][loadAndInitializeSam] Calling dlopen() for sam_coupler library in PID=28686..
+[INFO][ 0xF739270][Nov 25 04:09:00.964][][loadAndInitializeSam] Successfully loaded the lib, lLibHandle: 0x9e80008 in PID=28686
+[INFO][ 0xF739270][Nov 25 04:09:00.964][][SCI_Initialize_lib]   SAM-Coupler initializing...
+[INFO][ 0xF739270][Nov 25 04:09:00.964][][SCI_Initialize_lib]   SAM-Coupler initializing...
+[INFO][ 0xF739270][Nov 25 04:09:00.966][][get_another_mts_queu] MTS bind successful. MTSq=9, SAP=6317, PID=28722, Descr=sam_coupler
+[INFO][ 0xF739270][Nov 25 04:09:00.966][][get_mts_queue_named]  Created new MTS queue 9 for thread 0xf7392700
+[INFO][ 0xF739270][Nov 25 04:09:00.967][][SC_Initialize_comman] Number of commands in array = 472 and in enums = 472
+[INFO][ 0xF739270][Nov 25 04:09:00.967][][SC_Initialize_comman] Command array and enum matches!
+[INFO][ 0xF739270][Nov 25 04:09:00.970][][SC_Execute_secure_co] Executing VSH command: configure terminal
+[INFO][ 0xF739270][Nov 25 04:09:00.976][][SCI_Initialize_lib]   fsrv_sdb_subscriber_init returned SUCCESS
+[INFO][ 0xF739270][Nov 25 04:09:00.976][][SCI_Initialize_lib]   Successfully initialized sam_coupler lib
+[INFO][ 0xF739270][Nov 25 04:09:00.976][][wait_for_intf_submod] Child exiting with 0 on success
+[INFO][ 0xF739270][Nov 25 04:09:01.008][][wait_for_intf_submod] Child process terminated with success, so wait is over
+[INFO][ 0xF739270][Nov 25 04:09:01.009][][get_another_mts_queu] MTS bind successful. MTSq=9, SAP=6322, PID=28686, Descr=sam_coupler
+[INFO][ 0xF739270][Nov 25 04:09:01.009][][get_mts_queue_named]  Created new MTS queue 9 for thread 0xf7392700
+[INFO][ 0xF739270][Nov 25 04:09:01.010][][SC_Initialize_comman] Number of commands in array = 472 and in enums = 472
+[INFO][ 0xF739270][Nov 25 04:09:01.010][][SC_Initialize_comman] Command array and enum matches!
+[INFO][ 0xF739270][Nov 25 04:09:01.013][][SC_Execute_secure_co] Executing VSH command: configure terminal
+[INFO][ 0xF739270][Nov 25 04:09:01.016][][SCI_Initialize_lib]   fsrv_sdb_subscriber_init returned SUCCESS
+[INFO][ 0xF739270][Nov 25 04:09:01.016][][SCI_Initialize_lib]   Successfully initialized sam_coupler lib
+[INFO][ 0xF739270][Nov 25 04:09:01.016][][loadAndInitializeSam] Successfully initialized sam coupler. mgmt version 1217, switch version 1217.
+[INFO][ 0xF739270][Nov 25 04:09:01.016][][loadAndInitializeSam] loading SCI_setVshWatchdogCallbacks function
+[INFO][ 0xF739270][Nov 25 04:09:01.016][][loadAndInitializeSam] loading SCI_ConvertIfIndexToStr function
+[INFO][ 0xF739270][Nov 25 04:09:01.016][][loadAndInitializeSam] loading SCI_CleanMtsReceivingQueue function
+[INFO][ 0xF739270][Nov 25 04:09:01.016][][loadAndInitializeSam] loading SCI_GetPortIdInfoForVeth function
+[INFO][ 0xF739270][Nov 25 04:09:01.016][][loadAndInitializeSam] Error loading SCI_GetPortIdInfoForVeth function, error: (null)
+[INFO][ 0xF739270][Nov 25 04:09:01.016][][loadAndInitializeSam] loading SCI_SetSystemDefaults function
+[INFO][ 0xF739270][Nov 25 04:09:01.016][][loadAndInitializeSam] loading SCI_EnableEthEndHostMode function
+[INFO][ 0xF739270][Nov 25 04:09:01.016][][loadAndInitializeSam] loading SCI_DisableEthEndHostMode function
+[INFO][ 0xF739270][Nov 25 04:09:01.016][][loadAndInitializeSam] loading SCI_EnableFcEndHostMode function
+[INFO][ 0xF739270][Nov 25 04:09:01.016][][loadAndInitializeSam] loading SCI_DisableFcEndHostMode function
+[INFO][ 0xF739270][Nov 25 04:09:01.016][][loadAndInitializeSam] loading SCI_SetMacAging function
+[INFO][ 0xF739270][Nov 25 04:09:01.016][][loadAndInitializeSam] loading SCI_EnableInterface function
+[INFO][ 0xF739270][Nov 25 04:09:01.016][][loadAndInitializeSam] loading SCI_DisableInterface function
+[INFO][ 0xF739270][Nov 25 04:09:01.016][][loadAndInitializeSam] loading SCI_ErrorDisableInterface function
+[INFO][ 0xF739270][Nov 25 04:09:01.016][][loadAndInitializeSam] loading SCI_DeleteOldPinningConfig function
+[INFO][ 0xF739270][Nov 25 04:09:01.016][][loadAndInitializeSam] loading SCI_SetPortDescription function
+[INFO][ 0xF739270][Nov 25 04:09:01.016][][loadAndInitializeSam] loading SCI_ApplyDefaultConfig function
+[INFO][ 0xF739270][Nov 25 04:09:01.016][][loadAndInitializeSam] loading SCI_SetRole function
+[INFO][ 0xF739270][Nov 25 04:09:01.016][][loadAndInitializeSam] Error loading SCI_SetRole function, error: (null)
+[INFO][ 0xF739270][Nov 25 04:09:01.016][][loadAndInitializeSam] loading SCI_UnsetRole function
+[INFO][ 0xF739270][Nov 25 04:09:01.016][][loadAndInitializeSam] loading SCI_SetMode function
+[INFO][ 0xF739270][Nov 25 04:09:01.016][][loadAndInitializeSam] loading SCI_SetTrunkMode function
+[INFO][ 0xF739270][Nov 25 04:09:01.016][][loadAndInitializeSam] loading SCI_SetFlowControl function
+[INFO][ 0xF739270][Nov 25 04:09:01.016][][loadAndInitializeSam] loading SCI_SetAutoNegotiateMode function
+[INFO][ 0xF739270][Nov 25 04:09:01.016][][loadAndInitializeSam] loading SCI_EnableCDP function
+[INFO][ 0xF739270][Nov 25 04:09:01.016][][loadAndInitializeSam] loading SCI_DisableCDP function
+[INFO][ 0xF739270][Nov 25 04:09:01.016][][loadAndInitializeSam] loading SCI_CreateVLAN function
+[INFO][ 0xF739270][Nov 25 04:09:01.016][][loadAndInitializeSam] loading SCI_CreatePrivateVLAN function
+[INFO][ 0xF739270][Nov 25 04:09:01.016][][loadAndInitializeSam] loading SCI_AssociatePrimarySecondaryVlan function
+[INFO][ 0xF739270][Nov 25 04:09:01.016][][loadAndInitializeSam] loading SCI_DisassociatePrimarySecondaryVlan function
+[INFO][ 0xF739270][Nov 25 04:09:01.016][][loadAndInitializeSam] loading SCI_SetPvlanInterfaceSwitchportMode function
+[INFO][ 0xF739270][Nov 25 04:09:01.016][][loadAndInitializeSam] loading SCI_PvlanInterfaceAssociatePrimarySecondary function
+[INFO][ 0xF739270][Nov 25 04:09:01.016][][loadAndInitializeSam] loading SCI_SetPvlanInterfaceVlanAssociation function
+[INFO][ 0xF739270][Nov 25 04:09:01.016][][loadAndInitializeSam] loading SCI_RemovePvlanConfigFromVlan function
+[INFO][ 0xF739270][Nov 25 04:09:01.016][][loadAndInitializeSam] loading SCI_DeleteVLAN function
+[INFO][ 0xF739270][Nov 25 04:09:01.016][][loadAndInitializeSam] loading SCI_SetAllowedVLANs function
+[INFO][ 0xF739270][Nov 25 04:09:01.016][][loadAndInitializeSam] loading SCI_AddVlanRange_SCIV204 function
+[INFO][ 0xF739270][Nov 25 04:09:01.016][][loadAndInitializeSam] loading SCI_RemoveVlanRange_SCIV204 function
+[INFO][ 0xF739270][Nov 25 04:09:01.016][][loadAndInitializeSam] loading SCI_AddToAllowedVLANs function
+[INFO][ 0xF739270][Nov 25 04:09:01.016][][loadAndInitializeSam] loading SCI_RemoveFromAllowedVLANs function
+[INFO][ 0xF739270][Nov 25 04:09:01.016][][loadAndInitializeSam] loading SCI_AddVlanRange function
+[INFO][ 0xF739270][Nov 25 04:09:01.016][][loadAndInitializeSam] loading SCI_RemoveVlanRange function
+[INFO][ 0xF739270][Nov 25 04:09:01.016][][loadAndInitializeSam] loading SCI_AddVlanRange2 function
+[INFO][ 0xF739270][Nov 25 04:09:01.016][][loadAndInitializeSam] loading SCI_RemoveVlanRange2 function
+[INFO][ 0xF739270][Nov 25 04:09:01.016][][loadAndInitializeSam] loading SCI_SetNativeVlan function
+[INFO][ 0xF739270][Nov 25 04:09:01.016][][loadAndInitializeSam] loading SCI_SetAccessVlan function
+[INFO][ 0xF739270][Nov 25 04:09:01.016][][loadAndInitializeSam] loading SCI_UnsetAccessVlan function
+[INFO][ 0xF739270][Nov 25 04:09:01.016][][loadAndInitializeSam] loading SCI_CreateVSAN function
+[INFO][ 0xF739270][Nov 25 04:09:01.016][][loadAndInitializeSam] loading SCI_DeleteVSAN function
+[INFO][ 0xF739270][Nov 25 04:09:01.016][][loadAndInitializeSam] loading SCI_SetPortVSAN function
+[INFO][ 0xF739270][Nov 25 04:09:01.016][][loadAndInitializeSam] loading SCI_SetPortVSANForFcoeUplink function
+[INFO][ 0xF739270][Nov 25 04:09:01.016][][loadAndInitializeSam] loading SCI_CreatePortChannel function
+[INFO][ 0xF739270][Nov 25 04:09:01.016][][loadAndInitializeSam] loading SCI_DeletePortChannel function
+[INFO][ 0xF739270][Nov 25 04:09:01.016][][loadAndInitializeSam] loading SCI_JoinChannelGroup function
+[INFO][ 0xF739270][Nov 25 04:09:01.016][][loadAndInitializeSam] loading SCI_LacpSuspendIndividual function
+[INFO][ 0xF739270][Nov 25 04:09:01.016][][loadAndInitializeSam] loading SCI_NoLacpSuspendIndividual function
+[INFO][ 0xF739270][Nov 25 04:09:01.016][][loadAndInitializeSam] loading SCI_LacpFastTimer function
+[INFO][ 0xF739270][Nov 25 04:09:01.016][][loadAndInitializeSam] loading SCI_NoLacpFastTimer function
+[INFO][ 0xF739270][Nov 25 04:09:01.016][][loadAndInitializeSam] loading SCI_JoinStaticChannelGroup function
+[INFO][ 0xF739270][Nov 25 04:09:01.016][][loadAndInitializeSam] loading SCI_EnableMulticastHwHash function
+[INFO][ 0xF739270][Nov 25 04:09:01.016][][loadAndInitializeSam] loading SCI_LeaveChannelGroup function
+[INFO][ 0xF739270][Nov 25 04:09:01.016][][loadAndInitializeSam] loading SCI_RedirectVLAN function
+[INFO][ 0xF739270][Nov 25 04:09:01.016][][loadAndInitializeSam] loading SCI_EnablePortSecurity function
+[INFO][ 0xF739270][Nov 25 04:09:01.016][][loadAndInitializeSam] loading SCI_DisablePortSecurity function
+[INFO][ 0xF739270][Nov 25 04:09:01.016][][loadAndInitializeSam] loading SCI_EnableHostNwIOPerf function
+[INFO][ 0xF739270][Nov 25 04:09:01.016][][loadAndInitializeSam] loading SCI_DisableHostNwIOPerf function
+[INFO][ 0xF739270][Nov 25 04:09:01.016][][loadAndInitializeSam] loading SCI_SetAdminSpeed function
+[INFO][ 0xF739270][Nov 25 04:09:01.016][][loadAndInitializeSam] loading SCI_AddStaticMacAddressTableEntry function
+[INFO][ 0xF739270][Nov 25 04:09:01.016][][loadAndInitializeSam] loading SCI_RemoveStaticMacAddressTableEntry function
+[INFO][ 0xF739270][Nov 25 04:09:01.016][][loadAndInitializeSam] loading SCI_SetUntaggedCos function
+[INFO][ 0xF739270][Nov 25 04:09:01.016][][loadAndInitializeSam] Error loading SCI_SetUntaggedCos function, error: (null)
+[INFO][ 0xF739270][Nov 25 04:09:01.016][][loadAndInitializeSam] loading SCI_UnsetUntaggedCos function
+[INFO][ 0xF739270][Nov 25 04:09:01.016][][loadAndInitializeSam] Error loading SCI_UnsetUntaggedCos function, error: (null)
+[INFO][ 0xF739270][Nov 25 04:09:01.016][][loadAndInitializeSam] loading SCI_SetSpanDest function
+[INFO][ 0xF739270][Nov 25 04:09:01.016][][loadAndInitializeSam] loading SCI_CreateSpan function
+[INFO][ 0xF739270][Nov 25 04:09:01.016][][loadAndInitializeSam] loading SCI_DeleteSpan function
+[INFO][ 0xF739270][Nov 25 04:09:01.016][][loadAndInitializeSam] loading SCI_AddRemoveSpanSrcIntf function
+[INFO][ 0xF739270][Nov 25 04:09:01.016][][loadAndInitializeSam] loading SCI_AddRemoveSpanSrcVlan function
+[INFO][ 0xF739270][Nov 25 04:09:01.016][][loadAndInitializeSam] loading SCI_AddRemoveSpanSrcVsan function
+[INFO][ 0xF739270][Nov 25 04:09:01.016][][loadAndInitializeSam] loading SCI_CleanUpSpanDest function
+[INFO][ 0xF739270][Nov 25 04:09:01.016][][loadAndInitializeSam] loading SCI_SetEthStoragePinning function
+[INFO][ 0xF739270][Nov 25 04:09:01.016][][loadAndInitializeSam] loading SCI_EnableDisableSpan function
+[INFO][ 0xF739270][Nov 25 04:09:01.016][][loadAndInitializeSam] loading SCI_ApplyDefaultZoneForVSAN function
+[INFO][ 0xF739270][Nov 25 04:09:01.016][][loadAndInitializeSam] loading SCI_SetPortRangeType function
+[INFO][ 0xF739270][Nov 25 04:09:01.016][][loadAndInitializeSam] loading SCI_ResetModule function
+[INFO][ 0xF739270][Nov 25 04:09:01.016][][loadAndInitializeSam] loading SCI_PowerOnModule function
+[INFO][ 0xF739270][Nov 25 04:09:01.016][][loadAndInitializeSam] loading SCI_RebootSwitch function
+[INFO][ 0xF739270][Nov 25 04:09:01.016][][loadAndInitializeSam] loading SCI_SetBeaconType function
+[INFO][ 0xF739270][Nov 25 04:09:01.016][][loadAndInitializeSam] loading SCI_AutoConfigSpeed function
+[INFO][ 0xF739270][Nov 25 04:09:01.016][][loadAndInitializeSam] loading SCI_IGMPBulkConfigForVlans function
+[INFO][ 0xF739270][Nov 25 04:09:01.016][][loadAndInitializeSam] loading SCI_IGMPBulkProxyConfigForVlans function
+[INFO][ 0xF739270][Nov 25 04:09:01.016][][loadAndInitializeSam] loading SCI_SetUdldState function
+[INFO][ 0xF739270][Nov 25 04:09:01.016][][loadAndInitializeSam] loading SCI_SetUdldMode function
+[INFO][ 0xF739270][Nov 25 04:09:01.016][][loadAndInitializeSam] loading SCI_SetMsgTime function
+[INFO][ 0xF739270][Nov 25 04:09:01.016][][loadAndInitializeSam] loading SCI_UdldRecoveryAction function
+[INFO][ 0xF739270][Nov 25 04:09:01.016][][loadAndInitializeSam] loading SCI_addRemoveZonePwwnMember function
+[INFO][ 0xF739270][Nov 25 04:09:01.016][][loadAndInitializeSam] loading SCI_addRemoveZoneMember function
+[INFO][ 0xF739270][Nov 25 04:09:01.016][][loadAndInitializeSam] loading SCI_createDeleteZone function
+[INFO][ 0xF739270][Nov 25 04:09:01.016][][loadAndInitializeSam] loading SCI_createDeleteZoneSet function
+[INFO][ 0xF739270][Nov 25 04:09:01.016][][loadAndInitializeSam] loading SCI_addRemoveZoneToZoneSet function
+[INFO][ 0xF739270][Nov 25 04:09:01.016][][loadAndInitializeSam] loading SCI_copyActiveZoneSet function
+[INFO][ 0xF739270][Nov 25 04:09:01.016][][loadAndInitializeSam] loading SCI_activateZoneSet function
+[INFO][ 0xF739270][Nov 25 04:09:01.016][][loadAndInitializeSam] loading SCI_renameZoneSet function
+[INFO][ 0xF739270][Nov 25 04:09:01.016][][loadAndInitializeSam] loading SCI_VlanGroupCreate function
+[INFO][ 0xF739270][Nov 25 04:09:01.016][][loadAndInitializeSam] loading SCI_DeleteVlanGroup function
+[INFO][ 0xF739270][Nov 25 04:09:01.016][][loadAndInitializeSam] loading SCI_AddVlanToVlanGroup function
+[INFO][ 0xF739270][Nov 25 04:09:01.016][][loadAndInitializeSam] loading SCI_MoveVlanToVlanGroup function
+[INFO][ 0xF739270][Nov 25 04:09:01.016][][loadAndInitializeSam] loading SCI_RemoveVlanFromVlanGroup function
+[INFO][ 0xF739270][Nov 25 04:09:01.016][][loadAndInitializeSam] loading SCI_ShowAllVlanGroups function
+[INFO][ 0xF739270][Nov 25 04:09:01.016][][loadAndInitializeSam] loading SCI_FreeVlanGroups function
+[INFO][ 0xF739270][Nov 25 04:09:01.016][][loadAndInitializeSam] loading SCI_ShowAllVPGroups function
+[INFO][ 0xF739270][Nov 25 04:09:01.016][][loadAndInitializeSam] loading SCI_FreeVPGroups function
+[INFO][ 0xF739270][Nov 25 04:09:01.016][][loadAndInitializeSam] loading SCI_DeployVlanGroups function
+[INFO][ 0xF739270][Nov 25 04:09:01.016][][loadAndInitializeSam] loading SCI_TryDeployVlanGroups function
+[INFO][ 0xF739270][Nov 25 04:09:01.016][][loadAndInitializeSam] loading SCI_TryDeployVPGroups function
+[INFO][ 0xF739270][Nov 25 04:09:01.016][][loadAndInitializeSam] loading SCI_FreeVlanGroupInventory function
+[INFO][ 0xF739270][Nov 25 04:09:01.016][][loadAndInitializeSam] loading SCI_FreeVPGroupInventory function
+[INFO][ 0xF739270][Nov 25 04:09:01.016][][loadAndInitializeSam] loading SCI_SetMacFilterPerVlan function
+[INFO][ 0xF739270][Nov 25 04:09:01.016][][loadAndInitializeSam] loading SCI_CreateVLANRange function
+[INFO][ 0xF739270][Nov 25 04:09:01.016][][loadAndInitializeSam] loading SCI_RemoveFcoeVsan function
+[INFO][ 0xF739270][Nov 25 04:09:01.016][][loadAndInitializeSam] loading SCI_UpdatePinningVlanIgnoreList function
+[INFO][ 0xF739270][Nov 25 04:09:01.016][][loadAndInitializeSam] loading SCI_DeleteVlanRange function
+[INFO][ 0xF739270][Nov 25 04:09:01.016][][loadAndInitializeSam] loading SCI_ConfigureFillWord function
+[INFO][ 0xF739270][Nov 25 04:09:01.016][][loadAndInitializeSam] loading SCI_SetFlowRecord function
+[INFO][ 0xF739270][Nov 25 04:09:01.016][][loadAndInitializeSam] Error loading SCI_SetFlowRecord function, error: (null)
+[INFO][ 0xF739270][Nov 25 04:09:01.016][][loadAndInitializeSam] loading SCI_SetFlowExporter function
+[INFO][ 0xF739270][Nov 25 04:09:01.016][][loadAndInitializeSam] Error loading SCI_SetFlowExporter function, error: (null)
+[INFO][ 0xF739270][Nov 25 04:09:01.016][][loadAndInitializeSam] loading SCI_SetFlowMonitor function
+[INFO][ 0xF739270][Nov 25 04:09:01.016][][loadAndInitializeSam] Error loading SCI_SetFlowMonitor function, error: (null)
+[INFO][ 0xF739270][Nov 25 04:09:01.016][][loadAndInitializeSam] loading SCI_SetIpRoute function
+[INFO][ 0xF739270][Nov 25 04:09:01.016][][loadAndInitializeSam] Error loading SCI_SetIpRoute function, error: (null)
+[INFO][ 0xF739270][Nov 25 04:09:01.016][][loadAndInitializeSam] loading SCI_SetFlowVc function
+[INFO][ 0xF739270][Nov 25 04:09:01.016][][loadAndInitializeSam] Error loading SCI_SetFlowVc function, error: (null)
+[INFO][ 0xF739270][Nov 25 04:09:01.016][][loadAndInitializeSam] loading SCI_SetFlowSvi function
+[INFO][ 0xF739270][Nov 25 04:09:01.016][][loadAndInitializeSam] Error loading SCI_SetFlowSvi function, error: (null)
+[INFO][ 0xF739270][Nov 25 04:09:01.016][][loadAndInitializeSam] loading SCI_SetFlowTimeout function
+[INFO][ 0xF739270][Nov 25 04:09:01.017][][loadAndInitializeSam] Error loading SCI_SetFlowTimeout function, error: (null)
+[INFO][ 0xF739270][Nov 25 04:09:01.017][][loadAndInitializeSam] loading SCI_ConfigPortChannelHif function
+[INFO][ 0xF739270][Nov 25 04:09:01.017][][loadAndInitializeSam] loading SCI_CleanupMasterPortConfig function
+[INFO][ 0xF739270][Nov 25 04:09:01.017][][loadAndInitializeSam] loading SCI_SetRemoteInterfaceSpeed function
+[INFO][ 0xF739270][Nov 25 04:09:01.017][][loadAndInitializeSam] loading SCI_SetRetimerCfg function
+[INFO][ 0xF739270][Nov 25 04:09:01.017][][loadAndInitializeSam] loading SCI_RemoveRetimerCfg function
+[INFO][ 0xF739270][Nov 25 04:09:01.017][][loadAndInitializeSam] loading SCI_SetPromiscuousMode function
+[INFO][ 0xF739270][Nov 25 04:09:01.017][][loadAndInitializeSam] loading SCI_AddPVlanMapping function
+[INFO][ 0xF739270][Nov 25 04:09:01.017][][loadAndInitializeSam] loading SCI_RemovePVlanMapping function
+[INFO][ 0xF739270][Nov 25 04:09:01.017][][loadAndInitializeSam] loading SCI_SetPVlanMapping function
+[INFO][ 0xF739270][Nov 25 04:09:01.017][][loadAndInitializeSam] loading SCI_AddPVlanAllowedVlans function
+[INFO][ 0xF739270][Nov 25 04:09:01.017][][loadAndInitializeSam] loading SCI_RemovePVlanAllowedVlans function
+[INFO][ 0xF739270][Nov 25 04:09:01.017][][loadAndInitializeSam] loading SCI_SetPVlanNativeVlan function
+[INFO][ 0xF739270][Nov 25 04:09:01.017][][loadAndInitializeSam] loading SCI_SetPortRangeBreakoutMode function
+[INFO][ 0xF739270][Nov 25 04:09:01.017][][loadAndInitializeSam] loading SCI_SetPfcMmuBuffer function
+[INFO][ 0xF739270][Nov 25 04:09:01.017][][loadAndInitializeSam] Error loading SCI_SetPfcMmuBuffer function, error: (null)
+[INFO][ 0xF739270][Nov 25 04:09:01.017][][loadAndInitializeSam] loading SCI_AddRsvdVlanOnPort function
+[INFO][ 0xF739270][Nov 25 04:09:01.017][][loadAndInitializeSam] loading SCI_ClearEnhancedZoneMode function
+[INFO][ 0xF739270][Nov 25 04:09:01.017][][loadAndInitializeSam] loading SCI_ConfigLLDP function
+[INFO][ 0xF739270][Nov 25 04:09:01.017][][loadAndInitializeSam] loading SCI_SetInterfaceMode function
+[INFO][ 0xF739270][Nov 25 04:09:01.017][][loadAndInitializeSam] loading SCI_SetDefaultVlanConfig function
+[INFO][ 0xF739270][Nov 25 04:09:01.017][][loadAndInitializeSam] loading SCI_SetAllowedVLANsNone function
+[INFO][ 0xF739270][Nov 25 04:09:01.017][][loadAndInitializeSam] loading SCI_SetMTU function
+[INFO][ 0xF739270][Nov 25 04:09:01.017][][loadAndInitializeSam] loading SCI_SetServicePolicyQosInputIntf function
+[INFO][ 0xF739270][Nov 25 04:09:01.017][][loadAndInitializeSam] loading SCI_fexAssociate function
+[INFO][ 0xF739270][Nov 25 04:09:01.017][][loadAndInitializeSam] loading SCI_SetRolePinningCfg function
+[INFO][ 0xF739270][Nov 25 04:09:01.017][][loadAndInitializeSam] loading SCI_SetReservedVlan function
+[INFO][ 0xF739270][Nov 25 04:09:01.017][][loadAndInitializeSam] loading SCI_SetPfcWatchDogState function
+[INFO][ 0xF739270][Nov 25 04:09:01.017][][loadAndInitializeSam] Error loading SCI_SetPfcWatchDogState function, error: (null)
+[INFO][ 0xF739270][Nov 25 04:09:01.017][][loadAndInitializeSam] loading SCI_SetPfcWatchDogInterval function
+[INFO][ 0xF739270][Nov 25 04:09:01.017][][loadAndInitializeSam] Error loading SCI_SetPfcWatchDogInterval function, error: (null)
+[INFO][ 0xF739270][Nov 25 04:09:01.017][][loadAndInitializeSam] loading SCI_SetPfcWatchDogShutdownMultiplier function
+[INFO][ 0xF739270][Nov 25 04:09:01.017][][loadAndInitializeSam] Error loading SCI_SetPfcWatchDogShutdownMultiplier function, error: (null)
+[INFO][ 0xF739270][Nov 25 04:09:01.017][][loadAndInitializeSam] loading SCI_AddOUI function
+[INFO][ 0xF739270][Nov 25 04:09:01.017][][loadAndInitializeSam] loading SCI_RemoveOUI function
+[INFO][ 0xF739270][Nov 25 04:09:01.017][][loadAndInitializeSam] loading SCI_GetAllOUIEntries function
+[INFO][ 0xF739270][Nov 25 04:09:01.017][][loadAndInitializeSam] loading SCI_FreeOUIEntries function
+[INFO][ 0xF739270][Nov 25 04:09:01.017][][loadAndInitializeSam] loading SCI_SetFabricPcVhbaReset function
+[INFO][ 0xF739270][Nov 25 04:09:01.017][][loadAndInitializeSam] loading SCI_SetServiceUnsupportedTransceiver function
+[INFO][ 0xF739270][Nov 25 04:09:01.017][][loadAndInitializeSam] loading SCI_SetQinQForwarding function
+[INFO][ 0xF739270][Nov 25 04:09:01.017][][loadAndInitializeSam] Error loading SCI_SetQinQForwarding function, error: (null)
+[INFO][ 0xF739270][Nov 25 04:09:01.017][][loadAndInitializeSam] loading SCI_ConfigErspanOrigin function
+[INFO][ 0xF739270][Nov 25 04:09:01.017][][loadAndInitializeSam] loading SCI_CreateErspan function
+[INFO][ 0xF739270][Nov 25 04:09:01.017][][loadAndInitializeSam] loading SCI_DeleteErspan function
+[INFO][ 0xF739270][Nov 25 04:09:01.017][][loadAndInitializeSam] loading SCI_EnableDisableErspan function
+[INFO][ 0xF739270][Nov 25 04:09:01.017][][loadAndInitializeSam] loading SCI_ConfigErspanDestIP function
+[INFO][ 0xF739270][Nov 25 04:09:01.017][][loadAndInitializeSam] loading SCI_ConfigErspanFwdDrops function
+[INFO][ 0xF739270][Nov 25 04:09:01.017][][loadAndInitializeSam] loading SCI_ConfigErspanMarkerPacket function
+[INFO][ 0xF739270][Nov 25 04:09:01.017][][loadAndInitializeSam] loading SCI_ConfigErspanIpTtl function
+[INFO][ 0xF739270][Nov 25 04:09:01.017][][loadAndInitializeSam] loading SCI_ConfigErspanIpDscp function
+[INFO][ 0xF739270][Nov 25 04:09:01.017][][loadAndInitializeSam] loading SCI_ConfigErspanMTU function
+[INFO][ 0xF739270][Nov 25 04:09:01.017][][loadAndInitializeSam] loading SCI_ConfigErspanID function
+[INFO][ 0xF739270][Nov 25 04:09:01.017][][loadAndInitializeSam] loading SCI_ConfigErspanHeaderType function
+[INFO][ 0xF739270][Nov 25 04:09:01.017][][loadAndInitializeSam] loading SCI_AddRemoveErspanSrcIntf function
+[INFO][ 0xF739270][Nov 25 04:09:01.017][][loadAndInitializeSam] loading SCI_AddRemoveErspanSrcVlan function
+[INFO][ 0xF739270][Nov 25 04:09:01.017][][loadAndInitializeSam] loading SCI_ConfigErspanSvi function
+[INFO][ 0xF739270][Nov 25 04:09:01.017][][loadAndInitializeSam] Error loading SCI_ConfigErspanSvi function, error: (null)
+[INFO][ 0xF739270][Nov 25 04:09:01.017][][loadAndInitializeSam] loading SCI_ConfigErspanStaticRoute function
+[INFO][ 0xF739270][Nov 25 04:09:01.017][][loadAndInitializeSam] Error loading SCI_ConfigErspanStaticRoute function, error: (null)
+[INFO][ 0xF739270][Nov 25 04:09:01.017][][loadAndInitializeSam] loading SCI_getPortStats function
+[INFO][ 0xF739270][Nov 25 04:09:01.017][][loadAndInitializeSam] loading SCI_freePortStatsInventory function
+[INFO][ 0xF739270][Nov 25 04:09:01.017][][loadAndInitializeSam] loading SCI_freeMacsecStatsInventory function
+[INFO][ 0xF739270][Nov 25 04:09:01.017][][loadAndInitializeSam] loading SCI_getVifStats function
+[INFO][ 0xF739270][Nov 25 04:09:01.017][][loadAndInitializeSam] loading SCI_getVfcStats function
+[INFO][ 0xF739270][Nov 25 04:09:01.017][][loadAndInitializeSam] loading SCI_clearVifStats function
+[INFO][ 0xF739270][Nov 25 04:09:01.017][][loadAndInitializeSam] loading SCI_getVdcMacAddress function
+[INFO][ 0xF739270][Nov 25 04:09:01.017][][loadAndInitializeSam] loading SCI_getPortStatsV2 function
+[INFO][ 0xF739270][Nov 25 04:09:01.017][][loadAndInitializeSam] loading SCI_getNiEthPortPktStats function
+[INFO][ 0xF739270][Nov 25 04:09:01.017][][loadAndInitializeSam] loading SCI_freeNiEthPortPktStatsInventory function
+[INFO][ 0xF739270][Nov 25 04:09:01.017][][loadAndInitializeSam] Error loading SCI_freeNiEthPortPktStatsInventory function, error: (null)
+[INFO][ 0xF739270][Nov 25 04:09:01.017][][loadAndInitializeSam] loading SCI_getMacsecStats function
+[INFO][ 0xF739270][Nov 25 04:09:01.017][][loadAndInitializeSam] loading SCI_EnableExternalSyslogging function
+[INFO][ 0xF739270][Nov 25 04:09:01.017][][loadAndInitializeSam] loading SCI_DisableExternalSyslogging function
+[INFO][ 0xF739270][Nov 25 04:09:01.017][][loadAndInitializeSam] loading SCI_EnableConsoleSyslogging function
+[INFO][ 0xF739270][Nov 25 04:09:01.017][][loadAndInitializeSam] loading SCI_DisableConsoleSyslogging function
+[INFO][ 0xF739270][Nov 25 04:09:01.017][][loadAndInitializeSam] loading SCI_EnableMonitorSyslogging function
+[INFO][ 0xF739270][Nov 25 04:09:01.017][][loadAndInitializeSam] loading SCI_DisableMonitorSyslogging function
+[INFO][ 0xF739270][Nov 25 04:09:01.017][][loadAndInitializeSam] loading SCI_EnableLinecardSyslogging function
+[INFO][ 0xF739270][Nov 25 04:09:01.017][][loadAndInitializeSam] loading SCI_DisableLinecardSyslogging function
+[INFO][ 0xF739270][Nov 25 04:09:01.017][][loadAndInitializeSam] loading SCI_EnableFexSyslogging function
+[INFO][ 0xF739270][Nov 25 04:09:01.017][][loadAndInitializeSam] loading SCI_DisableFexSyslogging function
+[INFO][ 0xF739270][Nov 25 04:09:01.017][][loadAndInitializeSam] loading SCI_EnableFileSyslogging function
+[INFO][ 0xF739270][Nov 25 04:09:01.017][][loadAndInitializeSam] loading SCI_DisableFileSyslogging function
+[INFO][ 0xF739270][Nov 25 04:09:01.017][][loadAndInitializeSam] loading SCI_EnableFlashSyslogging function
+[INFO][ 0xF739270][Nov 25 04:09:01.017][][loadAndInitializeSam] loading SCI_DisableFlashSyslogging function
+[INFO][ 0xF739270][Nov 25 04:09:01.017][][loadAndInitializeSam] loading SCI_SetSysloggingLevel function
+[INFO][ 0xF739270][Nov 25 04:09:01.017][][loadAndInitializeSam] loading SCI_GetExternalSyslogging function
+[INFO][ 0xF739270][Nov 25 04:09:01.017][][loadAndInitializeSam] loading SCI_GetSyslogFileList function
+[INFO][ 0xF739270][Nov 25 04:09:01.017][][loadAndInitializeSam] loading SCI_FreeSyslogFileList function
+[INFO][ 0xF739270][Nov 25 04:09:01.017][][loadAndInitializeSam] loading SCI_GetSyslogFlashList function
+[INFO][ 0xF739270][Nov 25 04:09:01.017][][loadAndInitializeSam] loading SCI_FreeSyslogFlashList function
+[INFO][ 0xF739270][Nov 25 04:09:01.017][][loadAndInitializeSam] loading SCI_SendSyslogMessage function
+[INFO][ 0xF739270][Nov 25 04:09:01.017][][loadAndInitializeSam] loading SCI_EnableCoreFilesUpload function
+[INFO][ 0xF739270][Nov 25 04:09:01.017][][loadAndInitializeSam] loading SCI_DisableCoreFilesUpload function
+[INFO][ 0xF739270][Nov 25 04:09:01.017][][loadAndInitializeSam] loading SCI_GetSnmpCommunity function
+[INFO][ 0xF739270][Nov 25 04:09:01.017][][loadAndInitializeSam] Error loading SCI_GetSnmpCommunity function, error: (null)
+[INFO][ 0xF739270][Nov 25 04:09:01.017][][loadAndInitializeSam] loading SCI_DeleteSnmpCommunity function
+[INFO][ 0xF739270][Nov 25 04:09:01.017][][loadAndInitializeSam] Error loading SCI_DeleteSnmpCommunity function, error: (null)
+[INFO][ 0xF739270][Nov 25 04:09:01.017][][loadAndInitializeSam] loading SCI_ConfigureSnmp function
+[INFO][ 0xF739270][Nov 25 04:09:01.017][][loadAndInitializeSam] Error loading SCI_ConfigureSnmp function, error: (null)
+[INFO][ 0xF739270][Nov 25 04:09:01.017][][loadAndInitializeSam] loading SCI_EnableSnmp function
+[INFO][ 0xF739270][Nov 25 04:09:01.017][][loadAndInitializeSam] Error loading SCI_EnableSnmp function, error: (null)
+[INFO][ 0xF739270][Nov 25 04:09:01.017][][loadAndInitializeSam] loading SCI_DisableSnmp function
+[INFO][ 0xF739270][Nov 25 04:09:01.017][][loadAndInitializeSam] Error loading SCI_DisableSnmp function, error: (null)
+[INFO][ 0xF739270][Nov 25 04:09:01.017][][loadAndInitializeSam] loading SCI_SetSnmpSysContact function
+[INFO][ 0xF739270][Nov 25 04:09:01.017][][loadAndInitializeSam] Error loading SCI_SetSnmpSysContact function, error: (null)
+[INFO][ 0xF739270][Nov 25 04:09:01.017][][loadAndInitializeSam] loading SCI_SetSnmpSysLocation function
+[INFO][ 0xF739270][Nov 25 04:09:01.017][][loadAndInitializeSam] Error loading SCI_SetSnmpSysLocation function, error: (null)
+[INFO][ 0xF739270][Nov 25 04:09:01.017][][loadAndInitializeSam] loading SCI_GetSnmpHosts function
+[INFO][ 0xF739270][Nov 25 04:09:01.017][][loadAndInitializeSam] Error loading SCI_GetSnmpHosts function, error: (null)
+[INFO][ 0xF739270][Nov 25 04:09:01.017][][loadAndInitializeSam] loading SCI_GetSnmpHostsV2 function
+[INFO][ 0xF739270][Nov 25 04:09:01.017][][loadAndInitializeSam] Error loading SCI_GetSnmpHostsV2 function, error: (null)
+[INFO][ 0xF739270][Nov 25 04:09:01.017][][loadAndInitializeSam] loading SCI_GetSnmpHostsV3 function
+[INFO][ 0xF739270][Nov 25 04:09:01.017][][loadAndInitializeSam] Error loading SCI_GetSnmpHostsV3 function, error: (null)
+[INFO][ 0xF739270][Nov 25 04:09:01.017][][loadAndInitializeSam] loading SCI_DeleteSnmpHost function
+[INFO][ 0xF739270][Nov 25 04:09:01.017][][loadAndInitializeSam] Error loading SCI_DeleteSnmpHost function, error: (null)
+[INFO][ 0xF739270][Nov 25 04:09:01.017][][loadAndInitializeSam] loading SCI_DeleteSnmpHostV2 function
+[INFO][ 0xF739270][Nov 25 04:09:01.017][][loadAndInitializeSam] Error loading SCI_DeleteSnmpHostV2 function, error: (null)
+[INFO][ 0xF739270][Nov 25 04:09:01.017][][loadAndInitializeSam] loading SCI_DeleteSnmpHostV3 function
+[INFO][ 0xF739270][Nov 25 04:09:01.017][][loadAndInitializeSam] Error loading SCI_DeleteSnmpHostV3 function, error: (null)
+[INFO][ 0xF739270][Nov 25 04:09:01.017][][loadAndInitializeSam] loading SCI_SetSnmpHost function
+[INFO][ 0xF739270][Nov 25 04:09:01.017][][loadAndInitializeSam] Error loading SCI_SetSnmpHost function, error: (null)
+[INFO][ 0xF739270][Nov 25 04:09:01.017][][loadAndInitializeSam] loading SCI_SetSnmpHostV2 function
+[INFO][ 0xF739270][Nov 25 04:09:01.017][][loadAndInitializeSam] Error loading SCI_SetSnmpHostV2 function, error: (null)
+[INFO][ 0xF739270][Nov 25 04:09:01.017][][loadAndInitializeSam] loading SCI_SetSnmpHostV3 function
+[INFO][ 0xF739270][Nov 25 04:09:01.017][][loadAndInitializeSam] Error loading SCI_SetSnmpHostV3 function, error: (null)
+[INFO][ 0xF739270][Nov 25 04:09:01.017][][loadAndInitializeSam] loading SCI_GetSnmpUsers function
+[INFO][ 0xF739270][Nov 25 04:09:01.017][][loadAndInitializeSam] Error loading SCI_GetSnmpUsers function, error: (null)
+[INFO][ 0xF739270][Nov 25 04:09:01.017][][loadAndInitializeSam] loading SCI_DeleteSnmpUser function
+[INFO][ 0xF739270][Nov 25 04:09:01.017][][loadAndInitializeSam] Error loading SCI_DeleteSnmpUser function, error: (null)
+[INFO][ 0xF739270][Nov 25 04:09:01.017][][loadAndInitializeSam] loading SCI_SetSnmpUser function
+[INFO][ 0xF739270][Nov 25 04:09:01.017][][loadAndInitializeSam] Error loading SCI_SetSnmpUser function, error: (null)
+[INFO][ 0xF739270][Nov 25 04:09:01.017][][loadAndInitializeSam] loading SCI_GetNtpServers function
+[INFO][ 0xF739270][Nov 25 04:09:01.017][][loadAndInitializeSam] Error loading SCI_GetNtpServers function, error: (null)
+[INFO][ 0xF739270][Nov 25 04:09:01.017][][loadAndInitializeSam] loading SCI_DeleteNtpServer function
+[INFO][ 0xF739270][Nov 25 04:09:01.017][][loadAndInitializeSam] Error loading SCI_DeleteNtpServer function, error: (null)
+[INFO][ 0xF739270][Nov 25 04:09:01.017][][loadAndInitializeSam] loading SCI_SetNTPServer function
+[INFO][ 0xF739270][Nov 25 04:09:01.017][][loadAndInitializeSam] Error loading SCI_SetNTPServer function, error: (null)
+[INFO][ 0xF739270][Nov 25 04:09:01.017][][loadAndInitializeSam] loading SCI_GetNameServers function
+[INFO][ 0xF739270][Nov 25 04:09:01.018][][loadAndInitializeSam] Error loading SCI_GetNameServers function, error: (null)
+[INFO][ 0xF739270][Nov 25 04:09:01.018][][loadAndInitializeSam] loading SCI_DeleteNameServer function
+[INFO][ 0xF739270][Nov 25 04:09:01.018][][loadAndInitializeSam] Error loading SCI_DeleteNameServer function, error: (null)
+[INFO][ 0xF739270][Nov 25 04:09:01.018][][loadAndInitializeSam] loading SCI_SetNameServer function
+[INFO][ 0xF739270][Nov 25 04:09:01.018][][loadAndInitializeSam] Error loading SCI_SetNameServer function, error: (null)
+[INFO][ 0xF739270][Nov 25 04:09:01.018][][loadAndInitializeSam] loading SCI_FreeServerList function
+[INFO][ 0xF739270][Nov 25 04:09:01.018][][loadAndInitializeSam] Error loading SCI_FreeServerList function, error: (null)
+[INFO][ 0xF739270][Nov 25 04:09:01.018][][loadAndInitializeSam] loading SCI_FreeServerList_v2 function
+[INFO][ 0xF739270][Nov 25 04:09:01.018][][loadAndInitializeSam] loading SCI_SetSyslogRfcCompliance function
+[INFO][ 0xF739270][Nov 25 04:09:01.018][][loadAndInitializeSam] Error loading SCI_SetSyslogRfcCompliance function, error: (null)
+[INFO][ 0xF739270][Nov 25 04:09:01.018][][loadAndInitializeSam] loading SCI_ConfigMasterKey function
+[INFO][ 0xF739270][Nov 25 04:09:01.018][][loadAndInitializeSam] loading SCI_DeleteMasterKey function
+[INFO][ 0xF739270][Nov 25 04:09:01.018][][loadAndInitializeSam] loading SCI_EncryptionDecrypt function
+[INFO][ 0xF739270][Nov 25 04:09:01.018][][loadAndInitializeSam] loading SCI_GetEncryptionServiceStatus function
+[INFO][ 0xF739270][Nov 25 04:09:01.018][][loadAndInitializeSam] loading SCI_register_SCI_EncryptionDecryptDoneCb function
+[INFO][ 0xF739270][Nov 25 04:09:01.018][][loadAndInitializeSam] loading SCI_GetSwitchInventory function
+[INFO][ 0xF739270][Nov 25 04:09:01.018][][loadAndInitializeSam] loading SCI_FreeSwFruInv function
+[INFO][ 0xF739270][Nov 25 04:09:01.018][][loadAndInitializeSam] loading SCI_GetSwitchPSUInputStatus function
+[INFO][ 0xF739270][Nov 25 04:09:01.018][][loadAndInitializeSam] loading SCI_FreeSwitchPsuInputStatus function
+[INFO][ 0xF739270][Nov 25 04:09:01.018][][loadAndInitializeSam] loading SCI_GetRuntimeStats function
+[INFO][ 0xF739270][Nov 25 04:09:01.018][][loadAndInitializeSam] loading SCI_GetFexRuntimeStats function
+[INFO][ 0xF739270][Nov 25 04:09:01.018][][loadAndInitializeSam] loading SCI_GetFexInventory function
+[INFO][ 0xF739270][Nov 25 04:09:01.018][][loadAndInitializeSam] loading SCI_FreeFexFruInv function
+[INFO][ 0xF739270][Nov 25 04:09:01.018][][loadAndInitializeSam] loading SCI_GetFexPost function
+[INFO][ 0xF739270][Nov 25 04:09:01.018][][loadAndInitializeSam] loading SCI_FreeFexPost function
+[INFO][ 0xF739270][Nov 25 04:09:01.018][][loadAndInitializeSam] loading SCI_ResetFex function
+[INFO][ 0xF739270][Nov 25 04:09:01.018][][loadAndInitializeSam] loading SCI_SetFexLocatorLed function
+[INFO][ 0xF739270][Nov 25 04:09:01.018][][loadAndInitializeSam] loading SCI_GetFexLocatorLed function
+[INFO][ 0xF739270][Nov 25 04:09:01.018][][loadAndInitializeSam] loading SCI_GetFexFirmware function
+[INFO][ 0xF739270][Nov 25 04:09:01.018][][loadAndInitializeSam] loading SCI_FreeFexFirmware function
+[INFO][ 0xF739270][Nov 25 04:09:01.018][][loadAndInitializeSam] loading SCI_FreeFexLocatorLed function
+[INFO][ 0xF739270][Nov 25 04:09:01.018][][loadAndInitializeSam] loading SCI_GetChassisMuxFrus function
+[INFO][ 0xF739270][Nov 25 04:09:01.018][][loadAndInitializeSam] loading SCI_GetSwitchPSUOutputStatus function
+[INFO][ 0xF739270][Nov 25 04:09:01.018][][loadAndInitializeSam] loading SCI_FreeSwitchPsuOutputStatus function
+[INFO][ 0xF739270][Nov 25 04:09:01.018][][loadAndInitializeSam] loading SCI_SetSwitchLocatorLed function
+[INFO][ 0xF739270][Nov 25 04:09:01.018][][loadAndInitializeSam] loading SCI_GetSwitchLocatorLed function
+[INFO][ 0xF739270][Nov 25 04:09:01.018][][loadAndInitializeSam] loading SCI_FreeSwitchLocatorLed function
+[INFO][ 0xF739270][Nov 25 04:09:01.018][][loadAndInitializeSam] loading SCI_GetChassisMuxFrusForIntf function
+[INFO][ 0xF739270][Nov 25 04:09:01.018][][loadAndInitializeSam] loading SCI_GetSERCorrectableErrors function
+[INFO][ 0xF739270][Nov 25 04:09:01.018][][loadAndInitializeSam] loading SCI_GetSERUnCorrectableError function
+[INFO][ 0xF739270][Nov 25 04:09:01.018][][loadAndInitializeSam] loading SCI_setAaaRealm function
+[INFO][ 0xF739270][Nov 25 04:09:01.018][][loadAndInitializeSam] loading SCI_setRadiusServer function
+[INFO][ 0xF739270][Nov 25 04:09:01.018][][loadAndInitializeSam] Error loading SCI_setRadiusServer function, error: (null)
+[INFO][ 0xF739270][Nov 25 04:09:01.018][][loadAndInitializeSam] loading SCI_setLdapServer function
+[INFO][ 0xF739270][Nov 25 04:09:01.018][][loadAndInitializeSam] loading SCI_getLdapServers function
+[INFO][ 0xF739270][Nov 25 04:09:01.018][][loadAndInitializeSam] loading SCI_freeLdapServers function
+[INFO][ 0xF739270][Nov 25 04:09:01.018][][loadAndInitializeSam] Error loading SCI_freeLdapServers function, error: (null)
+[INFO][ 0xF739270][Nov 25 04:09:01.018][][loadAndInitializeSam] loading SCI_deleteLdapServer function
+[INFO][ 0xF739270][Nov 25 04:09:01.018][][loadAndInitializeSam] loading SCI_configLdapGroup function
+[INFO][ 0xF739270][Nov 25 04:09:01.018][][loadAndInitializeSam] loading SCI_setGlobalRadiusConfig function
+[INFO][ 0xF739270][Nov 25 04:09:01.018][][loadAndInitializeSam] Error loading SCI_setGlobalRadiusConfig function, error: (null)
+[INFO][ 0xF739270][Nov 25 04:09:01.018][][loadAndInitializeSam] loading SCI_setTacacsPlusServer function
+[INFO][ 0xF739270][Nov 25 04:09:01.018][][loadAndInitializeSam] Error loading SCI_setTacacsPlusServer function, error: (null)
+[INFO][ 0xF739270][Nov 25 04:09:01.018][][loadAndInitializeSam] loading SCI_setTacacsPlusGlobalConfig function
+[INFO][ 0xF739270][Nov 25 04:09:01.018][][loadAndInitializeSam] Error loading SCI_setTacacsPlusGlobalConfig function, error: (null)
+[INFO][ 0xF739270][Nov 25 04:09:01.018][][loadAndInitializeSam] loading SCI_enableTacacsPlus function
+[INFO][ 0xF739270][Nov 25 04:09:01.018][][loadAndInitializeSam] Error loading SCI_enableTacacsPlus function, error: (null)
+[INFO][ 0xF739270][Nov 25 04:09:01.018][][loadAndInitializeSam] loading SCI_setUserName function
+[INFO][ 0xF739270][Nov 25 04:09:01.018][][loadAndInitializeSam] loading SCI_setRole function
+[INFO][ 0xF739270][Nov 25 04:09:01.018][][loadAndInitializeSam] loading SCI_setLocale function
+[INFO][ 0xF739270][Nov 25 04:09:01.018][][loadAndInitializeSam] loading SCI_setRadiusGroup function
+[INFO][ 0xF739270][Nov 25 04:09:01.018][][loadAndInitializeSam] Error loading SCI_setRadiusGroup function, error: (null)
+[INFO][ 0xF739270][Nov 25 04:09:01.018][][loadAndInitializeSam] loading SCI_setTacacsGroup function
+[INFO][ 0xF739270][Nov 25 04:09:01.018][][loadAndInitializeSam] Error loading SCI_setTacacsGroup function, error: (null)
+[INFO][ 0xF739270][Nov 25 04:09:01.018][][loadAndInitializeSam] loading SCI_getUserRoles function
+[INFO][ 0xF739270][Nov 25 04:09:01.018][][loadAndInitializeSam] loading SCI_getUserLocales function
+[INFO][ 0xF739270][Nov 25 04:09:01.018][][loadAndInitializeSam] loading SCI_setTelnetService function
+[INFO][ 0xF739270][Nov 25 04:09:01.018][][loadAndInitializeSam] Error loading SCI_setTelnetService function, error: (null)
+[INFO][ 0xF739270][Nov 25 04:09:01.018][][loadAndInitializeSam] loading SCI_setSshService function
+[INFO][ 0xF739270][Nov 25 04:09:01.018][][loadAndInitializeSam] Error loading SCI_setSshService function, error: (null)
+[INFO][ 0xF739270][Nov 25 04:09:01.018][][loadAndInitializeSam] loading SCI_aaa_is_user_remote function
+[INFO][ 0xF739270][Nov 25 04:09:01.018][][loadAndInitializeSam] loading SCI_setAaaDefaultRolePolicy function
+[INFO][ 0xF739270][Nov 25 04:09:01.018][][loadAndInitializeSam] loading SCI_setPasswordStrengthCheck function
+[INFO][ 0xF739270][Nov 25 04:09:01.018][][loadAndInitializeSam] loading SCI_setLdapGlobalConfig function
+[INFO][ 0xF739270][Nov 25 04:09:01.018][][loadAndInitializeSam] loading SCI_setLdapGroupMap function
+[INFO][ 0xF739270][Nov 25 04:09:01.018][][loadAndInitializeSam] loading SCI_setAaaDomainMethod function
+[INFO][ 0xF739270][Nov 25 04:09:01.018][][loadAndInitializeSam] loading SCI_setAaaServerGroup function
+[INFO][ 0xF739270][Nov 25 04:09:01.018][][loadAndInitializeSam] loading SCI_setLdapServer_v2 function
+[INFO][ 0xF739270][Nov 25 04:09:01.018][][loadAndInitializeSam] loading SCI_deleteNonSamServerGroups function
+[INFO][ 0xF739270][Nov 25 04:09:01.018][][loadAndInitializeSam] loading SCI_getAaaDomainMethod function
+[INFO][ 0xF739270][Nov 25 04:09:01.018][][loadAndInitializeSam] loading SCI_freeAaaDomainMethod function
+[INFO][ 0xF739270][Nov 25 04:09:01.018][][loadAndInitializeSam] Error loading SCI_freeAaaDomainMethod function, error: (null)
+[INFO][ 0xF739270][Nov 25 04:09:01.018][][loadAndInitializeSam] loading SCI_getAaaProtoConfig function
+[INFO][ 0xF739270][Nov 25 04:09:01.018][][loadAndInitializeSam] loading SCI_setPassphraseLen function
+[INFO][ 0xF739270][Nov 25 04:09:01.018][][loadAndInitializeSam] loading SCI_setRemoteUserName function
+[INFO][ 0xF739270][Nov 25 04:09:01.018][][loadAndInitializeSam] loading SCI_pam_auth_user function
+[INFO][ 0xF739270][Nov 25 04:09:01.018][][loadAndInitializeSam] loading SCI_setAaaLoginBlock function
+[INFO][ 0xF739270][Nov 25 04:09:01.018][][loadAndInitializeSam] loading SCI_enableCallHomeExt function
+[INFO][ 0xF739270][Nov 25 04:09:01.018][][loadAndInitializeSam] loading SCI_disableCallHome function
+[INFO][ 0xF739270][Nov 25 04:09:01.018][][loadAndInitializeSam] loading SCI_enableCallHome function
+[INFO][ 0xF739270][Nov 25 04:09:01.018][][loadAndInitializeSam] loading SCI_setCallHomeInfo function
+[INFO][ 0xF739270][Nov 25 04:09:01.018][][loadAndInitializeSam] loading SCI_createProfile function
+[INFO][ 0xF739270][Nov 25 04:09:01.018][][loadAndInitializeSam] loading SCI_createProfileList function
+[INFO][ 0xF739270][Nov 25 04:09:01.018][][loadAndInitializeSam] loading SCI_setCallHomePeriodicInv function
+[INFO][ 0xF739270][Nov 25 04:09:01.018][][loadAndInitializeSam] loading SCI_InitializeVirtualModule function
+[INFO][ 0xF739270][Nov 25 04:09:01.018][][loadAndInitializeSam] loading SCI_ConfigureExtVMServer function
+[INFO][ 0xF739270][Nov 25 04:09:01.018][][loadAndInitializeSam] loading SCI_ConnectToExtVMServer function
+[INFO][ 0xF739270][Nov 25 04:09:01.018][][loadAndInitializeSam] loading SCI_DisconnectExtVMServer function
+[INFO][ 0xF739270][Nov 25 04:09:01.018][][loadAndInitializeSam] loading SCI_DeleteExtVMServer function
+[INFO][ 0xF739270][Nov 25 04:09:01.018][][loadAndInitializeSam] loading SCI_DeleteVSwitch function
+[INFO][ 0xF739270][Nov 25 04:09:01.018][][loadAndInitializeSam] loading SCI_ExtvmmCreatePP function
+[INFO][ 0xF739270][Nov 25 04:09:01.018][][loadAndInitializeSam] Error loading SCI_ExtvmmCreatePP function, error: (null)
+[INFO][ 0xF739270][Nov 25 04:09:01.018][][loadAndInitializeSam] loading SCI_ExtvmmDeletePP function
+[INFO][ 0xF739270][Nov 25 04:09:01.018][][loadAndInitializeSam] Error loading SCI_ExtvmmDeletePP function, error: (null)
+[INFO][ 0xF739270][Nov 25 04:09:01.018][][loadAndInitializeSam] loading SCI_ExtvmmGetProfileInventory function
+[INFO][ 0xF739270][Nov 25 04:09:01.018][][loadAndInitializeSam] Error loading SCI_ExtvmmGetProfileInventory function, error: (null)
+[INFO][ 0xF739270][Nov 25 04:09:01.018][][loadAndInitializeSam] loading SCI_ExtvmmFreeProfileInventory function
+[INFO][ 0xF739270][Nov 25 04:09:01.018][][loadAndInitializeSam] Error loading SCI_ExtvmmFreeProfileInventory function, error: (null)
+[INFO][ 0xF739270][Nov 25 04:09:01.018][][loadAndInitializeSam] loading SCI_ExtvmmInstallCert function
+[INFO][ 0xF739270][Nov 25 04:09:01.018][][loadAndInitializeSam] loading SCI_ExtvmmUninstallCert function
+[INFO][ 0xF739270][Nov 25 04:09:01.018][][loadAndInitializeSam] loading SCI_ExtvmmConfigureExtKey function
+[INFO][ 0xF739270][Nov 25 04:09:01.018][][loadAndInitializeSam] loading SCI_getExtVMServerInventory function
+[INFO][ 0xF739270][Nov 25 04:09:01.018][][loadAndInitializeSam] Error loading SCI_getExtVMServerInventory function, error: (null)
+[INFO][ 0xF739270][Nov 25 04:09:01.018][][loadAndInitializeSam] loading SCI_getExtVMServerVersion function
+[INFO][ 0xF739270][Nov 25 04:09:01.018][][loadAndInitializeSam] Error loading SCI_getExtVMServerVersion function, error: (null)
+[INFO][ 0xF739270][Nov 25 04:09:01.018][][loadAndInitializeSam] loading SCI_SetProfileAliasInfo function
+[INFO][ 0xF739270][Nov 25 04:09:01.018][][loadAndInitializeSam] Error loading SCI_SetProfileAliasInfo function, error: (null)
+[INFO][ 0xF739270][Nov 25 04:09:01.018][][loadAndInitializeSam] loading SCI_SetRetentionTimer function
+[INFO][ 0xF739270][Nov 25 04:09:01.018][][loadAndInitializeSam] Error loading SCI_SetRetentionTimer function, error: (null)
+[INFO][ 0xF739270][Nov 25 04:09:01.018][][loadAndInitializeSam] loading SCI_GetVmndInv function
+[INFO][ 0xF739270][Nov 25 04:09:01.018][][loadAndInitializeSam] Error loading SCI_GetVmndInv function, error: (null)
+[INFO][ 0xF739270][Nov 25 04:09:01.018][][loadAndInitializeSam] loading SCI_FreeVmndInv function
+[INFO][ 0xF739270][Nov 25 04:09:01.018][][loadAndInitializeSam] Error loading SCI_FreeVmndInv function, error: (null)
+[INFO][ 0xF739270][Nov 25 04:09:01.018][][loadAndInitializeSam] loading SCI_CreateVmnd function
+[INFO][ 0xF739270][Nov 25 04:09:01.018][][loadAndInitializeSam] Error loading SCI_CreateVmnd function, error: (null)
+[INFO][ 0xF739270][Nov 25 04:09:01.018][][loadAndInitializeSam] loading SCI_DeleteVmnd function
+[INFO][ 0xF739270][Nov 25 04:09:01.018][][loadAndInitializeSam] Error loading SCI_DeleteVmnd function, error: (null)
+[INFO][ 0xF739270][Nov 25 04:09:01.018][][loadAndInitializeSam] loading SCI_SetDescVmnd function
+[INFO][ 0xF739270][Nov 25 04:09:01.018][][loadAndInitializeSam] Error loading SCI_SetDescVmnd function, error: (null)
+[INFO][ 0xF739270][Nov 25 04:09:01.018][][loadAndInitializeSam] loading SCI_SetGuidVmnd function
+[INFO][ 0xF739270][Nov 25 04:09:01.018][][loadAndInitializeSam] Error loading SCI_SetGuidVmnd function, error: (null)
+[INFO][ 0xF739270][Nov 25 04:09:01.018][][loadAndInitializeSam] loading SCI_SetModeAccessVlanVmnd function
+[INFO][ 0xF739270][Nov 25 04:09:01.018][][loadAndInitializeSam] Error loading SCI_SetModeAccessVlanVmnd function, error: (null)
+[INFO][ 0xF739270][Nov 25 04:09:01.018][][loadAndInitializeSam] loading SCI_SetModePrivIsoltdVlanVmnd function
+[INFO][ 0xF739270][Nov 25 04:09:01.018][][loadAndInitializeSam] Error loading SCI_SetModePrivIsoltdVlanVmnd function, error: (null)
+[INFO][ 0xF739270][Nov 25 04:09:01.018][][loadAndInitializeSam] loading SCI_SetModePrivCommVlanVmnd function
+[INFO][ 0xF739270][Nov 25 04:09:01.018][][loadAndInitializeSam] Error loading SCI_SetModePrivCommVlanVmnd function, error: (null)
+[INFO][ 0xF739270][Nov 25 04:09:01.018][][loadAndInitializeSam] loading SCI_SetModePrivPromiscVlanVmnd function
+[INFO][ 0xF739270][Nov 25 04:09:01.018][][loadAndInitializeSam] Error loading SCI_SetModePrivPromiscVlanVmnd function, error: (null)
+[INFO][ 0xF739270][Nov 25 04:09:01.018][][loadAndInitializeSam] loading SCI_SetAccessVlanVmnd function
+[INFO][ 0xF739270][Nov 25 04:09:01.019][][loadAndInitializeSam] Error loading SCI_SetAccessVlanVmnd function, error: (null)
+[INFO][ 0xF739270][Nov 25 04:09:01.019][][loadAndInitializeSam] loading SCI_SetPrivHostAssocVlanVmnd function
+[INFO][ 0xF739270][Nov 25 04:09:01.019][][loadAndInitializeSam] Error loading SCI_SetPrivHostAssocVlanVmnd function, error: (null)
+[INFO][ 0xF739270][Nov 25 04:09:01.019][][loadAndInitializeSam] loading SCI_SetPrivMappVlanVmnd function
+[INFO][ 0xF739270][Nov 25 04:09:01.019][][loadAndInitializeSam] Error loading SCI_SetPrivMappVlanVmnd function, error: (null)
+[INFO][ 0xF739270][Nov 25 04:09:01.019][][loadAndInitializeSam] loading SCI_CreateFND function
+[INFO][ 0xF739270][Nov 25 04:09:01.019][][loadAndInitializeSam] Error loading SCI_CreateFND function, error: (null)
+[INFO][ 0xF739270][Nov 25 04:09:01.019][][loadAndInitializeSam] loading SCI_DeleteFND function
+[INFO][ 0xF739270][Nov 25 04:09:01.019][][loadAndInitializeSam] Error loading SCI_DeleteFND function, error: (null)
+[INFO][ 0xF739270][Nov 25 04:09:01.019][][loadAndInitializeSam] loading SCI_SetPrimaryVlanFND function
+[INFO][ 0xF739270][Nov 25 04:09:01.019][][loadAndInitializeSam] Error loading SCI_SetPrimaryVlanFND function, error: (null)
+[INFO][ 0xF739270][Nov 25 04:09:01.019][][loadAndInitializeSam] loading SCI_CreateVmndPool function
+[INFO][ 0xF739270][Nov 25 04:09:01.019][][loadAndInitializeSam] Error loading SCI_CreateVmndPool function, error: (null)
+[INFO][ 0xF739270][Nov 25 04:09:01.019][][loadAndInitializeSam] loading SCI_DeleteVmndPool function
+[INFO][ 0xF739270][Nov 25 04:09:01.019][][loadAndInitializeSam] Error loading SCI_DeleteVmndPool function, error: (null)
+[INFO][ 0xF739270][Nov 25 04:09:01.019][][loadAndInitializeSam] loading SCI_VmndPoolMemberShip function
+[INFO][ 0xF739270][Nov 25 04:09:01.019][][loadAndInitializeSam] Error loading SCI_VmndPoolMemberShip function, error: (null)
+[INFO][ 0xF739270][Nov 25 04:09:01.019][][loadAndInitializeSam] loading SCI_SetVmndVlanModePrimary function
+[INFO][ 0xF739270][Nov 25 04:09:01.019][][loadAndInitializeSam] Error loading SCI_SetVmndVlanModePrimary function, error: (null)
+[INFO][ 0xF739270][Nov 25 04:09:01.019][][loadAndInitializeSam] loading SCI_SetVmndPrimaryVlan function
+[INFO][ 0xF739270][Nov 25 04:09:01.019][][loadAndInitializeSam] Error loading SCI_SetVmndPrimaryVlan function, error: (null)
+[INFO][ 0xF739270][Nov 25 04:09:01.019][][loadAndInitializeSam] loading SCI_RemoveVmndPool function
+[INFO][ 0xF739270][Nov 25 04:09:01.019][][loadAndInitializeSam] Error loading SCI_RemoveVmndPool function, error: (null)
+[INFO][ 0xF739270][Nov 25 04:09:01.019][][loadAndInitializeSam] loading SCI_ConfigureExtVMServerWithTcpPort function
+[INFO][ 0xF739270][Nov 25 04:09:01.019][][loadAndInitializeSam] loading SCI_getExtVMServerVersionWithTcpPort function
+[INFO][ 0xF739270][Nov 25 04:09:01.019][][loadAndInitializeSam] Error loading SCI_getExtVMServerVersionWithTcpPort function, error: (null)
+[INFO][ 0xF739270][Nov 25 04:09:01.019][][loadAndInitializeSam] loading SCI_SetFlowPP function
+[INFO][ 0xF739270][Nov 25 04:09:01.019][][loadAndInitializeSam] Error loading SCI_SetFlowPP function, error: (null)
+[INFO][ 0xF739270][Nov 25 04:09:01.019][][loadAndInitializeSam] loading SCI_RemovePrivHostAssocVlanVmnd function
+[INFO][ 0xF739270][Nov 25 04:09:01.019][][loadAndInitializeSam] Error loading SCI_RemovePrivHostAssocVlanVmnd function, error: (null)
+[INFO][ 0xF739270][Nov 25 04:09:01.019][][loadAndInitializeSam] loading SCI_registerMib function
+[INFO][ 0xF739270][Nov 25 04:09:01.019][][loadAndInitializeSam] loading SCI_sendSnmpNotification function
+[INFO][ 0xF739270][Nov 25 04:09:01.019][][loadAndInitializeSam] loading SCI_snmpLoadUnloadSamMibModules function
+[INFO][ 0xF739270][Nov 25 04:09:01.019][][loadAndInitializeSam] loading SCI_isEthEndNodeModeEnabled function
+[INFO][ 0xF739270][Nov 25 04:09:01.019][][loadAndInitializeSam] loading SCI_isFcEndNodeModeEnabled function
+[INFO][ 0xF739270][Nov 25 04:09:01.019][][loadAndInitializeSam] loading SCI_getSwitchFru function
+[INFO][ 0xF739270][Nov 25 04:09:01.019][][loadAndInitializeSam] loading SCI_getCardInventory function
+[INFO][ 0xF739270][Nov 25 04:09:01.019][][loadAndInitializeSam] loading SCI_freeCardInventory function
+[INFO][ 0xF739270][Nov 25 04:09:01.019][][loadAndInitializeSam] loading SCI_getPortInventory function
+[INFO][ 0xF739270][Nov 25 04:09:01.019][][loadAndInitializeSam] loading SCI_getExtendedEthPortInventory function
+[INFO][ 0xF739270][Nov 25 04:09:01.019][][loadAndInitializeSam] loading SCI_freePortInventory function
+[INFO][ 0xF739270][Nov 25 04:09:01.019][][loadAndInitializeSam] loading SCI_getVLANInventory function
+[INFO][ 0xF739270][Nov 25 04:09:01.019][][loadAndInitializeSam] loading SCI_freeVLANInventory function
+[INFO][ 0xF739270][Nov 25 04:09:01.019][][loadAndInitializeSam] loading SCI_getAllowedVLANs function
+[INFO][ 0xF739270][Nov 25 04:09:01.019][][loadAndInitializeSam] loading SCI_freeAllowedVLANs function
+[INFO][ 0xF739270][Nov 25 04:09:01.019][][loadAndInitializeSam] loading SCI_getVSANInventory function
+[INFO][ 0xF739270][Nov 25 04:09:01.019][][loadAndInitializeSam] loading SCI_freeVSANInventory function
+[INFO][ 0xF739270][Nov 25 04:09:01.019][][loadAndInitializeSam] loading SCI_getAllowedVSANs function
+[INFO][ 0xF739270][Nov 25 04:09:01.019][][loadAndInitializeSam] loading SCI_freeAllowedVSANs function
+[INFO][ 0xF739270][Nov 25 04:09:01.019][][loadAndInitializeSam] loading SCI_getPeerInfo function
+[INFO][ 0xF739270][Nov 25 04:09:01.019][][loadAndInitializeSam] loading SCI_GetVlanPortCount function
+[INFO][ 0xF739270][Nov 25 04:09:01.019][][loadAndInitializeSam] loading SCI_GetVlanPortCountVlanComp function
+[INFO][ 0xF739270][Nov 25 04:09:01.019][][loadAndInitializeSam] loading SCI_GetStaticMacAddressTableEntries function
+[INFO][ 0xF739270][Nov 25 04:09:01.019][][loadAndInitializeSam] loading SCI_freeStaticMacAddressTableEntries function
+[INFO][ 0xF739270][Nov 25 04:09:01.019][][loadAndInitializeSam] loading SCI_getSpanInventory function
+[INFO][ 0xF739270][Nov 25 04:09:01.019][][loadAndInitializeSam] loading SCI_getAllSpanInventory function
+[INFO][ 0xF739270][Nov 25 04:09:01.019][][loadAndInitializeSam] loading SCI_freeSpanInventory function
+[INFO][ 0xF739270][Nov 25 04:09:01.019][][loadAndInitializeSam] loading SCI_getXcvrInventory function
+[INFO][ 0xF739270][Nov 25 04:09:01.019][][loadAndInitializeSam] loading SCI_getRemoteXcvrInfo function
+[INFO][ 0xF739270][Nov 25 04:09:01.019][][loadAndInitializeSam] loading SCI_getPrivateVLANInventory function
+[INFO][ 0xF739270][Nov 25 04:09:01.019][][loadAndInitializeSam] loading SCI_freePrivateVLANInventory function
+[INFO][ 0xF739270][Nov 25 04:09:01.019][][loadAndInitializeSam] loading SCI_freeXcvrInventory function
+[INFO][ 0xF739270][Nov 25 04:09:01.019][][loadAndInitializeSam] loading SCI_getMuxSwIntfs function
+[INFO][ 0xF739270][Nov 25 04:09:01.019][][loadAndInitializeSam] loading SCI_getMuxSwIntfs_v2 function
+[INFO][ 0xF739270][Nov 25 04:09:01.019][][loadAndInitializeSam] loading SCI_FreeMuxSwIntfs function
+[INFO][ 0xF739270][Nov 25 04:09:01.019][][loadAndInitializeSam] loading SCI_getPortEthMode function
+[INFO][ 0xF739270][Nov 25 04:09:01.019][][loadAndInitializeSam] loading SCI_GetPortDesc function
+[INFO][ 0xF739270][Nov 25 04:09:01.019][][loadAndInitializeSam] loading SCI_GetPortRole function
+[INFO][ 0xF739270][Nov 25 04:09:01.019][][loadAndInitializeSam] loading SCI_validateEthPortChannel function
+[INFO][ 0xF739270][Nov 25 04:09:01.019][][loadAndInitializeSam] loading SCI_getEthPortChannelInfo function
+[INFO][ 0xF739270][Nov 25 04:09:01.019][][loadAndInitializeSam] loading SCI_getModuleFlexPortTypes function
+[INFO][ 0xF739270][Nov 25 04:09:01.019][][loadAndInitializeSam] loading SCI_freeFlexPortInventory function
+[INFO][ 0xF739270][Nov 25 04:09:01.019][][loadAndInitializeSam] loading SCI_NppmRequestVifSet function
+[INFO][ 0xF739270][Nov 25 04:09:01.019][][loadAndInitializeSam] Error loading SCI_NppmRequestVifSet function, error: (null)
+[INFO][ 0xF739270][Nov 25 04:09:01.019][][loadAndInitializeSam] loading SCI_getPortChannelForInterface function
+[INFO][ 0xF739270][Nov 25 04:09:01.019][][loadAndInitializeSam] loading SCI_getRemoteXcvrInventory function
+[INFO][ 0xF739270][Nov 25 04:09:01.019][][loadAndInitializeSam] loading SCI_getXcvrType function
+[INFO][ 0xF739270][Nov 25 04:09:01.019][][loadAndInitializeSam] loading SCI_getPortAdminState function
+[INFO][ 0xF739270][Nov 25 04:09:01.019][][loadAndInitializeSam] Error loading SCI_getPortAdminState function, error: (null)
+[INFO][ 0xF739270][Nov 25 04:09:01.019][][loadAndInitializeSam] loading SCI_getPortAdminSpeed function
+[INFO][ 0xF739270][Nov 25 04:09:01.019][][loadAndInitializeSam] loading SCI_freeZoneSet function
+[INFO][ 0xF739270][Nov 25 04:09:01.019][][loadAndInitializeSam] loading SCI_getActiveZoneSet function
+[INFO][ 0xF739270][Nov 25 04:09:01.019][][loadAndInitializeSam] loading SCI_getConfigZoneSet function
+[INFO][ 0xF739270][Nov 25 04:09:01.019][][loadAndInitializeSam] loading SCI_getZoneSetByName function
+[INFO][ 0xF739270][Nov 25 04:09:01.019][][loadAndInitializeSam] loading SCI_getAllZones function
+[INFO][ 0xF739270][Nov 25 04:09:01.019][][loadAndInitializeSam] loading SCI_getZoneCount function
+[INFO][ 0xF739270][Nov 25 04:09:01.019][][loadAndInitializeSam] loading SCI_getAllNetflowInventory function
+[INFO][ 0xF739270][Nov 25 04:09:01.019][][loadAndInitializeSam] Error loading SCI_getAllNetflowInventory function, error: (null)
+[INFO][ 0xF739270][Nov 25 04:09:01.019][][loadAndInitializeSam] loading SCI_freeNetflowInventory function
+[INFO][ 0xF739270][Nov 25 04:09:01.019][][loadAndInitializeSam] Error loading SCI_freeNetflowInventory function, error: (null)
+[INFO][ 0xF739270][Nov 25 04:09:01.019][][loadAndInitializeSam] loading SCI_getNetflowIntfInventory function
+[INFO][ 0xF739270][Nov 25 04:09:01.019][][loadAndInitializeSam] Error loading SCI_getNetflowIntfInventory function, error: (null)
+[INFO][ 0xF739270][Nov 25 04:09:01.019][][loadAndInitializeSam] loading SCI_freeNetflowIntfInventory function
+[INFO][ 0xF739270][Nov 25 04:09:01.019][][loadAndInitializeSam] Error loading SCI_freeNetflowIntfInventory function, error: (null)
+[INFO][ 0xF739270][Nov 25 04:09:01.019][][loadAndInitializeSam] loading SCI_getUdldInventory function
+[INFO][ 0xF739270][Nov 25 04:09:01.019][][loadAndInitializeSam] Error loading SCI_getUdldInventory function, error: (null)
+[INFO][ 0xF739270][Nov 25 04:09:01.019][][loadAndInitializeSam] loading SCI_getAllUdldInventory function
+[INFO][ 0xF739270][Nov 25 04:09:01.019][][loadAndInitializeSam] Error loading SCI_getAllUdldInventory function, error: (null)
+[INFO][ 0xF739270][Nov 25 04:09:01.019][][loadAndInitializeSam] loading SCI_freeUdldInventory function
+[INFO][ 0xF739270][Nov 25 04:09:01.019][][loadAndInitializeSam] Error loading SCI_freeUdldInventory function, error: (null)
+[INFO][ 0xF739270][Nov 25 04:09:01.019][][loadAndInitializeSam] loading SCI_getExtendedFcPortInventory function
+[INFO][ 0xF739270][Nov 25 04:09:01.019][][loadAndInitializeSam] loading SCI_getAllowedPVLANs function
+[INFO][ 0xF739270][Nov 25 04:09:01.019][][loadAndInitializeSam] loading SCI_freeAllowedPVLANs function
+[INFO][ 0xF739270][Nov 25 04:09:01.019][][loadAndInitializeSam] loading SCI_getFiInfo function
+[INFO][ 0xF739270][Nov 25 04:09:01.019][][loadAndInitializeSam] loading SCI_freeFiInfo function
+[INFO][ 0xF739270][Nov 25 04:09:01.019][][loadAndInitializeSam] loading SCI_getFiInfoV2 function
+[INFO][ 0xF739270][Nov 25 04:09:01.019][][loadAndInitializeSam] loading SCI_freeFiInfoV2 function
+[INFO][ 0xF739270][Nov 25 04:09:01.019][][loadAndInitializeSam] loading SCI_freeEthPortChannelInFo function
+[INFO][ 0xF739270][Nov 25 04:09:01.019][][loadAndInitializeSam] loading SCI_GetInterfaceMode function
+[INFO][ 0xF739270][Nov 25 04:09:01.019][][loadAndInitializeSam] loading SCI_GetInterfaceDetails function
+[INFO][ 0xF739270][Nov 25 04:09:01.019][][loadAndInitializeSam] loading SCI_getPfcMmuBuffer function
+[INFO][ 0xF739270][Nov 25 04:09:01.019][][loadAndInitializeSam] Error loading SCI_getPfcMmuBuffer function, error: (null)
+[INFO][ 0xF739270][Nov 25 04:09:01.019][][loadAndInitializeSam] loading SCI_getFcPortChannelInventory function
+[INFO][ 0xF739270][Nov 25 04:09:01.019][][loadAndInitializeSam] loading SCI_getReservedVlan function
+[INFO][ 0xF739270][Nov 25 04:09:01.019][][loadAndInitializeSam] loading SCI_fcoe_vlan_inventory function
+[INFO][ 0xF739270][Nov 25 04:09:01.019][][loadAndInitializeSam] loading SCI_freeMacsecStateInfoInventory function
+[INFO][ 0xF739270][Nov 25 04:09:01.019][][loadAndInitializeSam] loading SCI_getMacsecState function
+[INFO][ 0xF739270][Nov 25 04:09:01.019][][loadAndInitializeSam] loading SCI_getErspanInventory function
+[INFO][ 0xF739270][Nov 25 04:09:01.019][][loadAndInitializeSam] loading SCI_getAllErspanInventory function
+[INFO][ 0xF739270][Nov 25 04:09:01.019][][loadAndInitializeSam] loading SCI_freeErspanInventory function
+[INFO][ 0xF739270][Nov 25 04:09:01.019][][loadAndInitializeSam] loading SCI_getErspanSviInventory function
+[INFO][ 0xF739270][Nov 25 04:09:01.019][][loadAndInitializeSam] Error loading SCI_getErspanSviInventory function, error: (null)
+[INFO][ 0xF739270][Nov 25 04:09:01.019][][loadAndInitializeSam] loading SCI_getAllErspanSviInventory function
+[INFO][ 0xF739270][Nov 25 04:09:01.019][][loadAndInitializeSam] Error loading SCI_getAllErspanSviInventory function, error: (null)
+[INFO][ 0xF739270][Nov 25 04:09:01.019][][loadAndInitializeSam] loading SCI_freeErspanSviInventory function
+[INFO][ 0xF739270][Nov 25 04:09:01.019][][loadAndInitializeSam] Error loading SCI_freeErspanSviInventory function, error: (null)
+[INFO][ 0xF739270][Nov 25 04:09:01.019][][loadAndInitializeSam] loading SCI_ConfigureClassMap function
+[INFO][ 0xF739270][Nov 25 04:09:01.019][][loadAndInitializeSam] Error loading SCI_ConfigureClassMap function, error: (null)
+[INFO][ 0xF739270][Nov 25 04:09:01.019][][loadAndInitializeSam] loading SCI_ConfigurePolicyMap function
+[INFO][ 0xF739270][Nov 25 04:09:01.019][][loadAndInitializeSam] Error loading SCI_ConfigurePolicyMap function, error: (null)
+[INFO][ 0xF739270][Nov 25 04:09:01.019][][loadAndInitializeSam] loading SCI_DeletePolicyMap function
+[INFO][ 0xF739270][Nov 25 04:09:01.019][][loadAndInitializeSam] Error loading SCI_DeletePolicyMap function, error: (null)
+[INFO][ 0xF739270][Nov 25 04:09:01.019][][loadAndInitializeSam] loading SCI_ApplySystemPolicy function
+[INFO][ 0xF739270][Nov 25 04:09:01.019][][loadAndInitializeSam] Error loading SCI_ApplySystemPolicy function, error: (null)
+[INFO][ 0xF739270][Nov 25 04:09:01.019][][loadAndInitializeSam] loading SCI_AssignEgressPolicyMap function
+[INFO][ 0xF739270][Nov 25 04:09:01.019][][loadAndInitializeSam] Error loading SCI_AssignEgressPolicyMap function, error: (null)
+[INFO][ 0xF739270][Nov 25 04:09:01.019][][loadAndInitializeSam] loading SCI_ResetEgressPolicyMap function
+[INFO][ 0xF739270][Nov 25 04:09:01.019][][loadAndInitializeSam] Error loading SCI_ResetEgressPolicyMap function, error: (null)
+[INFO][ 0xF739270][Nov 25 04:09:01.019][][loadAndInitializeSam] loading SCI_AssignIngressPolicyMap function
+[INFO][ 0xF739270][Nov 25 04:09:01.019][][loadAndInitializeSam] Error loading SCI_AssignIngressPolicyMap function, error: (null)
+[INFO][ 0xF739270][Nov 25 04:09:01.019][][loadAndInitializeSam] loading SCI_ResetIngressPolicyMap function
+[INFO][ 0xF739270][Nov 25 04:09:01.020][][loadAndInitializeSam] Error loading SCI_ResetIngressPolicyMap function, error: (null)
+[INFO][ 0xF739270][Nov 25 04:09:01.020][][loadAndInitializeSam] loading SCI_SetIntfCos function
+[INFO][ 0xF739270][Nov 25 04:09:01.020][][loadAndInitializeSam] Error loading SCI_SetIntfCos function, error: (null)
+[INFO][ 0xF739270][Nov 25 04:09:01.020][][loadAndInitializeSam] loading SCI_ResetIntfCos function
+[INFO][ 0xF739270][Nov 25 04:09:01.020][][loadAndInitializeSam] Error loading SCI_ResetIntfCos function, error: (null)
+[INFO][ 0xF739270][Nov 25 04:09:01.020][][loadAndInitializeSam] loading SCI_SetRateLimit function
+[INFO][ 0xF739270][Nov 25 04:09:01.020][][loadAndInitializeSam] Error loading SCI_SetRateLimit function, error: (null)
+[INFO][ 0xF739270][Nov 25 04:09:01.020][][loadAndInitializeSam] loading SCI_ResetRateLimit function
+[INFO][ 0xF739270][Nov 25 04:09:01.020][][loadAndInitializeSam] Error loading SCI_ResetRateLimit function, error: (null)
+[INFO][ 0xF739270][Nov 25 04:09:01.020][][loadAndInitializeSam] loading SCI_SetFexQueueLimit function
+[INFO][ 0xF739270][Nov 25 04:09:01.020][][loadAndInitializeSam] Error loading SCI_SetFexQueueLimit function, error: (null)
+[INFO][ 0xF739270][Nov 25 04:09:01.020][][loadAndInitializeSam] loading SCI_SetQoSGlobalECN function
+[INFO][ 0xF739270][Nov 25 04:09:01.020][][loadAndInitializeSam] Error loading SCI_SetQoSGlobalECN function, error: (null)
+[INFO][ 0xF739270][Nov 25 04:09:01.020][][loadAndInitializeSam] loading SCI_SetSlowDrainForPorts function
+[INFO][ 0xF739270][Nov 25 04:09:01.020][][loadAndInitializeSam] loading SCI_UnsetSlowDrainForPorts function
+[INFO][ 0xF739270][Nov 25 04:09:01.020][][loadAndInitializeSam] loading SCI_SetSlowDrainForFex function
+[INFO][ 0xF739270][Nov 25 04:09:01.020][][loadAndInitializeSam] loading SCI_ConfigureNppmProfileSet function
+[INFO][ 0xF739270][Nov 25 04:09:01.020][][loadAndInitializeSam] Error loading SCI_ConfigureNppmProfileSet function, error: (null)
+[INFO][ 0xF739270][Nov 25 04:09:01.020][][loadAndInitializeSam] loading SCI_GetPortProfileInv function
+[INFO][ 0xF739270][Nov 25 04:09:01.020][][loadAndInitializeSam] Error loading SCI_GetPortProfileInv function, error: (null)
+[INFO][ 0xF739270][Nov 25 04:09:01.020][][loadAndInitializeSam] loading SCI_FreePortProfileInv function
+[INFO][ 0xF739270][Nov 25 04:09:01.020][][loadAndInitializeSam] Error loading SCI_FreePortProfileInv function, error: (null)
+[INFO][ 0xF739270][Nov 25 04:09:01.020][][loadAndInitializeSam] loading SCI_GetPortProfileBriefInv function
+[INFO][ 0xF739270][Nov 25 04:09:01.020][][loadAndInitializeSam] Error loading SCI_GetPortProfileBriefInv function, error: (null)
+[INFO][ 0xF739270][Nov 25 04:09:01.020][][loadAndInitializeSam] loading SCI_FreePortProfileBriefInv function
+[INFO][ 0xF739270][Nov 25 04:09:01.020][][loadAndInitializeSam] Error loading SCI_FreePortProfileBriefInv function, error: (null)
+[INFO][ 0xF739270][Nov 25 04:09:01.020][][loadAndInitializeSam] loading SCI_CreatePortProfile function
+[INFO][ 0xF739270][Nov 25 04:09:01.020][][loadAndInitializeSam] Error loading SCI_CreatePortProfile function, error: (null)
+[INFO][ 0xF739270][Nov 25 04:09:01.020][][loadAndInitializeSam] loading SCI_DeletePortProfile function
+[INFO][ 0xF739270][Nov 25 04:09:01.020][][loadAndInitializeSam] Error loading SCI_DeletePortProfile function, error: (null)
+[INFO][ 0xF739270][Nov 25 04:09:01.020][][loadAndInitializeSam] loading SCI_SetPortProfileMaxPorts function
+[INFO][ 0xF739270][Nov 25 04:09:01.020][][loadAndInitializeSam] Error loading SCI_SetPortProfileMaxPorts function, error: (null)
+[INFO][ 0xF739270][Nov 25 04:09:01.020][][loadAndInitializeSam] loading SCI_SetPortProfileDescription function
+[INFO][ 0xF739270][Nov 25 04:09:01.020][][loadAndInitializeSam] Error loading SCI_SetPortProfileDescription function, error: (null)
+[INFO][ 0xF739270][Nov 25 04:09:01.020][][loadAndInitializeSam] loading SCI_SetPortProfileSyncState function
+[INFO][ 0xF739270][Nov 25 04:09:01.020][][loadAndInitializeSam] Error loading SCI_SetPortProfileSyncState function, error: (null)
+[INFO][ 0xF739270][Nov 25 04:09:01.020][][loadAndInitializeSam] loading SCI_GetPortProfileSyncState function
+[INFO][ 0xF739270][Nov 25 04:09:01.020][][loadAndInitializeSam] Error loading SCI_GetPortProfileSyncState function, error: (null)
+[INFO][ 0xF739270][Nov 25 04:09:01.020][][loadAndInitializeSam] loading SCI_SetClusterState function
+[INFO][ 0xF739270][Nov 25 04:09:01.020][][loadAndInitializeSam] loading SCI_MarkPortProfileConfigDone function
+[INFO][ 0xF739270][Nov 25 04:09:01.020][][loadAndInitializeSam] Error loading SCI_MarkPortProfileConfigDone function, error: (null)
+[INFO][ 0xF739270][Nov 25 04:09:01.020][][loadAndInitializeSam] loading SCI_GetGarbageCollectionState function
+[INFO][ 0xF739270][Nov 25 04:09:01.020][][loadAndInitializeSam] Error loading SCI_GetGarbageCollectionState function, error: (null)
+[INFO][ 0xF739270][Nov 25 04:09:01.020][][loadAndInitializeSam] loading SCI_GetDynamicPortProfileInv function
+[INFO][ 0xF739270][Nov 25 04:09:01.020][][loadAndInitializeSam] Error loading SCI_GetDynamicPortProfileInv function, error: (null)
+[INFO][ 0xF739270][Nov 25 04:09:01.020][][loadAndInitializeSam] loading SCI_SetPPGuid function
+[INFO][ 0xF739270][Nov 25 04:09:01.020][][loadAndInitializeSam] Error loading SCI_SetPPGuid function, error: (null)
+[INFO][ 0xF739270][Nov 25 04:09:01.020][][loadAndInitializeSam] loading SCI_GetPortProfileNetflowInv function
+[INFO][ 0xF739270][Nov 25 04:09:01.020][][loadAndInitializeSam] Error loading SCI_GetPortProfileNetflowInv function, error: (null)
+[INFO][ 0xF739270][Nov 25 04:09:01.020][][loadAndInitializeSam] loading SCI_FreePortProfileNetflowInv function
+[INFO][ 0xF739270][Nov 25 04:09:01.020][][loadAndInitializeSam] Error loading SCI_FreePortProfileNetflowInv function, error: (null)
+[INFO][ 0xF739270][Nov 25 04:09:01.020][][loadAndInitializeSam] loading SCI_cli_register_cmd function
+[INFO][ 0xF739270][Nov 25 04:09:01.020][][loadAndInitializeSam] Error loading SCI_cli_register_cmd function, error: (null)
+[INFO][ 0xF739270][Nov 25 04:09:01.020][][loadAndInitializeSam] loading SCI_cli_register_exit_cmd function
+[INFO][ 0xF739270][Nov 25 04:09:01.020][][loadAndInitializeSam] Error loading SCI_cli_register_exit_cmd function, error: (null)
+[INFO][ 0xF739270][Nov 25 04:09:01.020][][loadAndInitializeSam] loading SCI_initSamCli function
+[INFO][ 0xF739270][Nov 25 04:09:01.020][][loadAndInitializeSam] Error loading SCI_initSamCli function, error: (null)
+[INFO][ 0xF739270][Nov 25 04:09:01.020][][loadAndInitializeSam] loading SCI_cli_vcmd_printf function
+[INFO][ 0xF739270][Nov 25 04:09:01.020][][loadAndInitializeSam] Error loading SCI_cli_vcmd_printf function, error: (null)
+[INFO][ 0xF739270][Nov 25 04:09:01.020][][loadAndInitializeSam] loading SCI_cli_flush function
+[INFO][ 0xF739270][Nov 25 04:09:01.020][][loadAndInitializeSam] Error loading SCI_cli_flush function, error: (null)
+[INFO][ 0xF739270][Nov 25 04:09:01.020][][loadAndInitializeSam] loading SCI_cli_close_output function
+[INFO][ 0xF739270][Nov 25 04:09:01.020][][loadAndInitializeSam] Error loading SCI_cli_close_output function, error: (null)
+[INFO][ 0xF739270][Nov 25 04:09:01.020][][loadAndInitializeSam] loading SCI_cli_get_output function
+[INFO][ 0xF739270][Nov 25 04:09:01.020][][loadAndInitializeSam] Error loading SCI_cli_get_output function, error: (null)
+[INFO][ 0xF739270][Nov 25 04:09:01.020][][loadAndInitializeSam] loading SCI_cli_set_output function
+[INFO][ 0xF739270][Nov 25 04:09:01.020][][loadAndInitializeSam] Error loading SCI_cli_set_output function, error: (null)
+[INFO][ 0xF739270][Nov 25 04:09:01.020][][loadAndInitializeSam] loading SCI_cli_iget_integer function
+[INFO][ 0xF739270][Nov 25 04:09:01.020][][loadAndInitializeSam] Error loading SCI_cli_iget_integer function, error: (null)
+[INFO][ 0xF739270][Nov 25 04:09:01.020][][loadAndInitializeSam] loading SCI_cli_iget_uinteger function
+[INFO][ 0xF739270][Nov 25 04:09:01.020][][loadAndInitializeSam] Error loading SCI_cli_iget_uinteger function, error: (null)
+[INFO][ 0xF739270][Nov 25 04:09:01.020][][loadAndInitializeSam] loading SCI_cli_iget_ulonglong function
+[INFO][ 0xF739270][Nov 25 04:09:01.020][][loadAndInitializeSam] Error loading SCI_cli_iget_ulonglong function, error: (null)
+[INFO][ 0xF739270][Nov 25 04:09:01.020][][loadAndInitializeSam] loading SCI_cli_iget_longlong function
+[INFO][ 0xF739270][Nov 25 04:09:01.020][][loadAndInitializeSam] Error loading SCI_cli_iget_longlong function, error: (null)
+[INFO][ 0xF739270][Nov 25 04:09:01.020][][loadAndInitializeSam] loading SCI_cli_iget_string function
+[INFO][ 0xF739270][Nov 25 04:09:01.020][][loadAndInitializeSam] Error loading SCI_cli_iget_string function, error: (null)
+[INFO][ 0xF739270][Nov 25 04:09:01.020][][loadAndInitializeSam] loading SCI_cli_iget_float function
+[INFO][ 0xF739270][Nov 25 04:09:01.020][][loadAndInitializeSam] Error loading SCI_cli_iget_float function, error: (null)
+[INFO][ 0xF739270][Nov 25 04:09:01.020][][loadAndInitializeSam] loading SCI_cli_iget_ethernet function
+[INFO][ 0xF739270][Nov 25 04:09:01.020][][loadAndInitializeSam] Error loading SCI_cli_iget_ethernet function, error: (null)
+[INFO][ 0xF739270][Nov 25 04:09:01.020][][loadAndInitializeSam] loading SCI_cli_iget_wwn function
+[INFO][ 0xF739270][Nov 25 04:09:01.020][][loadAndInitializeSam] Error loading SCI_cli_iget_wwn function, error: (null)
+[INFO][ 0xF739270][Nov 25 04:09:01.020][][loadAndInitializeSam] loading SCI_cli_iget_ipaddr function
+[INFO][ 0xF739270][Nov 25 04:09:01.020][][loadAndInitializeSam] Error loading SCI_cli_iget_ipaddr function, error: (null)
+[INFO][ 0xF739270][Nov 25 04:09:01.020][][loadAndInitializeSam] loading SCI_cli_iget_ipv6addr function
+[INFO][ 0xF739270][Nov 25 04:09:01.020][][loadAndInitializeSam] Error loading SCI_cli_iget_ipv6addr function, error: (null)
+[INFO][ 0xF739270][Nov 25 04:09:01.020][][loadAndInitializeSam] loading SCI_cli_iget_fileuri function
+[INFO][ 0xF739270][Nov 25 04:09:01.020][][loadAndInitializeSam] Error loading SCI_cli_iget_fileuri function, error: (null)
+[INFO][ 0xF739270][Nov 25 04:09:01.020][][loadAndInitializeSam] loading SCI_cli_iget_str_integer function
+[INFO][ 0xF739270][Nov 25 04:09:01.020][][loadAndInitializeSam] Error loading SCI_cli_iget_str_integer function, error: (null)
+[INFO][ 0xF739270][Nov 25 04:09:01.020][][loadAndInitializeSam] loading SCI_cli_iget_str_uinteger function
+[INFO][ 0xF739270][Nov 25 04:09:01.020][][loadAndInitializeSam] Error loading SCI_cli_iget_str_uinteger function, error: (null)
+[INFO][ 0xF739270][Nov 25 04:09:01.020][][loadAndInitializeSam] loading SCI_cli_iget_str_longlong function
+[INFO][ 0xF739270][Nov 25 04:09:01.020][][loadAndInitializeSam] Error loading SCI_cli_iget_str_longlong function, error: (null)
+[INFO][ 0xF739270][Nov 25 04:09:01.020][][loadAndInitializeSam] loading SCI_cli_iget_str_ulonglong function
+[INFO][ 0xF739270][Nov 25 04:09:01.020][][loadAndInitializeSam] Error loading SCI_cli_iget_str_ulonglong function, error: (null)
+[INFO][ 0xF739270][Nov 25 04:09:01.020][][loadAndInitializeSam] loading SCI_cli_iget_str_string function
+[INFO][ 0xF739270][Nov 25 04:09:01.020][][loadAndInitializeSam] Error loading SCI_cli_iget_str_string function, error: (null)
+[INFO][ 0xF739270][Nov 25 04:09:01.020][][loadAndInitializeSam] loading SCI_cli_iget_str_float function
+[INFO][ 0xF739270][Nov 25 04:09:01.021][][loadAndInitializeSam] Error loading SCI_cli_iget_str_float function, error: (null)
+[INFO][ 0xF739270][Nov 25 04:09:01.021][][loadAndInitializeSam] loading SCI_cli_iget_str_ethernet function
+[INFO][ 0xF739270][Nov 25 04:09:01.021][][loadAndInitializeSam] Error loading SCI_cli_iget_str_ethernet function, error: (null)
+[INFO][ 0xF739270][Nov 25 04:09:01.021][][loadAndInitializeSam] loading SCI_cli_iget_str_wwn function
+[INFO][ 0xF739270][Nov 25 04:09:01.021][][loadAndInitializeSam] Error loading SCI_cli_iget_str_wwn function, error: (null)
+[INFO][ 0xF739270][Nov 25 04:09:01.021][][loadAndInitializeSam] loading SCI_cli_iget_str_ipaddr function
+[INFO][ 0xF739270][Nov 25 04:09:01.021][][loadAndInitializeSam] Error loading SCI_cli_iget_str_ipaddr function, error: (null)
+[INFO][ 0xF739270][Nov 25 04:09:01.021][][loadAndInitializeSam] loading SCI_cli_iget_str_ipv6addr function
+[INFO][ 0xF739270][Nov 25 04:09:01.021][][loadAndInitializeSam] Error loading SCI_cli_iget_str_ipv6addr function, error: (null)
+[INFO][ 0xF739270][Nov 25 04:09:01.021][][loadAndInitializeSam] loading SCI_cli_iget_str_fileuri function
+[INFO][ 0xF739270][Nov 25 04:09:01.021][][loadAndInitializeSam] Error loading SCI_cli_iget_str_fileuri function, error: (null)
+[INFO][ 0xF739270][Nov 25 04:09:01.021][][loadAndInitializeSam] loading SCI_cli_range_integer function
+[INFO][ 0xF739270][Nov 25 04:09:01.021][][loadAndInitializeSam] Error loading SCI_cli_range_integer function, error: (null)
+[INFO][ 0xF739270][Nov 25 04:09:01.021][][loadAndInitializeSam] loading SCI_cli_range_uinteger function
+[INFO][ 0xF739270][Nov 25 04:09:01.021][][loadAndInitializeSam] Error loading SCI_cli_range_uinteger function, error: (null)
+[INFO][ 0xF739270][Nov 25 04:09:01.021][][loadAndInitializeSam] loading SCI_cli_range_longlong function
+[INFO][ 0xF739270][Nov 25 04:09:01.021][][loadAndInitializeSam] Error loading SCI_cli_range_longlong function, error: (null)
+[INFO][ 0xF739270][Nov 25 04:09:01.021][][loadAndInitializeSam] loading SCI_cli_range_ulonglong function
+[INFO][ 0xF739270][Nov 25 04:09:01.021][][loadAndInitializeSam] Error loading SCI_cli_range_ulonglong function, error: (null)
+[INFO][ 0xF739270][Nov 25 04:09:01.021][][loadAndInitializeSam] loading SCI_cli_range_string function
+[INFO][ 0xF739270][Nov 25 04:09:01.021][][loadAndInitializeSam] Error loading SCI_cli_range_string function, error: (null)
+[INFO][ 0xF739270][Nov 25 04:09:01.021][][loadAndInitializeSam] loading SCI_cli_range_float function
+[INFO][ 0xF739270][Nov 25 04:09:01.021][][loadAndInitializeSam] Error loading SCI_cli_range_float function, error: (null)
+[INFO][ 0xF739270][Nov 25 04:09:01.021][][loadAndInitializeSam] loading SCI_cli_range_ethernet function
+[INFO][ 0xF739270][Nov 25 04:09:01.021][][loadAndInitializeSam] Error loading SCI_cli_range_ethernet function, error: (null)
+[INFO][ 0xF739270][Nov 25 04:09:01.021][][loadAndInitializeSam] loading SCI_cli_range_wwn function
+[INFO][ 0xF739270][Nov 25 04:09:01.021][][loadAndInitializeSam] Error loading SCI_cli_range_wwn function, error: (null)
+[INFO][ 0xF739270][Nov 25 04:09:01.021][][loadAndInitializeSam] loading SCI_cli_range_ipaddr function
+[INFO][ 0xF739270][Nov 25 04:09:01.021][][loadAndInitializeSam] Error loading SCI_cli_range_ipaddr function, error: (null)
+[INFO][ 0xF739270][Nov 25 04:09:01.021][][loadAndInitializeSam] loading SCI_cli_range_ipv6addr function
+[INFO][ 0xF739270][Nov 25 04:09:01.021][][loadAndInitializeSam] Error loading SCI_cli_range_ipv6addr function, error: (null)
+[INFO][ 0xF739270][Nov 25 04:09:01.021][][loadAndInitializeSam] loading SCI_cli_range_fileuri function
+[INFO][ 0xF739270][Nov 25 04:09:01.021][][loadAndInitializeSam] Error loading SCI_cli_range_fileuri function, error: (null)
+[INFO][ 0xF739270][Nov 25 04:09:01.021][][loadAndInitializeSam] loading SCI_cli_range_uuidprefix function
+[INFO][ 0xF739270][Nov 25 04:09:01.021][][loadAndInitializeSam] Error loading SCI_cli_range_uuidprefix function, error: (null)
+[INFO][ 0xF739270][Nov 25 04:09:01.021][][loadAndInitializeSam] loading SCI_cli_range_uuidsuffix function
+[INFO][ 0xF739270][Nov 25 04:09:01.021][][loadAndInitializeSam] Error loading SCI_cli_range_uuidsuffix function, error: (null)
+[INFO][ 0xF739270][Nov 25 04:09:01.021][][loadAndInitializeSam] loading SCI_cli_range_uuid function
+[INFO][ 0xF739270][Nov 25 04:09:01.021][][loadAndInitializeSam] Error loading SCI_cli_range_uuid function, error: (null)
+[INFO][ 0xF739270][Nov 25 04:09:01.021][][loadAndInitializeSam] loading SCI_cli_iis_set function
+[INFO][ 0xF739270][Nov 25 04:09:01.021][][loadAndInitializeSam] Error loading SCI_cli_iis_set function, error: (null)
+[INFO][ 0xF739270][Nov 25 04:09:01.021][][loadAndInitializeSam] loading SCI_cli_get_ttyname function
+[INFO][ 0xF739270][Nov 25 04:09:01.021][][loadAndInitializeSam] Error loading SCI_cli_get_ttyname function, error: (null)
+[INFO][ 0xF739270][Nov 25 04:09:01.021][][loadAndInitializeSam] loading SCI_cli_get_ttypid function
+[INFO][ 0xF739270][Nov 25 04:09:01.021][][loadAndInitializeSam] Error loading SCI_cli_get_ttypid function, error: (null)
+[INFO][ 0xF739270][Nov 25 04:09:01.021][][loadAndInitializeSam] loading SCI_cli_get_mode_name function
+[INFO][ 0xF739270][Nov 25 04:09:01.021][][loadAndInitializeSam] Error loading SCI_cli_get_mode_name function, error: (null)
+[INFO][ 0xF739270][Nov 25 04:09:01.021][][loadAndInitializeSam] loading SCI_cli_is_user_remote function
+[INFO][ 0xF739270][Nov 25 04:09:01.021][][loadAndInitializeSam] Error loading SCI_cli_is_user_remote function, error: (null)
+[INFO][ 0xF739270][Nov 25 04:09:01.021][][loadAndInitializeSam] loading SCI_register_SCI_cliSessionAnnounceCb function
+[INFO][ 0xF739270][Nov 25 04:09:01.021][][loadAndInitializeSam] loading SCI_waitForCliEvents function
+[INFO][ 0xF739270][Nov 25 04:09:01.021][][loadAndInitializeSam] Error loading SCI_waitForCliEvents function, error: (null)
+[INFO][ 0xF739270][Nov 25 04:09:01.021][][loadAndInitializeSam] loading SCI_cli_get_sessions function
+[INFO][ 0xF739270][Nov 25 04:09:01.021][][loadAndInitializeSam] Error loading SCI_cli_get_sessions function, error: (null)
+[INFO][ 0xF739270][Nov 25 04:09:01.021][][loadAndInitializeSam] loading SCI_cli_has_next_session function
+[INFO][ 0xF739270][Nov 25 04:09:01.021][][loadAndInitializeSam] Error loading SCI_cli_has_next_session function, error: (null)
+[INFO][ 0xF739270][Nov 25 04:09:01.021][][loadAndInitializeSam] loading SCI_cli_get_next_session function
+[INFO][ 0xF739270][Nov 25 04:09:01.021][][loadAndInitializeSam] Error loading SCI_cli_get_next_session function, error: (null)
+[INFO][ 0xF739270][Nov 25 04:09:01.021][][loadAndInitializeSam] loading SCI_cli_free_session_iterator function
+[INFO][ 0xF739270][Nov 25 04:09:01.021][][loadAndInitializeSam] Error loading SCI_cli_free_session_iterator function, error: (null)
+[INFO][ 0xF739270][Nov 25 04:09:01.021][][loadAndInitializeSam] loading SCI_cli_convert_dcos_paraminfo function
+[INFO][ 0xF739270][Nov 25 04:09:01.021][][loadAndInitializeSam] Error loading SCI_cli_convert_dcos_paraminfo function, error: (null)
+[INFO][ 0xF739270][Nov 25 04:09:01.021][][loadAndInitializeSam] loading SCI_cli_retrieve_session_pinfo function
+[INFO][ 0xF739270][Nov 25 04:09:01.021][][loadAndInitializeSam] Error loading SCI_cli_retrieve_session_pinfo function, error: (null)
+[INFO][ 0xF739270][Nov 25 04:09:01.021][][loadAndInitializeSam] loading SCI_cli_convert_dcos_fileuri function
+[INFO][ 0xF739270][Nov 25 04:09:01.021][][loadAndInitializeSam] Error loading SCI_cli_convert_dcos_fileuri function, error: (null)
+[INFO][ 0xF739270][Nov 25 04:09:01.021][][loadAndInitializeSam] loading SCI_cli_convert_dcos_fileuri2vsh function
+[INFO][ 0xF739270][Nov 25 04:09:01.021][][loadAndInitializeSam] Error loading SCI_cli_convert_dcos_fileuri2vsh function, error: (null)
+[INFO][ 0xF739270][Nov 25 04:09:01.021][][loadAndInitializeSam] loading SCI_cli_expand_fileuri function
+[INFO][ 0xF739270][Nov 25 04:09:01.021][][loadAndInitializeSam] Error loading SCI_cli_expand_fileuri function, error: (null)
+[INFO][ 0xF739270][Nov 25 04:09:01.021][][loadAndInitializeSam] loading SCI_cli_append_slash function
+[INFO][ 0xF739270][Nov 25 04:09:01.021][][loadAndInitializeSam] Error loading SCI_cli_append_slash function, error: (null)
+[INFO][ 0xF739270][Nov 25 04:09:01.021][][loadAndInitializeSam] loading SCI_printCommandStatus function
+[INFO][ 0xF739270][Nov 25 04:09:01.021][][loadAndInitializeSam] Error loading SCI_printCommandStatus function, error: (null)
+[INFO][ 0xF739270][Nov 25 04:09:01.021][][loadAndInitializeSam] loading SCI_getShellType function
+[INFO][ 0xF739270][Nov 25 04:09:01.021][][loadAndInitializeSam] Error loading SCI_getShellType function, error: (null)
+[INFO][ 0xF739270][Nov 25 04:09:01.021][][loadAndInitializeSam] loading SCI_printShellType function
+[INFO][ 0xF739270][Nov 25 04:09:01.021][][loadAndInitializeSam] Error loading SCI_printShellType function, error: (null)
+[INFO][ 0xF739270][Nov 25 04:09:01.021][][loadAndInitializeSam] loading SCI_cli_set_cmd_extra_arg function
+[INFO][ 0xF739270][Nov 25 04:09:01.021][][loadAndInitializeSam] Error loading SCI_cli_set_cmd_extra_arg function, error: (null)
+[INFO][ 0xF739270][Nov 25 04:09:01.021][][loadAndInitializeSam] loading SCI_cli_get_user_input function
+[INFO][ 0xF739270][Nov 25 04:09:01.021][][loadAndInitializeSam] Error loading SCI_cli_get_user_input function, error: (null)
+[INFO][ 0xF739270][Nov 25 04:09:01.021][][loadAndInitializeSam] loading SCI_cli_set_dynamic_prompt function
+[INFO][ 0xF739270][Nov 25 04:09:01.021][][loadAndInitializeSam] Error loading SCI_cli_set_dynamic_prompt function, error: (null)
+[INFO][ 0xF739270][Nov 25 04:09:01.021][][loadAndInitializeSam] loading SCI_cli_set_dynamic_chmode function
+[INFO][ 0xF739270][Nov 25 04:09:01.021][][loadAndInitializeSam] Error loading SCI_cli_set_dynamic_chmode function, error: (null)
+[INFO][ 0xF739270][Nov 25 04:09:01.021][][loadAndInitializeSam] loading SCI_callHomeAlert function
+[INFO][ 0xF739270][Nov 25 04:09:01.021][][loadAndInitializeSam] loading SCI_callHomeSetDuplicateMessageThrottling function
+[INFO][ 0xF739270][Nov 25 04:09:01.021][][loadAndInitializeSam] loading SCI_waitForPortAGEvents function
+[INFO][ 0xF739270][Nov 25 04:09:01.021][][loadAndInitializeSam] loading SCI_register_SCI_portStateChangeCb function
+[INFO][ 0xF739270][Nov 25 04:09:01.021][][loadAndInitializeSam] loading SCI_register_SCI_muxPresentCb function
+[INFO][ 0xF739270][Nov 25 04:09:01.022][][loadAndInitializeSam] loading SCI_register_SCI_faPresentCb function
+[INFO][ 0xF739270][Nov 25 04:09:01.022][][loadAndInitializeSam] loading SCI_register_SCI_faPresentUpdatedCb function
+[INFO][ 0xF739270][Nov 25 04:09:01.022][][loadAndInitializeSam] loading SCI_register_SCI_faPresentUpdatedCbV2 function
+[INFO][ 0xF739270][Nov 25 04:09:01.022][][loadAndInitializeSam] loading SCI_register_SCI_muxOnlineCb function
+[INFO][ 0xF739270][Nov 25 04:09:01.022][][loadAndInitializeSam] loading SCI_register_SCI_faOnlineCb function
+[INFO][ 0xF739270][Nov 25 04:09:01.022][][loadAndInitializeSam] loading SCI_register_SCI_muxOfflineCb function
+[INFO][ 0xF739270][Nov 25 04:09:01.022][][loadAndInitializeSam] loading SCI_register_SCI_faOfflineCb function
+[INFO][ 0xF739270][Nov 25 04:09:01.022][][loadAndInitializeSam] loading SCI_register_SCI_faOnlineCb_V2 function
+[INFO][ 0xF739270][Nov 25 04:09:01.022][][loadAndInitializeSam] loading SCI_register_SCI_faOfflineCb_V2 function
+[INFO][ 0xF739270][Nov 25 04:09:01.022][][loadAndInitializeSam] loading SCI_register_SCI_muxImageDownloadCb function
+[INFO][ 0xF739270][Nov 25 04:09:01.022][][loadAndInitializeSam] loading SCI_register_SCI_nppmGetConfigCb function
+[INFO][ 0xF739270][Nov 25 04:09:01.022][][loadAndInitializeSam] loading SCI_register_SCI_nppmVifCreatedCb function
+[INFO][ 0xF739270][Nov 25 04:09:01.022][][loadAndInitializeSam] loading SCI_register_SCI_nppmVifDeletedCb function
+[INFO][ 0xF739270][Nov 25 04:09:01.022][][loadAndInitializeSam] loading SCI_register_SCI_switchCardInvChangeCb function
+[INFO][ 0xF739270][Nov 25 04:09:01.022][][loadAndInitializeSam] loading SCI_register_SCI_nppmVifInvCompleteCb function
+[INFO][ 0xF739270][Nov 25 04:09:01.022][][loadAndInitializeSam] loading SCI_register_SCI_spanStateChangeCb function
+[INFO][ 0xF739270][Nov 25 04:09:01.022][][loadAndInitializeSam] loading SCI_register_SCI_fcEportZoneStateCb function
+[INFO][ 0xF739270][Nov 25 04:09:01.022][][loadAndInitializeSam] loading SCI_register_SCI_firstFlogiSentCb function
+[INFO][ 0xF739270][Nov 25 04:09:01.022][][loadAndInitializeSam] loading SCI_register_SCI_FcPortStateChangeCb function
+[INFO][ 0xF739270][Nov 25 04:09:01.022][][loadAndInitializeSam] loading SCI_register_SCI_switchSERErrorCb function
+[INFO][ 0xF739270][Nov 25 04:09:01.022][][loadAndInitializeSam] loading SCI_register_SCI_udldStateCb function
+[INFO][ 0xF739270][Nov 25 04:09:01.022][][loadAndInitializeSam] loading SCI_register_SCI_vimNeighborPresentCb function
+[INFO][ 0xF739270][Nov 25 04:09:01.022][][loadAndInitializeSam] loading SCI_register_SCI_limitInfoCb function
+[INFO][ 0xF739270][Nov 25 04:09:01.022][][loadAndInitializeSam] loading SCI_register_SCI_UplinkPeerPortStpFaultInfoCb function
+[INFO][ 0xF739270][Nov 25 04:09:01.022][][loadAndInitializeSam] loading SCI_register_SCI_UplinkPeerPortStpFaultInfoV2Cb function
+[INFO][ 0xF739270][Nov 25 04:09:01.022][][loadAndInitializeSam] loading SCI_register_SCI_VethStaticMacLimitCb function
+[INFO][ 0xF739270][Nov 25 04:09:01.022][][loadAndInitializeSam] loading SCI_register_SCI_macsecStateChangeCb function
+[INFO][ 0xF739270][Nov 25 04:09:01.022][][loadAndInitializeSam] loading SCI_setKeyRing function
+[INFO][ 0xF739270][Nov 25 04:09:01.022][][loadAndInitializeSam] Error loading SCI_setKeyRing function, error: (null)
+[INFO][ 0xF739270][Nov 25 04:09:01.022][][loadAndInitializeSam] loading SCI_SetChassisId function
+[INFO][ 0xF739270][Nov 25 04:09:01.022][][loadAndInitializeSam] Error loading SCI_SetChassisId function, error: (null)
+[INFO][ 0xF739270][Nov 25 04:09:01.022][][loadAndInitializeSam] loading SCI_SetChassisIdForFa function
+[INFO][ 0xF739270][Nov 25 04:09:01.022][][loadAndInitializeSam] loading SCI_SetTimeZone function
+[INFO][ 0xF739270][Nov 25 04:09:01.022][][loadAndInitializeSam] loading SCI_SetSummerTimeZone function
+[INFO][ 0xF739270][Nov 25 04:09:01.022][][loadAndInitializeSam] loading SCI_ResetChassisId function
+[INFO][ 0xF739270][Nov 25 04:09:01.022][][loadAndInitializeSam] loading SCI_ResetChassisIdForFa function
+[INFO][ 0xF739270][Nov 25 04:09:01.022][][loadAndInitializeSam] loading SCI_DecommissionChassisId function
+[INFO][ 0xF739270][Nov 25 04:09:01.022][][loadAndInitializeSam] loading SCI_PinRemoteEthInterface function
+[INFO][ 0xF739270][Nov 25 04:09:01.022][][loadAndInitializeSam] loading SCI_PinRemoteEthInterfaceDiag function
+[INFO][ 0xF739270][Nov 25 04:09:01.022][][loadAndInitializeSam] loading SCI_BindVif function
+[INFO][ 0xF739270][Nov 25 04:09:01.022][][loadAndInitializeSam] loading SCI_UnbindVif function
+[INFO][ 0xF739270][Nov 25 04:09:01.022][][loadAndInitializeSam] loading SCI_CreateVif function
+[INFO][ 0xF739270][Nov 25 04:09:01.022][][loadAndInitializeSam] loading SCI_DeleteVif function
+[INFO][ 0xF739270][Nov 25 04:09:01.022][][loadAndInitializeSam] loading SCI_DeleteVifOnly function
+[INFO][ 0xF739270][Nov 25 04:09:01.022][][loadAndInitializeSam] loading SCI_SetPinning function
+[INFO][ 0xF739270][Nov 25 04:09:01.022][][loadAndInitializeSam] loading SCI_SetPinFailureType function
+[INFO][ 0xF739270][Nov 25 04:09:01.022][][loadAndInitializeSam] loading SCI_SetSifVnicId function
+[INFO][ 0xF739270][Nov 25 04:09:01.022][][loadAndInitializeSam] loading SCI_GetChassisInventory function
+[INFO][ 0xF739270][Nov 25 04:09:01.022][][loadAndInitializeSam] loading SCI_FreeChassisInventory function
+[INFO][ 0xF739270][Nov 25 04:09:01.022][][loadAndInitializeSam] loading SCI_GetRemoteEthInventory function
+[INFO][ 0xF739270][Nov 25 04:09:01.022][][loadAndInitializeSam] loading SCI_GetBoundVifs function
+[INFO][ 0xF739270][Nov 25 04:09:01.022][][loadAndInitializeSam] loading SCI_GetRemoteEthPhysEthPortInfo function
+[INFO][ 0xF739270][Nov 25 04:09:01.022][][loadAndInitializeSam] loading SCI_GetBoundVifsForNJ function
+[INFO][ 0xF739270][Nov 25 04:09:01.022][][loadAndInitializeSam] loading SCI_FreeBoundVifInventory function
+[INFO][ 0xF739270][Nov 25 04:09:01.022][][loadAndInitializeSam] loading SCI_GetEthVifInventory function
+[INFO][ 0xF739270][Nov 25 04:09:01.022][][loadAndInitializeSam] loading SCI_GetFcVifInventory function
+[INFO][ 0xF739270][Nov 25 04:09:01.022][][loadAndInitializeSam] loading SCI_GetMaxVifs function
+[INFO][ 0xF739270][Nov 25 04:09:01.022][][loadAndInitializeSam] loading SCI_GetPinningInventory function
+[INFO][ 0xF739270][Nov 25 04:09:01.022][][loadAndInitializeSam] loading SCI_FreePinningInventory function
+[INFO][ 0xF739270][Nov 25 04:09:01.022][][loadAndInitializeSam] loading SCI_EnableLldpTransport function
+[INFO][ 0xF739270][Nov 25 04:09:01.022][][loadAndInitializeSam] loading SCI_DisableLldpTransport function
+[INFO][ 0xF739270][Nov 25 04:09:01.022][][loadAndInitializeSam] loading SCI_MarkUntrusted function
+[INFO][ 0xF739270][Nov 25 04:09:01.022][][loadAndInitializeSam] Error loading SCI_MarkUntrusted function, error: (null)
+[INFO][ 0xF739270][Nov 25 04:09:01.022][][loadAndInitializeSam] loading SCI_MarkTrusted function
+[INFO][ 0xF739270][Nov 25 04:09:01.022][][loadAndInitializeSam] Error loading SCI_MarkTrusted function, error: (null)
+[INFO][ 0xF739270][Nov 25 04:09:01.022][][loadAndInitializeSam] loading SCI_ConfigSwPortNivMode function
+[INFO][ 0xF739270][Nov 25 04:09:01.022][][loadAndInitializeSam] loading SCI_UnconfigSwPortNivMode function
+[INFO][ 0xF739270][Nov 25 04:09:01.022][][loadAndInitializeSam] Error loading SCI_UnconfigSwPortNivMode function, error: (null)
+[INFO][ 0xF739270][Nov 25 04:09:01.022][][loadAndInitializeSam] loading SCI_BindVifWithChannelNo function
+[INFO][ 0xF739270][Nov 25 04:09:01.022][][loadAndInitializeSam] loading SCI_PinRemoteEthInterface_new function
+[INFO][ 0xF739270][Nov 25 04:09:01.022][][loadAndInitializeSam] loading SCI_GetPinningDetails function
+[INFO][ 0xF739270][Nov 25 04:09:01.022][][loadAndInitializeSam] loading SCI_FreePinningInfoInventory function
+[INFO][ 0xF739270][Nov 25 04:09:01.022][][loadAndInitializeSam] loading SCI_PinRemoteEthInterfaceDiag_new function
+[INFO][ 0xF739270][Nov 25 04:09:01.022][][loadAndInitializeSam] loading SCI_getVfcPinningInfo function
+[INFO][ 0xF739270][Nov 25 04:09:01.022][][loadAndInitializeSam] loading SCI_getHifPortPinningInventory function
+[INFO][ 0xF739270][Nov 25 04:09:01.022][][loadAndInitializeSam] loading SCI_freeHifPortPinningInventory function
+[INFO][ 0xF739270][Nov 25 04:09:01.022][][loadAndInitializeSam] loading SCI_ConfigSwHif function
+[INFO][ 0xF739270][Nov 25 04:09:01.022][][loadAndInitializeSam] loading SCI_ConfigSwHifDiag function
+[INFO][ 0xF739270][Nov 25 04:09:01.022][][loadAndInitializeSam] loading SCI_ConfigureMaxVifsIOV function
+[INFO][ 0xF739270][Nov 25 04:09:01.022][][loadAndInitializeSam] loading SCI_DoesRmtEthIntfExists function
+[INFO][ 0xF739270][Nov 25 04:09:01.022][][loadAndInitializeSam] loading SCI_imageOpen function
+[INFO][ 0xF739270][Nov 25 04:09:01.022][][loadAndInitializeSam] loading SCI_imageClose function
+[INFO][ 0xF739270][Nov 25 04:09:01.022][][loadAndInitializeSam] loading SCI_imageName function
+[INFO][ 0xF739270][Nov 25 04:09:01.022][][loadAndInitializeSam] loading SCI_imageVersion function
+[INFO][ 0xF739270][Nov 25 04:09:01.022][][loadAndInitializeSam] loading SCI_imageInterimVersion function
+[INFO][ 0xF739270][Nov 25 04:09:01.022][][loadAndInitializeSam] loading SCI_imagePlatform function
+[INFO][ 0xF739270][Nov 25 04:09:01.022][][loadAndInitializeSam] loading SCI_verifyImageMD5 function
+[INFO][ 0xF739270][Nov 25 04:09:01.022][][loadAndInitializeSam] loading SCI_imageSize function
+[INFO][ 0xF739270][Nov 25 04:09:01.022][][loadAndInitializeSam] loading SCI_imageType function
+[INFO][ 0xF739270][Nov 25 04:09:01.022][][loadAndInitializeSam] loading SCI_srgOpen function
+[INFO][ 0xF739270][Nov 25 04:09:01.022][][loadAndInitializeSam] loading SCI_srgClose function
+[INFO][ 0xF739270][Nov 25 04:09:01.022][][loadAndInitializeSam] loading SCI_srgGetVersion function
+[INFO][ 0xF739270][Nov 25 04:09:01.022][][loadAndInitializeSam] loading SCI_srgGetInterimVersion function
+[INFO][ 0xF739270][Nov 25 04:09:01.022][][loadAndInitializeSam] loading SCI_srgGetSwid function
+[INFO][ 0xF739270][Nov 25 04:09:01.022][][loadAndInitializeSam] loading SCI_srgCompFirstEntry function
+[INFO][ 0xF739270][Nov 25 04:09:01.022][][loadAndInitializeSam] loading SCI_srgCompNextEntry function
+[INFO][ 0xF739270][Nov 25 04:09:01.022][][loadAndInitializeSam] loading SCI_srgReadCompEntry function
+[INFO][ 0xF739270][Nov 25 04:09:01.022][][loadAndInitializeSam] loading SCI_srgReadCompEntry_v2 function
+[INFO][ 0xF739270][Nov 25 04:09:01.022][][loadAndInitializeSam] loading SCI_freeSrgReadCompEntry function
+[INFO][ 0xF739270][Nov 25 04:09:01.022][][loadAndInitializeSam] loading SCI_isBootSectorImage function
+[INFO][ 0xF739270][Nov 25 04:09:01.022][][loadAndInitializeSam] loading SCI_getKickstartVersion function
+[INFO][ 0xF739270][Nov 25 04:09:01.022][][loadAndInitializeSam] loading SCI_getSystemVersion function
+[INFO][ 0xF739270][Nov 25 04:09:01.022][][loadAndInitializeSam] loading SCI_getBiosVersion function
+[INFO][ 0xF739270][Nov 25 04:09:01.022][][loadAndInitializeSam] loading SCI_getBootloaderSysNames function
+[INFO][ 0xF739270][Nov 25 04:09:01.022][][loadAndInitializeSam] loading SCI_getKickstartSwid function
+[INFO][ 0xF739270][Nov 25 04:09:01.022][][loadAndInitializeSam] loading SCI_getSystemSwid function
+[INFO][ 0xF739270][Nov 25 04:09:01.022][][loadAndInitializeSam] loading SCI_installSpImage function
+[INFO][ 0xF739270][Nov 25 04:09:01.022][][loadAndInitializeSam] loading SCI_removeSpImage function
+[INFO][ 0xF739270][Nov 25 04:09:01.022][][loadAndInitializeSam] loading SCI_getSpIntegratedVer function
+[INFO][ 0xF739270][Nov 25 04:09:01.022][][loadAndInitializeSam] loading SCI_waitForDCOSAGEvents function
+[INFO][ 0xF739270][Nov 25 04:09:01.022][][loadAndInitializeSam] loading SCI_register_SCI_dcosLoginCb function
+[INFO][ 0xF739270][Nov 25 04:09:01.022][][loadAndInitializeSam] loading SCI_register_SCI_dcosTftpCoreTransferStatusCb function
+[INFO][ 0xF739270][Nov 25 04:09:01.022][][initialize_common_fu] initialize_common_functions called for SCI version:1217
+[INFO][ 0xF739270][Nov 25 04:09:01.022][][MsgChannel]           Constructor MsgChannel sockFd=-1!
+[INFO][ 0xF739270][Nov 25 04:09:01.022][][open]                 Creating a socket (/bootflash/crpc_socket_proxy)...
+[INFO][ 0xF739270][Nov 25 04:09:01.022][][open]                 Binding to the socket...
+[INFO][ 0xF739270][Nov 25 04:09:01.022][][open]                 Listening to the socket...
+[INFO][ 0xF739270][Nov 25 04:09:01.022][][startWatchdog]        Spawning a watchdog thread...
+[INFO][ 0xF739270][Nov 25 04:09:01.022][][run]                  run: Ready to accept connections...
+[INFO][ 0xE384EB4][Nov 25 04:09:01.022][][watchdogHandler]      Started watchdog thread...
+[INFO][ 0xF739270][Nov 25 04:09:03.871][][MsgChannel]           Constructor MsgChannel sockFd=38!
+[INFO][ 0xF739270][Nov 25 04:09:03.871][][run]                  run: Spawning a thread to handle incoming connection...
+[INFO][ 0xF739270][Nov 25 04:09:03.872][][MsgChannel]           Constructor MsgChannel sockFd=39!
+[INFO][ 0xF739270][Nov 25 04:09:03.872][][run]                  run: Spawning a thread to handle incoming connection...
+[INFO][ 0xE2F4CB4][Nov 25 04:09:03.872][][connHandler]          Connection Handler: channel: 0x9f3c940, thread: 0xe2f4cb40
+[INFO][ 0xE2F4CB4][Nov 25 04:09:03.872][event-client][serverIn] lServerInfo->funcName[0]=SCI_ApplySystemPolicy
+[INFO][ 0xE2F4CB4][Nov 25 04:09:03.872][event-client][serverIn] lServerInfo->funcName[1]=SCI_AssignEgressPolicyMap
+[INFO][ 0xE2F4CB4][Nov 25 04:09:03.872][event-client][serverIn] lServerInfo->funcName[2]=SCI_AssignIngressPolicyMap
+[INFO][ 0xE2F4CB4][Nov 25 04:09:03.872][event-client][serverIn] lServerInfo->funcName[3]=SCI_ConfigErspanStaticRoute
+[INFO][ 0xE2F4CB4][Nov 25 04:09:03.872][event-client][serverIn] lServerInfo->funcName[4]=SCI_ConfigErspanSvi
+[INFO][ 0xE2F4CB4][Nov 25 04:09:03.872][event-client][serverIn] lServerInfo->funcName[5]=SCI_ConfigureClassMap
+[INFO][ 0xE2F4CB4][Nov 25 04:09:03.872][event-client][serverIn] lServerInfo->funcName[6]=SCI_ConfigureNppmProfileSet
+[INFO][ 0xE2F4CB4][Nov 25 04:09:03.872][event-client][serverIn] lServerInfo->funcName[7]=SCI_ConfigurePolicyMap
+[INFO][ 0xE2F4CB4][Nov 25 04:09:03.872][event-client][serverIn] lServerInfo->funcName[8]=SCI_ConfigureSnmp
+[INFO][ 0xE2F4CB4][Nov 25 04:09:03.872][event-client][serverIn] lServerInfo->funcName[9]=SCI_CreateFND
+[INFO][ 0xE2F4CB4][Nov 25 04:09:03.872][event-client][serverIn] lServerInfo->funcName[10]=SCI_CreatePortProfile
+[INFO][ 0xE2F4CB4][Nov 25 04:09:03.872][event-client][serverIn] lServerInfo->funcName[11]=SCI_CreateVmnd
+[INFO][ 0xE2F4CB4][Nov 25 04:09:03.872][event-client][serverIn] lServerInfo->funcName[12]=SCI_CreateVmndPool
+[INFO][ 0xE2F4CB4][Nov 25 04:09:03.872][event-client][serverIn] lServerInfo->funcName[13]=SCI_DeleteFND
+[INFO][ 0xE2F4CB4][Nov 25 04:09:03.872][event-client][serverIn] lServerInfo->funcName[14]=SCI_DeleteNameServer
+[INFO][ 0xE2F4CB4][Nov 25 04:09:03.872][event-client][serverIn] lServerInfo->funcName[15]=SCI_DeleteNtpServer
+[INFO][ 0xE2F4CB4][Nov 25 04:09:03.872][event-client][serverIn] lServerInfo->funcName[16]=SCI_DeletePolicyMap
+[INFO][ 0xE2F4CB4][Nov 25 04:09:03.872][event-client][serverIn] lServerInfo->funcName[17]=SCI_DeletePortProfile
+[INFO][ 0xE2F4CB4][Nov 25 04:09:03.872][event-client][serverIn] lServerInfo->funcName[18]=SCI_DeleteSnmpCommunity
+[INFO][ 0xE2F4CB4][Nov 25 04:09:03.872][event-client][serverIn] lServerInfo->funcName[19]=SCI_DeleteSnmpHost
+[INFO][ 0xE2F4CB4][Nov 25 04:09:03.872][event-client][serverIn] lServerInfo->funcName[20]=SCI_DeleteSnmpHostV2
+[INFO][ 0xE2F4CB4][Nov 25 04:09:03.872][event-client][serverIn] lServerInfo->funcName[21]=SCI_DeleteSnmpHostV3
+[INFO][ 0xE2F4CB4][Nov 25 04:09:03.872][event-client][serverIn] lServerInfo->funcName[22]=SCI_DeleteSnmpUser
+[INFO][ 0xE2F4CB4][Nov 25 04:09:03.872][event-client][serverIn] lServerInfo->funcName[23]=SCI_DeleteVmnd
+[INFO][ 0xE2F4CB4][Nov 25 04:09:03.872][event-client][serverIn] lServerInfo->funcName[24]=SCI_DeleteVmndPool
+[INFO][ 0xE2F4CB4][Nov 25 04:09:03.873][event-client][serverIn] lServerInfo->funcName[25]=SCI_DisableSnmp
+[INFO][ 0xE2F4CB4][Nov 25 04:09:03.873][event-client][serverIn] lServerInfo->funcName[26]=SCI_EnableSnmp
+[INFO][ 0xE2F4CB4][Nov 25 04:09:03.873][event-client][serverIn] lServerInfo->funcName[27]=SCI_ExtvmmCreatePP
+[INFO][ 0xE2F4CB4][Nov 25 04:09:03.873][event-client][serverIn] lServerInfo->funcName[28]=SCI_ExtvmmDeletePP
+[INFO][ 0xE2F4CB4][Nov 25 04:09:03.873][event-client][serverIn] lServerInfo->funcName[29]=SCI_ExtvmmFreeProfileInventory
+[INFO][ 0xE2F4CB4][Nov 25 04:09:03.873][event-client][serverIn] lServerInfo->funcName[30]=SCI_ExtvmmGetProfileInventory
+[INFO][ 0xE2F4CB4][Nov 25 04:09:03.873][event-client][serverIn] lServerInfo->funcName[31]=SCI_FreePortProfileBriefInv
+[INFO][ 0xE2F4CB4][Nov 25 04:09:03.873][event-client][serverIn] lServerInfo->funcName[32]=SCI_FreePortProfileInv
+[INFO][ 0xE2F4CB4][Nov 25 04:09:03.873][event-client][serverIn] lServerInfo->funcName[33]=SCI_FreePortProfileNetflowInv
+[INFO][ 0xE2F4CB4][Nov 25 04:09:03.873][event-client][serverIn] lServerInfo->funcName[34]=SCI_FreeServerList
+[INFO][ 0xE2F4CB4][Nov 25 04:09:03.873][event-client][serverIn] lServerInfo->funcName[35]=SCI_FreeVmndInv
+[INFO][ 0xE2F4CB4][Nov 25 04:09:03.873][event-client][serverIn] lServerInfo->funcName[36]=SCI_GetDynamicPortProfileInv
+[INFO][ 0xE2F4CB4][Nov 25 04:09:03.873][event-client][serverIn] lServerInfo->funcName[37]=SCI_GetGarbageCollectionState
+[INFO][ 0xE2F4CB4][Nov 25 04:09:03.873][event-client][serverIn] lServerInfo->funcName[38]=SCI_GetNameServers
+[INFO][ 0xE2F4CB4][Nov 25 04:09:03.873][event-client][serverIn] lServerInfo->funcName[39]=SCI_GetNtpServers
+[INFO][ 0xE2F4CB4][Nov 25 04:09:03.873][event-client][serverIn] lServerInfo->funcName[40]=SCI_GetPortIdInfoForVeth
+[INFO][ 0xE2F4CB4][Nov 25 04:09:03.873][event-client][serverIn] lServerInfo->funcName[41]=SCI_GetPortProfileBriefInv
+[INFO][ 0xE2F4CB4][Nov 25 04:09:03.873][event-client][serverIn] lServerInfo->funcName[42]=SCI_GetPortProfileInv
+[INFO][ 0xE2F4CB4][Nov 25 04:09:03.873][event-client][serverIn] lServerInfo->funcName[43]=SCI_GetPortProfileNetflowInv
+[INFO][ 0xE2F4CB4][Nov 25 04:09:03.873][event-client][serverIn] lServerInfo->funcName[44]=SCI_GetPortProfileSyncState
+[INFO][ 0xE2F4CB4][Nov 25 04:09:03.873][event-client][serverIn] lServerInfo->funcName[45]=SCI_GetSnmpCommunity
+[INFO][ 0xE2F4CB4][Nov 25 04:09:03.873][event-client][serverIn] lServerInfo->funcName[46]=SCI_GetSnmpHosts
+[INFO][ 0xE2F4CB4][Nov 25 04:09:03.873][event-client][serverIn] lServerInfo->funcName[47]=SCI_GetSnmpHostsV2
+[INFO][ 0xE2F4CB4][Nov 25 04:09:03.873][event-client][serverIn] lServerInfo->funcName[48]=SCI_GetSnmpHostsV3
+[INFO][ 0xE2F4CB4][Nov 25 04:09:03.873][event-client][serverIn] lServerInfo->funcName[49]=SCI_GetSnmpUsers
+[INFO][ 0xE2F4CB4][Nov 25 04:09:03.873][event-client][serverIn] lServerInfo->funcName[50]=SCI_GetVmndInv
+[INFO][ 0xE2F4CB4][Nov 25 04:09:03.873][event-client][serverIn] lServerInfo->funcName[51]=SCI_MarkPortProfileConfigDone
+[INFO][ 0xE2F4CB4][Nov 25 04:09:03.873][event-client][serverIn] lServerInfo->funcName[52]=SCI_MarkTrusted
+[INFO][ 0xE2F4CB4][Nov 25 04:09:03.873][event-client][serverIn] lServerInfo->funcName[53]=SCI_MarkUntrusted
+[INFO][ 0xE2F4CB4][Nov 25 04:09:03.873][event-client][serverIn] lServerInfo->funcName[54]=SCI_NppmRequestVifSet
+[INFO][ 0xE2F4CB4][Nov 25 04:09:03.873][event-client][serverIn] lServerInfo->funcName[55]=SCI_RemovePrivHostAssocVlanVmnd
+[INFO][ 0xE304DB4][Nov 25 04:09:03.873][][connHandler]          Connection Handler: channel: 0x9f3c830, thread: 0xe304db40
+[INFO][ 0xE2F4CB4][Nov 25 04:09:03.873][event-client][serverIn] lServerInfo->funcName[56]=SCI_RemoveVmndPool
+[INFO][ 0xE2F4CB4][Nov 25 04:09:03.873][event-client][serverIn] lServerInfo->funcName[57]=SCI_ResetEgressPolicyMap
+[INFO][ 0xE2F4CB4][Nov 25 04:09:03.873][event-client][serverIn] lServerInfo->funcName[58]=SCI_ResetIngressPolicyMap
+[INFO][ 0xE2F4CB4][Nov 25 04:09:03.873][event-client][serverIn] lServerInfo->funcName[59]=SCI_ResetIntfCos
+[INFO][ 0xE2F4CB4][Nov 25 04:09:03.873][event-client][serverIn] lServerInfo->funcName[60]=SCI_ResetRateLimit
+[INFO][ 0xE2F4CB4][Nov 25 04:09:03.873][event-client][serverIn] lServerInfo->funcName[61]=SCI_SetAccessVlanVmnd
+[INFO][ 0xE304DB4][Nov 25 04:09:03.873][clean-mts-buffers][ser] lServerInfo->funcName[0]=SCI_ApplySystemPolicy
+[INFO][ 0xE304DB4][Nov 25 04:09:03.873][clean-mts-buffers][ser] lServerInfo->funcName[1]=SCI_AssignEgressPolicyMap
+[INFO][ 0xE2F4CB4][Nov 25 04:09:03.873][event-client][serverIn] lServerInfo->funcName[62]=SCI_SetChassisId
+[INFO][ 0xE304DB4][Nov 25 04:09:03.873][clean-mts-buffers][ser] lServerInfo->funcName[2]=SCI_AssignIngressPolicyMap
+[INFO][ 0xE2F4CB4][Nov 25 04:09:03.873][event-client][serverIn] lServerInfo->funcName[63]=SCI_SetDescVmnd
+[INFO][ 0xE304DB4][Nov 25 04:09:03.873][clean-mts-buffers][ser] lServerInfo->funcName[3]=SCI_ConfigErspanStaticRoute
+[INFO][ 0xE304DB4][Nov 25 04:09:03.873][clean-mts-buffers][ser] lServerInfo->funcName[4]=SCI_ConfigErspanSvi
+[INFO][ 0xE2F4CB4][Nov 25 04:09:03.873][event-client][serverIn] lServerInfo->funcName[64]=SCI_SetFexQueueLimit
+[INFO][ 0xE304DB4][Nov 25 04:09:03.873][clean-mts-buffers][ser] lServerInfo->funcName[5]=SCI_ConfigureClassMap
+[INFO][ 0xE2F4CB4][Nov 25 04:09:03.873][event-client][serverIn] lServerInfo->funcName[65]=SCI_SetFlowExporter
+[INFO][ 0xE304DB4][Nov 25 04:09:03.873][clean-mts-buffers][ser] lServerInfo->funcName[6]=SCI_ConfigureNppmProfileSet
+[INFO][ 0xE304DB4][Nov 25 04:09:03.873][clean-mts-buffers][ser] lServerInfo->funcName[7]=SCI_ConfigurePolicyMap
+[INFO][ 0xE2F4CB4][Nov 25 04:09:03.873][event-client][serverIn] lServerInfo->funcName[66]=SCI_SetFlowMonitor
+[INFO][ 0xE304DB4][Nov 25 04:09:03.873][clean-mts-buffers][ser] lServerInfo->funcName[8]=SCI_ConfigureSnmp
+[INFO][ 0xE2F4CB4][Nov 25 04:09:03.873][event-client][serverIn] lServerInfo->funcName[67]=SCI_SetFlowPP
+[INFO][ 0xE304DB4][Nov 25 04:09:03.873][clean-mts-buffers][ser] lServerInfo->funcName[9]=SCI_CreateFND
+[INFO][ 0xE304DB4][Nov 25 04:09:03.873][clean-mts-buffers][ser] lServerInfo->funcName[10]=SCI_CreatePortProfile
+[INFO][ 0xE2F4CB4][Nov 25 04:09:03.873][event-client][serverIn] lServerInfo->funcName[68]=SCI_SetFlowRecord
+[INFO][ 0xE304DB4][Nov 25 04:09:03.873][clean-mts-buffers][ser] lServerInfo->funcName[11]=SCI_CreateVmnd
+[INFO][ 0xE304DB4][Nov 25 04:09:03.873][clean-mts-buffers][ser] lServerInfo->funcName[12]=SCI_CreateVmndPool
+[INFO][ 0xE2F4CB4][Nov 25 04:09:03.873][event-client][serverIn] lServerInfo->funcName[69]=SCI_SetFlowSvi
+[INFO][ 0xE304DB4][Nov 25 04:09:03.873][clean-mts-buffers][ser] lServerInfo->funcName[13]=SCI_DeleteFND
+[INFO][ 0xE304DB4][Nov 25 04:09:03.873][clean-mts-buffers][ser] lServerInfo->funcName[14]=SCI_DeleteNameServer
+[INFO][ 0xE2F4CB4][Nov 25 04:09:03.873][event-client][serverIn] lServerInfo->funcName[70]=SCI_SetFlowTimeout
+[INFO][ 0xE304DB4][Nov 25 04:09:03.873][clean-mts-buffers][ser] lServerInfo->funcName[15]=SCI_DeleteNtpServer
+[INFO][ 0xE2F4CB4][Nov 25 04:09:03.873][event-client][serverIn] lServerInfo->funcName[71]=SCI_SetFlowVc
+[INFO][ 0xE304DB4][Nov 25 04:09:03.873][clean-mts-buffers][ser] lServerInfo->funcName[16]=SCI_DeletePolicyMap
+[INFO][ 0xE304DB4][Nov 25 04:09:03.873][clean-mts-buffers][ser] lServerInfo->funcName[17]=SCI_DeletePortProfile
+[INFO][ 0xE2F4CB4][Nov 25 04:09:03.873][event-client][serverIn] lServerInfo->funcName[72]=SCI_SetGuidVmnd
+[INFO][ 0xE304DB4][Nov 25 04:09:03.873][clean-mts-buffers][ser] lServerInfo->funcName[18]=SCI_DeleteSnmpCommunity
+[INFO][ 0xE2F4CB4][Nov 25 04:09:03.873][event-client][serverIn] lServerInfo->funcName[73]=SCI_SetIntfCos
+[INFO][ 0xE304DB4][Nov 25 04:09:03.873][clean-mts-buffers][ser] lServerInfo->funcName[19]=SCI_DeleteSnmpHost
+[INFO][ 0xE304DB4][Nov 25 04:09:03.873][clean-mts-buffers][ser] lServerInfo->funcName[20]=SCI_DeleteSnmpHostV2
+[INFO][ 0xE2F4CB4][Nov 25 04:09:03.873][event-client][serverIn] lServerInfo->funcName[74]=SCI_SetIpRoute
+[INFO][ 0xE304DB4][Nov 25 04:09:03.873][clean-mts-buffers][ser] lServerInfo->funcName[21]=SCI_DeleteSnmpHostV3
+[INFO][ 0xE2F4CB4][Nov 25 04:09:03.873][event-client][serverIn] lServerInfo->funcName[75]=SCI_SetModeAccessVlanVmnd
+[INFO][ 0xE304DB4][Nov 25 04:09:03.873][clean-mts-buffers][ser] lServerInfo->funcName[22]=SCI_DeleteSnmpUser
+[INFO][ 0xE304DB4][Nov 25 04:09:03.873][clean-mts-buffers][ser] lServerInfo->funcName[23]=SCI_DeleteVmnd
+[INFO][ 0xE2F4CB4][Nov 25 04:09:03.873][event-client][serverIn] lServerInfo->funcName[76]=SCI_SetModePrivCommVlanVmnd
+[INFO][ 0xE304DB4][Nov 25 04:09:03.873][clean-mts-buffers][ser] lServerInfo->funcName[24]=SCI_DeleteVmndPool
+[INFO][ 0xE304DB4][Nov 25 04:09:03.873][clean-mts-buffers][ser] lServerInfo->funcName[25]=SCI_DisableSnmp
+[INFO][ 0xE2F4CB4][Nov 25 04:09:03.873][event-client][serverIn] lServerInfo->funcName[77]=SCI_SetModePrivIsoltdVlanVmnd
+[INFO][ 0xE304DB4][Nov 25 04:09:03.873][clean-mts-buffers][ser] lServerInfo->funcName[26]=SCI_EnableSnmp
+[INFO][ 0xE2F4CB4][Nov 25 04:09:03.873][event-client][serverIn] lServerInfo->funcName[78]=SCI_SetModePrivPromiscVlanVmnd
+[INFO][ 0xE304DB4][Nov 25 04:09:03.873][clean-mts-buffers][ser] lServerInfo->funcName[27]=SCI_ExtvmmCreatePP
+[INFO][ 0xE304DB4][Nov 25 04:09:03.873][clean-mts-buffers][ser] lServerInfo->funcName[28]=SCI_ExtvmmDeletePP
+[INFO][ 0xE2F4CB4][Nov 25 04:09:03.873][event-client][serverIn] lServerInfo->funcName[79]=SCI_SetNTPServer
+[INFO][ 0xE304DB4][Nov 25 04:09:03.873][clean-mts-buffers][ser] lServerInfo->funcName[29]=SCI_ExtvmmFreeProfileInventory
+[INFO][ 0xE304DB4][Nov 25 04:09:03.873][clean-mts-buffers][ser] lServerInfo->funcName[30]=SCI_ExtvmmGetProfileInventory
+[INFO][ 0xE2F4CB4][Nov 25 04:09:03.873][event-client][serverIn] lServerInfo->funcName[80]=SCI_SetNameServer
+[INFO][ 0xE304DB4][Nov 25 04:09:03.873][clean-mts-buffers][ser] lServerInfo->funcName[31]=SCI_FreePortProfileBriefInv
+[INFO][ 0xE2F4CB4][Nov 25 04:09:03.873][event-client][serverIn] lServerInfo->funcName[81]=SCI_SetPPGuid
+[INFO][ 0xE304DB4][Nov 25 04:09:03.873][clean-mts-buffers][ser] lServerInfo->funcName[32]=SCI_FreePortProfileInv
+[INFO][ 0xE304DB4][Nov 25 04:09:03.873][clean-mts-buffers][ser] lServerInfo->funcName[33]=SCI_FreePortProfileNetflowInv
+[INFO][ 0xE2F4CB4][Nov 25 04:09:03.873][event-client][serverIn] lServerInfo->funcName[82]=SCI_SetPfcMmuBuffer
+[INFO][ 0xE304DB4][Nov 25 04:09:03.873][clean-mts-buffers][ser] lServerInfo->funcName[34]=SCI_FreeServerList
+[INFO][ 0xE304DB4][Nov 25 04:09:03.873][clean-mts-buffers][ser] lServerInfo->funcName[35]=SCI_FreeVmndInv
+[INFO][ 0xE2F4CB4][Nov 25 04:09:03.873][event-client][serverIn] lServerInfo->funcName[83]=SCI_SetPfcWatchDogInterval
+[INFO][ 0xE304DB4][Nov 25 04:09:03.873][clean-mts-buffers][ser] lServerInfo->funcName[36]=SCI_GetDynamicPortProfileInv
+[INFO][ 0xE304DB4][Nov 25 04:09:03.873][clean-mts-buffers][ser] lServerInfo->funcName[37]=SCI_GetGarbageCollectionState
+[INFO][ 0xE2F4CB4][Nov 25 04:09:03.873][event-client][serverIn] lServerInfo->funcName[84]=SCI_SetPfcWatchDogShutdownMultip
+[INFO][ 0xE304DB4][Nov 25 04:09:03.873][clean-mts-buffers][ser] lServerInfo->funcName[38]=SCI_GetNameServers
+[INFO][ 0xE2F4CB4][Nov 25 04:09:03.873][event-client][serverIn] lServerInfo->funcName[85]=SCI_SetPfcWatchDogState
+[INFO][ 0xE304DB4][Nov 25 04:09:03.873][clean-mts-buffers][ser] lServerInfo->funcName[39]=SCI_GetNtpServers
+[INFO][ 0xE304DB4][Nov 25 04:09:03.873][clean-mts-buffers][ser] lServerInfo->funcName[40]=SCI_GetPortIdInfoForVeth
+[INFO][ 0xE2F4CB4][Nov 25 04:09:03.873][event-client][serverIn] lServerInfo->funcName[86]=SCI_SetPortProfileDescription
+[INFO][ 0xE304DB4][Nov 25 04:09:03.873][clean-mts-buffers][ser] lServerInfo->funcName[41]=SCI_GetPortProfileBriefInv
+[INFO][ 0xE2F4CB4][Nov 25 04:09:03.873][event-client][serverIn] lServerInfo->funcName[87]=SCI_SetPortProfileMaxPorts
+[INFO][ 0xE304DB4][Nov 25 04:09:03.873][clean-mts-buffers][ser] lServerInfo->funcName[42]=SCI_GetPortProfileInv
+[INFO][ 0xE304DB4][Nov 25 04:09:03.873][clean-mts-buffers][ser] lServerInfo->funcName[43]=SCI_GetPortProfileNetflowInv
+[INFO][ 0xE2F4CB4][Nov 25 04:09:03.873][event-client][serverIn] lServerInfo->funcName[88]=SCI_SetPortProfileSyncState
+[INFO][ 0xE304DB4][Nov 25 04:09:03.873][clean-mts-buffers][ser] lServerInfo->funcName[44]=SCI_GetPortProfileSyncState
+[INFO][ 0xE304DB4][Nov 25 04:09:03.873][clean-mts-buffers][ser] lServerInfo->funcName[45]=SCI_GetSnmpCommunity
+[INFO][ 0xE2F4CB4][Nov 25 04:09:03.873][event-client][serverIn] lServerInfo->funcName[89]=SCI_SetPrimaryVlanFND
+[INFO][ 0xE304DB4][Nov 25 04:09:03.873][clean-mts-buffers][ser] lServerInfo->funcName[46]=SCI_GetSnmpHosts
+[INFO][ 0xE2F4CB4][Nov 25 04:09:03.873][event-client][serverIn] lServerInfo->funcName[90]=SCI_SetPrivHostAssocVlanVmnd
+[INFO][ 0xE304DB4][Nov 25 04:09:03.873][clean-mts-buffers][ser] lServerInfo->funcName[47]=SCI_GetSnmpHostsV2
+[INFO][ 0xE304DB4][Nov 25 04:09:03.873][clean-mts-buffers][ser] lServerInfo->funcName[48]=SCI_GetSnmpHostsV3
+[INFO][ 0xE2F4CB4][Nov 25 04:09:03.873][event-client][serverIn] lServerInfo->funcName[91]=SCI_SetPrivMappVlanVmnd
+[INFO][ 0xE304DB4][Nov 25 04:09:03.873][clean-mts-buffers][ser] lServerInfo->funcName[49]=SCI_GetSnmpUsers
+[INFO][ 0xE304DB4][Nov 25 04:09:03.873][clean-mts-buffers][ser] lServerInfo->funcName[50]=SCI_GetVmndInv
+[INFO][ 0xE2F4CB4][Nov 25 04:09:03.873][event-client][serverIn] lServerInfo->funcName[92]=SCI_SetProfileAliasInfo
+[INFO][ 0xE304DB4][Nov 25 04:09:03.873][clean-mts-buffers][ser] lServerInfo->funcName[51]=SCI_MarkPortProfileConfigDone
+[INFO][ 0xE2F4CB4][Nov 25 04:09:03.873][event-client][serverIn] lServerInfo->funcName[93]=SCI_SetQinQForwarding
+[INFO][ 0xE304DB4][Nov 25 04:09:03.873][clean-mts-buffers][ser] lServerInfo->funcName[52]=SCI_MarkTrusted
+[INFO][ 0xE304DB4][Nov 25 04:09:03.873][clean-mts-buffers][ser] lServerInfo->funcName[53]=SCI_MarkUntrusted
+[INFO][ 0xE2F4CB4][Nov 25 04:09:03.873][event-client][serverIn] lServerInfo->funcName[94]=SCI_SetQoSGlobalECN
+[INFO][ 0xE304DB4][Nov 25 04:09:03.873][clean-mts-buffers][ser] lServerInfo->funcName[54]=SCI_NppmRequestVifSet
+[INFO][ 0xE304DB4][Nov 25 04:09:03.873][clean-mts-buffers][ser] lServerInfo->funcName[55]=SCI_RemovePrivHostAssocVlanVmnd
+[INFO][ 0xE2F4CB4][Nov 25 04:09:03.873][event-client][serverIn] lServerInfo->funcName[95]=SCI_SetRateLimit
+[INFO][ 0xE304DB4][Nov 25 04:09:03.873][clean-mts-buffers][ser] lServerInfo->funcName[56]=SCI_RemoveVmndPool
+[INFO][ 0xE2F4CB4][Nov 25 04:09:03.873][event-client][serverIn] lServerInfo->funcName[96]=SCI_SetRetentionTimer
+[INFO][ 0xE304DB4][Nov 25 04:09:03.873][clean-mts-buffers][ser] lServerInfo->funcName[57]=SCI_ResetEgressPolicyMap
+[INFO][ 0xE304DB4][Nov 25 04:09:03.873][clean-mts-buffers][ser] lServerInfo->funcName[58]=SCI_ResetIngressPolicyMap
+[INFO][ 0xE2F4CB4][Nov 25 04:09:03.873][event-client][serverIn] lServerInfo->funcName[97]=SCI_SetRole
+[INFO][ 0xE304DB4][Nov 25 04:09:03.873][clean-mts-buffers][ser] lServerInfo->funcName[59]=SCI_ResetIntfCos
+[INFO][ 0xE2F4CB4][Nov 25 04:09:03.873][event-client][serverIn] lServerInfo->funcName[98]=SCI_SetSnmpHost
+[INFO][ 0xE304DB4][Nov 25 04:09:03.873][clean-mts-buffers][ser] lServerInfo->funcName[60]=SCI_ResetRateLimit
+[INFO][ 0xE304DB4][Nov 25 04:09:03.873][clean-mts-buffers][ser] lServerInfo->funcName[61]=SCI_SetAccessVlanVmnd
+[INFO][ 0xE2F4CB4][Nov 25 04:09:03.873][event-client][serverIn] lServerInfo->funcName[99]=SCI_SetSnmpHostV2
+[INFO][ 0xE304DB4][Nov 25 04:09:03.873][clean-mts-buffers][ser] lServerInfo->funcName[62]=SCI_SetChassisId
+[INFO][ 0xE304DB4][Nov 25 04:09:03.873][clean-mts-buffers][ser] lServerInfo->funcName[63]=SCI_SetDescVmnd
+[INFO][ 0xE2F4CB4][Nov 25 04:09:03.873][event-client][serverIn] lServerInfo->funcName[100]=SCI_SetSnmpHostV3
+[INFO][ 0xE304DB4][Nov 25 04:09:03.873][clean-mts-buffers][ser] lServerInfo->funcName[64]=SCI_SetFexQueueLimit
+[INFO][ 0xE2F4CB4][Nov 25 04:09:03.873][event-client][serverIn] lServerInfo->funcName[101]=SCI_SetSnmpSysContact
+[INFO][ 0xE304DB4][Nov 25 04:09:03.873][clean-mts-buffers][ser] lServerInfo->funcName[65]=SCI_SetFlowExporter
+[INFO][ 0xE304DB4][Nov 25 04:09:03.873][clean-mts-buffers][ser] lServerInfo->funcName[66]=SCI_SetFlowMonitor
+[INFO][ 0xE2F4CB4][Nov 25 04:09:03.873][event-client][serverIn] lServerInfo->funcName[102]=SCI_SetSnmpSysLocation
+[INFO][ 0xE304DB4][Nov 25 04:09:03.873][clean-mts-buffers][ser] lServerInfo->funcName[67]=SCI_SetFlowPP
+[INFO][ 0xE304DB4][Nov 25 04:09:03.873][clean-mts-buffers][ser] lServerInfo->funcName[68]=SCI_SetFlowRecord
+[INFO][ 0xE2F4CB4][Nov 25 04:09:03.873][event-client][serverIn] lServerInfo->funcName[103]=SCI_SetSnmpUser
+[INFO][ 0xE304DB4][Nov 25 04:09:03.873][clean-mts-buffers][ser] lServerInfo->funcName[69]=SCI_SetFlowSvi
+[INFO][ 0xE2F4CB4][Nov 25 04:09:03.873][event-client][serverIn] lServerInfo->funcName[104]=SCI_SetSyslogRfcCompliance
+[INFO][ 0xE304DB4][Nov 25 04:09:03.873][clean-mts-buffers][ser] lServerInfo->funcName[70]=SCI_SetFlowTimeout
+[INFO][ 0xE304DB4][Nov 25 04:09:03.873][clean-mts-buffers][ser] lServerInfo->funcName[71]=SCI_SetFlowVc
+[INFO][ 0xE2F4CB4][Nov 25 04:09:03.873][event-client][serverIn] lServerInfo->funcName[105]=SCI_SetUntaggedCos
+[INFO][ 0xE304DB4][Nov 25 04:09:03.873][clean-mts-buffers][ser] lServerInfo->funcName[72]=SCI_SetGuidVmnd
+[INFO][ 0xE304DB4][Nov 25 04:09:03.873][clean-mts-buffers][ser] lServerInfo->funcName[73]=SCI_SetIntfCos
+[INFO][ 0xE2F4CB4][Nov 25 04:09:03.873][event-client][serverIn] lServerInfo->funcName[106]=SCI_SetVmndPrimaryVlan
+[INFO][ 0xE304DB4][Nov 25 04:09:03.873][clean-mts-buffers][ser] lServerInfo->funcName[74]=SCI_SetIpRoute
+[INFO][ 0xE2F4CB4][Nov 25 04:09:03.873][event-client][serverIn] lServerInfo->funcName[107]=SCI_SetVmndVlanModePrimary
+[INFO][ 0xE304DB4][Nov 25 04:09:03.873][clean-mts-buffers][ser] lServerInfo->funcName[75]=SCI_SetModeAccessVlanVmnd
+[INFO][ 0xE304DB4][Nov 25 04:09:03.873][clean-mts-buffers][ser] lServerInfo->funcName[76]=SCI_SetModePrivCommVlanVmnd
+[INFO][ 0xE2F4CB4][Nov 25 04:09:03.873][event-client][serverIn] lServerInfo->funcName[108]=SCI_UnconfigSwPortNivMode
+[INFO][ 0xE304DB4][Nov 25 04:09:03.873][clean-mts-buffers][ser] lServerInfo->funcName[77]=SCI_SetModePrivIsoltdVlanVmnd
+[INFO][ 0xE304DB4][Nov 25 04:09:03.873][clean-mts-buffers][ser] lServerInfo->funcName[78]=SCI_SetModePrivPromiscVlanVmnd
+[INFO][ 0xE2F4CB4][Nov 25 04:09:03.873][event-client][serverIn] lServerInfo->funcName[109]=SCI_UnsetUntaggedCos
+[INFO][ 0xE304DB4][Nov 25 04:09:03.873][clean-mts-buffers][ser] lServerInfo->funcName[79]=SCI_SetNTPServer
+[INFO][ 0xE2F4CB4][Nov 25 04:09:03.873][event-client][serverIn] lServerInfo->funcName[110]=SCI_VmndPoolMemberShip
+[INFO][ 0xE304DB4][Nov 25 04:09:03.873][clean-mts-buffers][ser] lServerInfo->funcName[80]=SCI_SetNameServer
+[INFO][ 0xE304DB4][Nov 25 04:09:03.873][clean-mts-buffers][ser] lServerInfo->funcName[81]=SCI_SetPPGuid
+[INFO][ 0xE2F4CB4][Nov 25 04:09:03.873][event-client][serverIn] lServerInfo->funcName[111]=SCI_cli_append_slash
+[INFO][ 0xE304DB4][Nov 25 04:09:03.873][clean-mts-buffers][ser] lServerInfo->funcName[82]=SCI_SetPfcMmuBuffer
+[INFO][ 0xE304DB4][Nov 25 04:09:03.873][clean-mts-buffers][ser] lServerInfo->funcName[83]=SCI_SetPfcWatchDogInterval
+[INFO][ 0xE2F4CB4][Nov 25 04:09:03.873][event-client][serverIn] lServerInfo->funcName[112]=SCI_cli_close_output
+[INFO][ 0xE304DB4][Nov 25 04:09:03.873][clean-mts-buffers][ser] lServerInfo->funcName[84]=SCI_SetPfcWatchDogShutdownMultip
+[INFO][ 0xE2F4CB4][Nov 25 04:09:03.873][event-client][serverIn] lServerInfo->funcName[113]=SCI_cli_convert_dcos_fileuri
+[INFO][ 0xE304DB4][Nov 25 04:09:03.873][clean-mts-buffers][ser] lServerInfo->funcName[85]=SCI_SetPfcWatchDogState
+[INFO][ 0xE304DB4][Nov 25 04:09:03.873][clean-mts-buffers][ser] lServerInfo->funcName[86]=SCI_SetPortProfileDescription
+[INFO][ 0xE2F4CB4][Nov 25 04:09:03.873][event-client][serverIn] lServerInfo->funcName[114]=SCI_cli_convert_dcos_fileuri2vsh
+[INFO][ 0xE304DB4][Nov 25 04:09:03.873][clean-mts-buffers][ser] lServerInfo->funcName[87]=SCI_SetPortProfileMaxPorts
+[INFO][ 0xE304DB4][Nov 25 04:09:03.873][clean-mts-buffers][ser] lServerInfo->funcName[88]=SCI_SetPortProfileSyncState
+[INFO][ 0xE2F4CB4][Nov 25 04:09:03.873][event-client][serverIn] lServerInfo->funcName[115]=SCI_cli_convert_dcos_paraminfo
+[INFO][ 0xE304DB4][Nov 25 04:09:03.873][clean-mts-buffers][ser] lServerInfo->funcName[89]=SCI_SetPrimaryVlanFND
+[INFO][ 0xE2F4CB4][Nov 25 04:09:03.873][event-client][serverIn] lServerInfo->funcName[116]=SCI_cli_expand_fileuri
+[INFO][ 0xE304DB4][Nov 25 04:09:03.873][clean-mts-buffers][ser] lServerInfo->funcName[90]=SCI_SetPrivHostAssocVlanVmnd
+[INFO][ 0xE304DB4][Nov 25 04:09:03.873][clean-mts-buffers][ser] lServerInfo->funcName[91]=SCI_SetPrivMappVlanVmnd
+[INFO][ 0xE2F4CB4][Nov 25 04:09:03.873][event-client][serverIn] lServerInfo->funcName[117]=SCI_cli_flush
+[INFO][ 0xE304DB4][Nov 25 04:09:03.873][clean-mts-buffers][ser] lServerInfo->funcName[92]=SCI_SetProfileAliasInfo
+[INFO][ 0xE2F4CB4][Nov 25 04:09:03.873][event-client][serverIn] lServerInfo->funcName[118]=SCI_cli_free_session_iterator
+[INFO][ 0xE304DB4][Nov 25 04:09:03.873][clean-mts-buffers][ser] lServerInfo->funcName[93]=SCI_SetQinQForwarding
+[INFO][ 0xE304DB4][Nov 25 04:09:03.873][clean-mts-buffers][ser] lServerInfo->funcName[94]=SCI_SetQoSGlobalECN
+[INFO][ 0xE2F4CB4][Nov 25 04:09:03.873][event-client][serverIn] lServerInfo->funcName[119]=SCI_cli_get_mode_name
+[INFO][ 0xE304DB4][Nov 25 04:09:03.873][clean-mts-buffers][ser] lServerInfo->funcName[95]=SCI_SetRateLimit
+[INFO][ 0xE304DB4][Nov 25 04:09:03.873][clean-mts-buffers][ser] lServerInfo->funcName[96]=SCI_SetRetentionTimer
+[INFO][ 0xE2F4CB4][Nov 25 04:09:03.873][event-client][serverIn] lServerInfo->funcName[120]=SCI_cli_get_next_session
+[INFO][ 0xE304DB4][Nov 25 04:09:03.873][clean-mts-buffers][ser] lServerInfo->funcName[97]=SCI_SetRole
+[INFO][ 0xE2F4CB4][Nov 25 04:09:03.873][event-client][serverIn] lServerInfo->funcName[121]=SCI_cli_get_output
+[INFO][ 0xE304DB4][Nov 25 04:09:03.873][clean-mts-buffers][ser] lServerInfo->funcName[98]=SCI_SetSnmpHost
+[INFO][ 0xE304DB4][Nov 25 04:09:03.873][clean-mts-buffers][ser] lServerInfo->funcName[99]=SCI_SetSnmpHostV2
+[INFO][ 0xE2F4CB4][Nov 25 04:09:03.873][event-client][serverIn] lServerInfo->funcName[122]=SCI_cli_get_sessions
+[INFO][ 0xE304DB4][Nov 25 04:09:03.873][clean-mts-buffers][ser] lServerInfo->funcName[100]=SCI_SetSnmpHostV3
+[INFO][ 0xE304DB4][Nov 25 04:09:03.873][clean-mts-buffers][ser] lServerInfo->funcName[101]=SCI_SetSnmpSysContact
+[INFO][ 0xE2F4CB4][Nov 25 04:09:03.873][event-client][serverIn] lServerInfo->funcName[123]=SCI_cli_get_ttyname
+[INFO][ 0xE304DB4][Nov 25 04:09:03.873][clean-mts-buffers][ser] lServerInfo->funcName[102]=SCI_SetSnmpSysLocation
+[INFO][ 0xE304DB4][Nov 25 04:09:03.873][clean-mts-buffers][ser] lServerInfo->funcName[103]=SCI_SetSnmpUser
+[INFO][ 0xE2F4CB4][Nov 25 04:09:03.873][event-client][serverIn] lServerInfo->funcName[124]=SCI_cli_get_ttypid
+[INFO][ 0xE304DB4][Nov 25 04:09:03.873][clean-mts-buffers][ser] lServerInfo->funcName[104]=SCI_SetSyslogRfcCompliance
+[INFO][ 0xE2F4CB4][Nov 25 04:09:03.873][event-client][serverIn] lServerInfo->funcName[125]=SCI_cli_get_user_input
+[INFO][ 0xE304DB4][Nov 25 04:09:03.873][clean-mts-buffers][ser] lServerInfo->funcName[105]=SCI_SetUntaggedCos
+[INFO][ 0xE304DB4][Nov 25 04:09:03.873][clean-mts-buffers][ser] lServerInfo->funcName[106]=SCI_SetVmndPrimaryVlan
+[INFO][ 0xE2F4CB4][Nov 25 04:09:03.873][event-client][serverIn] lServerInfo->funcName[126]=SCI_cli_has_next_session
+[INFO][ 0xE304DB4][Nov 25 04:09:03.873][clean-mts-buffers][ser] lServerInfo->funcName[107]=SCI_SetVmndVlanModePrimary
+[INFO][ 0xE304DB4][Nov 25 04:09:03.873][clean-mts-buffers][ser] lServerInfo->funcName[108]=SCI_UnconfigSwPortNivMode
+[INFO][ 0xE2F4CB4][Nov 25 04:09:03.873][event-client][serverIn] lServerInfo->funcName[127]=SCI_cli_iget_ethernet
+[INFO][ 0xE304DB4][Nov 25 04:09:03.873][clean-mts-buffers][ser] lServerInfo->funcName[109]=SCI_UnsetUntaggedCos
+[INFO][ 0xE304DB4][Nov 25 04:09:03.873][clean-mts-buffers][ser] lServerInfo->funcName[110]=SCI_VmndPoolMemberShip
+[INFO][ 0xE2F4CB4][Nov 25 04:09:03.873][event-client][serverIn] lServerInfo->funcName[128]=SCI_cli_iget_fileuri
+[INFO][ 0xE304DB4][Nov 25 04:09:03.873][clean-mts-buffers][ser] lServerInfo->funcName[111]=SCI_cli_append_slash
+[INFO][ 0xE2F4CB4][Nov 25 04:09:03.873][event-client][serverIn] lServerInfo->funcName[129]=SCI_cli_iget_float
+[INFO][ 0xE304DB4][Nov 25 04:09:03.873][clean-mts-buffers][ser] lServerInfo->funcName[112]=SCI_cli_close_output
+[INFO][ 0xE304DB4][Nov 25 04:09:03.873][clean-mts-buffers][ser] lServerInfo->funcName[113]=SCI_cli_convert_dcos_fileuri
+[INFO][ 0xE2F4CB4][Nov 25 04:09:03.873][event-client][serverIn] lServerInfo->funcName[130]=SCI_cli_iget_integer
+[INFO][ 0xE304DB4][Nov 25 04:09:03.873][clean-mts-buffers][ser] lServerInfo->funcName[114]=SCI_cli_convert_dcos_fileuri2vsh
+[INFO][ 0xE304DB4][Nov 25 04:09:03.873][clean-mts-buffers][ser] lServerInfo->funcName[115]=SCI_cli_convert_dcos_paraminfo
+[INFO][ 0xE2F4CB4][Nov 25 04:09:03.873][event-client][serverIn] lServerInfo->funcName[131]=SCI_cli_iget_ipaddr
+[INFO][ 0xE304DB4][Nov 25 04:09:03.873][clean-mts-buffers][ser] lServerInfo->funcName[116]=SCI_cli_expand_fileuri
+[INFO][ 0xE2F4CB4][Nov 25 04:09:03.873][event-client][serverIn] lServerInfo->funcName[132]=SCI_cli_iget_ipv6addr
+[INFO][ 0xE304DB4][Nov 25 04:09:03.873][clean-mts-buffers][ser] lServerInfo->funcName[117]=SCI_cli_flush
+[INFO][ 0xE304DB4][Nov 25 04:09:03.873][clean-mts-buffers][ser] lServerInfo->funcName[118]=SCI_cli_free_session_iterator
+[INFO][ 0xE2F4CB4][Nov 25 04:09:03.873][event-client][serverIn] lServerInfo->funcName[133]=SCI_cli_iget_longlong
+[INFO][ 0xE304DB4][Nov 25 04:09:03.873][clean-mts-buffers][ser] lServerInfo->funcName[119]=SCI_cli_get_mode_name
+[INFO][ 0xE304DB4][Nov 25 04:09:03.873][clean-mts-buffers][ser] lServerInfo->funcName[120]=SCI_cli_get_next_session
+[INFO][ 0xE2F4CB4][Nov 25 04:09:03.873][event-client][serverIn] lServerInfo->funcName[134]=SCI_cli_iget_str_ethernet
+[INFO][ 0xE304DB4][Nov 25 04:09:03.873][clean-mts-buffers][ser] lServerInfo->funcName[121]=SCI_cli_get_output
+[INFO][ 0xE2F4CB4][Nov 25 04:09:03.873][event-client][serverIn] lServerInfo->funcName[135]=SCI_cli_iget_str_fileuri
+[INFO][ 0xE304DB4][Nov 25 04:09:03.873][clean-mts-buffers][ser] lServerInfo->funcName[122]=SCI_cli_get_sessions
+[INFO][ 0xE304DB4][Nov 25 04:09:03.873][clean-mts-buffers][ser] lServerInfo->funcName[123]=SCI_cli_get_ttyname
+[INFO][ 0xE2F4CB4][Nov 25 04:09:03.873][event-client][serverIn] lServerInfo->funcName[136]=SCI_cli_iget_str_float
+[INFO][ 0xE304DB4][Nov 25 04:09:03.873][clean-mts-buffers][ser] lServerInfo->funcName[124]=SCI_cli_get_ttypid
+[INFO][ 0xE2F4CB4][Nov 25 04:09:03.873][event-client][serverIn] lServerInfo->funcName[137]=SCI_cli_iget_str_integer
+[INFO][ 0xE304DB4][Nov 25 04:09:03.873][clean-mts-buffers][ser] lServerInfo->funcName[125]=SCI_cli_get_user_input
+[INFO][ 0xE304DB4][Nov 25 04:09:03.873][clean-mts-buffers][ser] lServerInfo->funcName[126]=SCI_cli_has_next_session
+[INFO][ 0xE2F4CB4][Nov 25 04:09:03.873][event-client][serverIn] lServerInfo->funcName[138]=SCI_cli_iget_str_ipaddr
+[INFO][ 0xE304DB4][Nov 25 04:09:03.873][clean-mts-buffers][ser] lServerInfo->funcName[127]=SCI_cli_iget_ethernet
+[INFO][ 0xE304DB4][Nov 25 04:09:03.873][clean-mts-buffers][ser] lServerInfo->funcName[128]=SCI_cli_iget_fileuri
+[INFO][ 0xE2F4CB4][Nov 25 04:09:03.873][event-client][serverIn] lServerInfo->funcName[139]=SCI_cli_iget_str_ipv6addr
+[INFO][ 0xE304DB4][Nov 25 04:09:03.873][clean-mts-buffers][ser] lServerInfo->funcName[129]=SCI_cli_iget_float
+[INFO][ 0xE2F4CB4][Nov 25 04:09:03.873][event-client][serverIn] lServerInfo->funcName[140]=SCI_cli_iget_str_longlong
+[INFO][ 0xE304DB4][Nov 25 04:09:03.873][clean-mts-buffers][ser] lServerInfo->funcName[130]=SCI_cli_iget_integer
+[INFO][ 0xE304DB4][Nov 25 04:09:03.873][clean-mts-buffers][ser] lServerInfo->funcName[131]=SCI_cli_iget_ipaddr
+[INFO][ 0xE2F4CB4][Nov 25 04:09:03.873][event-client][serverIn] lServerInfo->funcName[141]=SCI_cli_iget_str_string
+[INFO][ 0xE304DB4][Nov 25 04:09:03.873][clean-mts-buffers][ser] lServerInfo->funcName[132]=SCI_cli_iget_ipv6addr
+[INFO][ 0xE304DB4][Nov 25 04:09:03.874][clean-mts-buffers][ser] lServerInfo->funcName[133]=SCI_cli_iget_longlong
+[INFO][ 0xE2F4CB4][Nov 25 04:09:03.873][event-client][serverIn] lServerInfo->funcName[142]=SCI_cli_iget_str_uinteger
+[INFO][ 0xE304DB4][Nov 25 04:09:03.874][clean-mts-buffers][ser] lServerInfo->funcName[134]=SCI_cli_iget_str_ethernet
+[INFO][ 0xE2F4CB4][Nov 25 04:09:03.874][event-client][serverIn] lServerInfo->funcName[143]=SCI_cli_iget_str_ulonglong
+[INFO][ 0xE304DB4][Nov 25 04:09:03.874][clean-mts-buffers][ser] lServerInfo->funcName[135]=SCI_cli_iget_str_fileuri
+[INFO][ 0xE304DB4][Nov 25 04:09:03.874][clean-mts-buffers][ser] lServerInfo->funcName[136]=SCI_cli_iget_str_float
+[INFO][ 0xE2F4CB4][Nov 25 04:09:03.874][event-client][serverIn] lServerInfo->funcName[144]=SCI_cli_iget_str_wwn
+[INFO][ 0xE304DB4][Nov 25 04:09:03.874][clean-mts-buffers][ser] lServerInfo->funcName[137]=SCI_cli_iget_str_integer
+[INFO][ 0xE304DB4][Nov 25 04:09:03.874][clean-mts-buffers][ser] lServerInfo->funcName[138]=SCI_cli_iget_str_ipaddr
+[INFO][ 0xE2F4CB4][Nov 25 04:09:03.874][event-client][serverIn] lServerInfo->funcName[145]=SCI_cli_iget_string
+[INFO][ 0xE304DB4][Nov 25 04:09:03.874][clean-mts-buffers][ser] lServerInfo->funcName[139]=SCI_cli_iget_str_ipv6addr
+[INFO][ 0xE2F4CB4][Nov 25 04:09:03.874][event-client][serverIn] lServerInfo->funcName[146]=SCI_cli_iget_uinteger
+[INFO][ 0xE304DB4][Nov 25 04:09:03.874][clean-mts-buffers][ser] lServerInfo->funcName[140]=SCI_cli_iget_str_longlong
+[INFO][ 0xE304DB4][Nov 25 04:09:03.874][clean-mts-buffers][ser] lServerInfo->funcName[141]=SCI_cli_iget_str_string
+[INFO][ 0xE2F4CB4][Nov 25 04:09:03.874][event-client][serverIn] lServerInfo->funcName[147]=SCI_cli_iget_ulonglong
+[INFO][ 0xE304DB4][Nov 25 04:09:03.874][clean-mts-buffers][ser] lServerInfo->funcName[142]=SCI_cli_iget_str_uinteger
+[INFO][ 0xE304DB4][Nov 25 04:09:03.874][clean-mts-buffers][ser] lServerInfo->funcName[143]=SCI_cli_iget_str_ulonglong
+[INFO][ 0xE2F4CB4][Nov 25 04:09:03.874][event-client][serverIn] lServerInfo->funcName[148]=SCI_cli_iget_wwn
+[INFO][ 0xE304DB4][Nov 25 04:09:03.874][clean-mts-buffers][ser] lServerInfo->funcName[144]=SCI_cli_iget_str_wwn
+[INFO][ 0xE2F4CB4][Nov 25 04:09:03.874][event-client][serverIn] lServerInfo->funcName[149]=SCI_cli_iis_set
+[INFO][ 0xE304DB4][Nov 25 04:09:03.874][clean-mts-buffers][ser] lServerInfo->funcName[145]=SCI_cli_iget_string
+[INFO][ 0xE304DB4][Nov 25 04:09:03.874][clean-mts-buffers][ser] lServerInfo->funcName[146]=SCI_cli_iget_uinteger
+[INFO][ 0xE2F4CB4][Nov 25 04:09:03.874][event-client][serverIn] lServerInfo->funcName[150]=SCI_cli_is_user_remote
+[INFO][ 0xE304DB4][Nov 25 04:09:03.874][clean-mts-buffers][ser] lServerInfo->funcName[147]=SCI_cli_iget_ulonglong
+[INFO][ 0xE304DB4][Nov 25 04:09:03.874][clean-mts-buffers][ser] lServerInfo->funcName[148]=SCI_cli_iget_wwn
+[INFO][ 0xE2F4CB4][Nov 25 04:09:03.874][event-client][serverIn] lServerInfo->funcName[151]=SCI_cli_range_ethernet
+[INFO][ 0xE304DB4][Nov 25 04:09:03.874][clean-mts-buffers][ser] lServerInfo->funcName[149]=SCI_cli_iis_set
+[INFO][ 0xE304DB4][Nov 25 04:09:03.874][clean-mts-buffers][ser] lServerInfo->funcName[150]=SCI_cli_is_user_remote
+[INFO][ 0xE2F4CB4][Nov 25 04:09:03.874][event-client][serverIn] lServerInfo->funcName[152]=SCI_cli_range_fileuri
+[INFO][ 0xE304DB4][Nov 25 04:09:03.874][clean-mts-buffers][ser] lServerInfo->funcName[151]=SCI_cli_range_ethernet
+[INFO][ 0xE2F4CB4][Nov 25 04:09:03.874][event-client][serverIn] lServerInfo->funcName[153]=SCI_cli_range_float
+[INFO][ 0xE304DB4][Nov 25 04:09:03.874][clean-mts-buffers][ser] lServerInfo->funcName[152]=SCI_cli_range_fileuri
+[INFO][ 0xE304DB4][Nov 25 04:09:03.874][clean-mts-buffers][ser] lServerInfo->funcName[153]=SCI_cli_range_float
+[INFO][ 0xE2F4CB4][Nov 25 04:09:03.874][event-client][serverIn] lServerInfo->funcName[154]=SCI_cli_range_integer
+[INFO][ 0xE304DB4][Nov 25 04:09:03.874][clean-mts-buffers][ser] lServerInfo->funcName[154]=SCI_cli_range_integer
+[INFO][ 0xE304DB4][Nov 25 04:09:03.874][clean-mts-buffers][ser] lServerInfo->funcName[155]=SCI_cli_range_ipaddr
+[INFO][ 0xE2F4CB4][Nov 25 04:09:03.874][event-client][serverIn] lServerInfo->funcName[155]=SCI_cli_range_ipaddr
+[INFO][ 0xE304DB4][Nov 25 04:09:03.874][clean-mts-buffers][ser] lServerInfo->funcName[156]=SCI_cli_range_ipv6addr
+[INFO][ 0xE2F4CB4][Nov 25 04:09:03.874][event-client][serverIn] lServerInfo->funcName[156]=SCI_cli_range_ipv6addr
+[INFO][ 0xE304DB4][Nov 25 04:09:03.874][clean-mts-buffers][ser] lServerInfo->funcName[157]=SCI_cli_range_longlong
+[INFO][ 0xE304DB4][Nov 25 04:09:03.874][clean-mts-buffers][ser] lServerInfo->funcName[158]=SCI_cli_range_string
+[INFO][ 0xE2F4CB4][Nov 25 04:09:03.874][event-client][serverIn] lServerInfo->funcName[157]=SCI_cli_range_longlong
+[INFO][ 0xE304DB4][Nov 25 04:09:03.874][clean-mts-buffers][ser] lServerInfo->funcName[159]=SCI_cli_range_uinteger
+[INFO][ 0xE304DB4][Nov 25 04:09:03.874][clean-mts-buffers][ser] lServerInfo->funcName[160]=SCI_cli_range_ulonglong
+[INFO][ 0xE2F4CB4][Nov 25 04:09:03.874][event-client][serverIn] lServerInfo->funcName[158]=SCI_cli_range_string
+[INFO][ 0xE304DB4][Nov 25 04:09:03.874][clean-mts-buffers][ser] lServerInfo->funcName[161]=SCI_cli_range_uuid
+[INFO][ 0xE2F4CB4][Nov 25 04:09:03.874][event-client][serverIn] lServerInfo->funcName[159]=SCI_cli_range_uinteger
+[INFO][ 0xE304DB4][Nov 25 04:09:03.874][clean-mts-buffers][ser] lServerInfo->funcName[162]=SCI_cli_range_uuidprefix
+[INFO][ 0xE304DB4][Nov 25 04:09:03.874][clean-mts-buffers][ser] lServerInfo->funcName[163]=SCI_cli_range_uuidsuffix
+[INFO][ 0xE2F4CB4][Nov 25 04:09:03.874][event-client][serverIn] lServerInfo->funcName[160]=SCI_cli_range_ulonglong
+[INFO][ 0xE304DB4][Nov 25 04:09:03.874][clean-mts-buffers][ser] lServerInfo->funcName[164]=SCI_cli_range_wwn
+[INFO][ 0xE304DB4][Nov 25 04:09:03.874][clean-mts-buffers][ser] lServerInfo->funcName[165]=SCI_cli_register_cmd
+[INFO][ 0xE2F4CB4][Nov 25 04:09:03.874][event-client][serverIn] lServerInfo->funcName[161]=SCI_cli_range_uuid
+[INFO][ 0xE304DB4][Nov 25 04:09:03.874][clean-mts-buffers][ser] lServerInfo->funcName[166]=SCI_cli_register_exit_cmd
+[INFO][ 0xE2F4CB4][Nov 25 04:09:03.874][event-client][serverIn] lServerInfo->funcName[162]=SCI_cli_range_uuidprefix
+[INFO][ 0xE304DB4][Nov 25 04:09:03.874][clean-mts-buffers][ser] lServerInfo->funcName[167]=SCI_cli_retrieve_session_pinfo
+[INFO][ 0xE304DB4][Nov 25 04:09:03.874][clean-mts-buffers][ser] lServerInfo->funcName[168]=SCI_cli_set_cmd_extra_arg
+[INFO][ 0xE2F4CB4][Nov 25 04:09:03.874][event-client][serverIn] lServerInfo->funcName[163]=SCI_cli_range_uuidsuffix
+[INFO][ 0xE304DB4][Nov 25 04:09:03.874][clean-mts-buffers][ser] lServerInfo->funcName[169]=SCI_cli_set_dynamic_chmode
+[INFO][ 0xE2F4CB4][Nov 25 04:09:03.874][event-client][serverIn] lServerInfo->funcName[164]=SCI_cli_range_wwn
+[INFO][ 0xE304DB4][Nov 25 04:09:03.874][clean-mts-buffers][ser] lServerInfo->funcName[170]=SCI_cli_set_dynamic_prompt
+[INFO][ 0xE304DB4][Nov 25 04:09:03.874][clean-mts-buffers][ser] lServerInfo->funcName[171]=SCI_cli_set_output
+[INFO][ 0xE2F4CB4][Nov 25 04:09:03.874][event-client][serverIn] lServerInfo->funcName[165]=SCI_cli_register_cmd
+[INFO][ 0xE304DB4][Nov 25 04:09:03.874][clean-mts-buffers][ser] lServerInfo->funcName[172]=SCI_cli_vcmd_printf
+[INFO][ 0xE304DB4][Nov 25 04:09:03.874][clean-mts-buffers][ser] lServerInfo->funcName[173]=SCI_enableTacacsPlus
+[INFO][ 0xE2F4CB4][Nov 25 04:09:03.874][event-client][serverIn] lServerInfo->funcName[166]=SCI_cli_register_exit_cmd
+[INFO][ 0xE304DB4][Nov 25 04:09:03.874][clean-mts-buffers][ser] lServerInfo->funcName[174]=SCI_freeAaaDomainMethod
+[INFO][ 0xE2F4CB4][Nov 25 04:09:03.874][event-client][serverIn] lServerInfo->funcName[167]=SCI_cli_retrieve_session_pinfo
+[INFO][ 0xE304DB4][Nov 25 04:09:03.874][clean-mts-buffers][ser] lServerInfo->funcName[175]=SCI_freeErspanSviInventory
+[INFO][ 0xE304DB4][Nov 25 04:09:03.874][clean-mts-buffers][ser] lServerInfo->funcName[176]=SCI_freeLdapServers
+[INFO][ 0xE2F4CB4][Nov 25 04:09:03.874][event-client][serverIn] lServerInfo->funcName[168]=SCI_cli_set_cmd_extra_arg
+[INFO][ 0xE304DB4][Nov 25 04:09:03.874][clean-mts-buffers][ser] lServerInfo->funcName[177]=SCI_freeNetflowIntfInventory
+[INFO][ 0xE2F4CB4][Nov 25 04:09:03.874][event-client][serverIn] lServerInfo->funcName[169]=SCI_cli_set_dynamic_chmode
+[INFO][ 0xE304DB4][Nov 25 04:09:03.874][clean-mts-buffers][ser] lServerInfo->funcName[178]=SCI_freeNetflowInventory
+[INFO][ 0xE2F4CB4][Nov 25 04:09:03.874][event-client][serverIn] lServerInfo->funcName[170]=SCI_cli_set_dynamic_prompt
+[INFO][ 0xE304DB4][Nov 25 04:09:03.874][clean-mts-buffers][ser] lServerInfo->funcName[179]=SCI_freeNiEthPortPktStatsInvento
+[INFO][ 0xE2F4CB4][Nov 25 04:09:03.874][event-client][serverIn] lServerInfo->funcName[171]=SCI_cli_set_output
+[INFO][ 0xE304DB4][Nov 25 04:09:03.874][clean-mts-buffers][ser] lServerInfo->funcName[180]=SCI_freeUdldInventory
+[INFO][ 0xE2F4CB4][Nov 25 04:09:03.874][event-client][serverIn] lServerInfo->funcName[172]=SCI_cli_vcmd_printf
+[INFO][ 0xE304DB4][Nov 25 04:09:03.874][clean-mts-buffers][ser] lServerInfo->funcName[181]=SCI_getAllErspanSviInventory
+[INFO][ 0xE2F4CB4][Nov 25 04:09:03.874][event-client][serverIn] lServerInfo->funcName[173]=SCI_enableTacacsPlus
+[INFO][ 0xE304DB4][Nov 25 04:09:03.874][clean-mts-buffers][ser] lServerInfo->funcName[182]=SCI_getAllNetflowInventory
+[INFO][ 0xE2F4CB4][Nov 25 04:09:03.874][event-client][serverIn] lServerInfo->funcName[174]=SCI_freeAaaDomainMethod
+[INFO][ 0xE304DB4][Nov 25 04:09:03.874][clean-mts-buffers][ser] lServerInfo->funcName[183]=SCI_getAllUdldInventory
+[INFO][ 0xE2F4CB4][Nov 25 04:09:03.874][event-client][serverIn] lServerInfo->funcName[175]=SCI_freeErspanSviInventory
+[INFO][ 0xE304DB4][Nov 25 04:09:03.874][clean-mts-buffers][ser] lServerInfo->funcName[184]=SCI_getErspanSviInventory
+[INFO][ 0xE304DB4][Nov 25 04:09:03.874][clean-mts-buffers][ser] lServerInfo->funcName[185]=SCI_getExtVMServerInventory
+[INFO][ 0xE2F4CB4][Nov 25 04:09:03.874][event-client][serverIn] lServerInfo->funcName[176]=SCI_freeLdapServers
+[INFO][ 0xE304DB4][Nov 25 04:09:03.874][clean-mts-buffers][ser] lServerInfo->funcName[186]=SCI_getExtVMServerVersion
+[INFO][ 0xE2F4CB4][Nov 25 04:09:03.874][event-client][serverIn] lServerInfo->funcName[177]=SCI_freeNetflowIntfInventory
+[INFO][ 0xE304DB4][Nov 25 04:09:03.874][clean-mts-buffers][ser] lServerInfo->funcName[187]=SCI_getExtVMServerVersionWithTcp
+[INFO][ 0xE2F4CB4][Nov 25 04:09:03.874][event-client][serverIn] lServerInfo->funcName[178]=SCI_freeNetflowInventory
+[INFO][ 0xE304DB4][Nov 25 04:09:03.874][clean-mts-buffers][ser] lServerInfo->funcName[188]=SCI_getNetflowIntfInventory
+[INFO][ 0xE2F4CB4][Nov 25 04:09:03.874][event-client][serverIn] lServerInfo->funcName[179]=SCI_freeNiEthPortPktStatsInvento
+[INFO][ 0xE304DB4][Nov 25 04:09:03.874][clean-mts-buffers][ser] lServerInfo->funcName[189]=SCI_getPfcMmuBuffer
+[INFO][ 0xE2F4CB4][Nov 25 04:09:03.874][event-client][serverIn] lServerInfo->funcName[180]=SCI_freeUdldInventory
+[INFO][ 0xE304DB4][Nov 25 04:09:03.874][clean-mts-buffers][ser] lServerInfo->funcName[190]=SCI_getPortAdminState
+[INFO][ 0xE2F4CB4][Nov 25 04:09:03.874][event-client][serverIn] lServerInfo->funcName[181]=SCI_getAllErspanSviInventory
+[INFO][ 0xE304DB4][Nov 25 04:09:03.874][clean-mts-buffers][ser] lServerInfo->funcName[191]=SCI_getShellType
+[INFO][ 0xE2F4CB4][Nov 25 04:09:03.874][event-client][serverIn] lServerInfo->funcName[182]=SCI_getAllNetflowInventory
+[INFO][ 0xE304DB4][Nov 25 04:09:03.874][clean-mts-buffers][ser] lServerInfo->funcName[192]=SCI_getUdldInventory
+[INFO][ 0xE2F4CB4][Nov 25 04:09:03.874][event-client][serverIn] lServerInfo->funcName[183]=SCI_getAllUdldInventory
+[INFO][ 0xE304DB4][Nov 25 04:09:03.874][clean-mts-buffers][ser] lServerInfo->funcName[193]=SCI_initSamCli
+[INFO][ 0xE2F4CB4][Nov 25 04:09:03.874][event-client][serverIn] lServerInfo->funcName[184]=SCI_getErspanSviInventory
+[INFO][ 0xE304DB4][Nov 25 04:09:03.874][clean-mts-buffers][ser] lServerInfo->funcName[194]=SCI_printCommandStatus
+[INFO][ 0xE2F4CB4][Nov 25 04:09:03.874][event-client][serverIn] lServerInfo->funcName[185]=SCI_getExtVMServerInventory
+[INFO][ 0xE304DB4][Nov 25 04:09:03.874][clean-mts-buffers][ser] lServerInfo->funcName[195]=SCI_printShellType
+[INFO][ 0xE2F4CB4][Nov 25 04:09:03.874][event-client][serverIn] lServerInfo->funcName[186]=SCI_getExtVMServerVersion
+[INFO][ 0xE304DB4][Nov 25 04:09:03.874][clean-mts-buffers][ser] lServerInfo->funcName[196]=SCI_setGlobalRadiusConfig
+[INFO][ 0xE2F4CB4][Nov 25 04:09:03.874][event-client][serverIn] lServerInfo->funcName[187]=SCI_getExtVMServerVersionWithTcp
+[INFO][ 0xE304DB4][Nov 25 04:09:03.874][clean-mts-buffers][ser] lServerInfo->funcName[197]=SCI_setKeyRing
+[INFO][ 0xE2F4CB4][Nov 25 04:09:03.874][event-client][serverIn] lServerInfo->funcName[188]=SCI_getNetflowIntfInventory
+[INFO][ 0xE304DB4][Nov 25 04:09:03.874][clean-mts-buffers][ser] lServerInfo->funcName[198]=SCI_setRadiusGroup
+[INFO][ 0xE2F4CB4][Nov 25 04:09:03.874][event-client][serverIn] lServerInfo->funcName[189]=SCI_getPfcMmuBuffer
+[INFO][ 0xE304DB4][Nov 25 04:09:03.874][clean-mts-buffers][ser] lServerInfo->funcName[199]=SCI_setRadiusServer
+[INFO][ 0xE304DB4][Nov 25 04:09:03.874][clean-mts-buffers][ser] lServerInfo->funcName[200]=SCI_setSshService
+[INFO][ 0xE2F4CB4][Nov 25 04:09:03.874][event-client][serverIn] lServerInfo->funcName[190]=SCI_getPortAdminState
+[INFO][ 0xE304DB4][Nov 25 04:09:03.874][clean-mts-buffers][ser] lServerInfo->funcName[201]=SCI_setTacacsGroup
+[INFO][ 0xE2F4CB4][Nov 25 04:09:03.874][event-client][serverIn] lServerInfo->funcName[191]=SCI_getShellType
+[INFO][ 0xE304DB4][Nov 25 04:09:03.874][clean-mts-buffers][ser] lServerInfo->funcName[202]=SCI_setTacacsPlusGlobalConfig
+[INFO][ 0xE304DB4][Nov 25 04:09:03.874][clean-mts-buffers][ser] lServerInfo->funcName[203]=SCI_setTacacsPlusServer
+[INFO][ 0xE2F4CB4][Nov 25 04:09:03.874][event-client][serverIn] lServerInfo->funcName[192]=SCI_getUdldInventory
+[INFO][ 0xE304DB4][Nov 25 04:09:03.874][clean-mts-buffers][ser] lServerInfo->funcName[204]=SCI_setTelnetService
+[INFO][ 0xE304DB4][Nov 25 04:09:03.874][clean-mts-buffers][ser] lServerInfo->funcName[205]=SCI_waitForCliEvents
+[INFO][ 0xE2F4CB4][Nov 25 04:09:03.874][event-client][serverIn] lServerInfo->funcName[193]=SCI_initSamCli
+[INFO][ 0xE2F4CB4][Nov 25 04:09:03.874][event-client][serverIn] lServerInfo->funcName[194]=SCI_printCommandStatus
+[INFO][ 0xE2F4CB4][Nov 25 04:09:03.874][event-client][serverIn] lServerInfo->funcName[195]=SCI_printShellType
+[INFO][ 0xE2F4CB4][Nov 25 04:09:03.874][event-client][serverIn] lServerInfo->funcName[196]=SCI_setGlobalRadiusConfig
+[INFO][ 0xE2F4CB4][Nov 25 04:09:03.874][event-client][serverIn] lServerInfo->funcName[197]=SCI_setKeyRing
+[INFO][ 0xE2F4CB4][Nov 25 04:09:03.874][event-client][serverIn] lServerInfo->funcName[198]=SCI_setRadiusGroup
+[INFO][ 0xE2F4CB4][Nov 25 04:09:03.874][event-client][serverIn] lServerInfo->funcName[199]=SCI_setRadiusServer
+[INFO][ 0xE2F4CB4][Nov 25 04:09:03.874][event-client][serverIn] lServerInfo->funcName[200]=SCI_setSshService
+[INFO][ 0xE2F4CB4][Nov 25 04:09:03.874][event-client][serverIn] lServerInfo->funcName[201]=SCI_setTacacsGroup
+[INFO][ 0xE2F4CB4][Nov 25 04:09:03.874][event-client][serverIn] lServerInfo->funcName[202]=SCI_setTacacsPlusGlobalConfig
+[INFO][ 0xE2F4CB4][Nov 25 04:09:03.874][event-client][serverIn] lServerInfo->funcName[203]=SCI_setTacacsPlusServer
+[INFO][ 0xE2F4CB4][Nov 25 04:09:03.874][event-client][serverIn] lServerInfo->funcName[204]=SCI_setTelnetService
+[INFO][ 0xE2F4CB4][Nov 25 04:09:03.874][event-client][serverIn] lServerInfo->funcName[205]=SCI_waitForCliEvents
+[INFO][ 0xE304DB4][Nov 25 04:09:03.875][clean-mts-buffers][pri] lStr = {"type":"REQUEST","api":"SCI_CleanMtsReceivingQueue","args":{}}
+[INFO][ 0xE304DB4][Nov 25 04:09:03.875][clean-mts-buffers][get] MTS bind successful. MTSq=41, SAP=6339, PID=28866, Descr=sam_coupler
+[INFO][ 0xE304DB4][Nov 25 04:09:03.875][clean-mts-buffers][get] Created new MTS queue 41 for thread 0xe304db40
+[INFO][ 0xE304DB4][Nov 25 04:09:03.875][clean-mts-buffers][SC_] Flushing MTSq 41...
+[INFO][ 0xE304DB4][Nov 25 04:09:03.875][clean-mts-buffers][SC_] Flushing global MTSq 9...
+[INFO][ 0xE304DB4][Nov 25 04:09:03.875][clean-mts-buffers][wri] Writing PAYLOAD!
+[INFO][ 0xE304DB4][Nov 25 04:09:03.875][clean-mts-buffers][wri] write: Writing this string: {"type":"REPLY","api":"SCI_CleanMtsReceivingQueue","args":{}}
+[INFO][ 0xE2F4CB4][Nov 25 04:09:03.875][event-client][print]    lStr = {"type":"REQUEST","api":"SCI_waitForPortAGEvents","args":{}}
+[INFO][ 0xE2F4CB4][Nov 25 04:09:03.875][event-client][SCI_wait] SCI_waitForPortAGEvents() called
+[INFO][ 0xE2F4CB4][Nov 25 04:09:03.875][event-client][get_anot] MTS bind successful. MTSq=42, SAP=6340, PID=28867, Descr=port_ag_event_listener
+[INFO][ 0xE2F4CB4][Nov 25 04:09:03.875][event-client][get_mts_] Created new MTS queue 42 for thread 0xe2f4cb40
+[INFO][ 0xE2F4CB4][Nov 25 04:09:03.875][event-client][SCI_wait] Waiting for registered events...
+[INFO][ 0xF739270][Nov 25 04:09:03.898][][MsgChannel]           Constructor MsgChannel sockFd=40!
+[INFO][ 0xF739270][Nov 25 04:09:03.898][][run]                  run: Spawning a thread to handle incoming connection...
+[INFO][ 0xE2AFFB4][Nov 25 04:09:03.898][][connHandler]          Connection Handler: channel: 0x9f3ca50, thread: 0xe2affb40
+[INFO][ 0xE2AFFB4][Nov 25 04:09:03.898][replay][serverInfoHand] lServerInfo->funcName[0]=SCI_ApplySystemPolicy
+[INFO][ 0xE2AFFB4][Nov 25 04:09:03.898][replay][serverInfoHand] lServerInfo->funcName[1]=SCI_AssignEgressPolicyMap
+[INFO][ 0xE2AFFB4][Nov 25 04:09:03.898][replay][serverInfoHand] lServerInfo->funcName[2]=SCI_AssignIngressPolicyMap
+[INFO][ 0xE2AFFB4][Nov 25 04:09:03.898][replay][serverInfoHand] lServerInfo->funcName[3]=SCI_ConfigErspanStaticRoute
+[INFO][ 0xE2AFFB4][Nov 25 04:09:03.898][replay][serverInfoHand] lServerInfo->funcName[4]=SCI_ConfigErspanSvi
+[INFO][ 0xE2AFFB4][Nov 25 04:09:03.898][replay][serverInfoHand] lServerInfo->funcName[5]=SCI_ConfigureClassMap
+[INFO][ 0xE2AFFB4][Nov 25 04:09:03.898][replay][serverInfoHand] lServerInfo->funcName[6]=SCI_ConfigureNppmProfileSet
+[INFO][ 0xE2AFFB4][Nov 25 04:09:03.898][replay][serverInfoHand] lServerInfo->funcName[7]=SCI_ConfigurePolicyMap
+[INFO][ 0xE2AFFB4][Nov 25 04:09:03.898][replay][serverInfoHand] lServerInfo->funcName[8]=SCI_ConfigureSnmp
+[INFO][ 0xE2AFFB4][Nov 25 04:09:03.898][replay][serverInfoHand] lServerInfo->funcName[9]=SCI_CreateFND
+[INFO][ 0xE2AFFB4][Nov 25 04:09:03.898][replay][serverInfoHand] lServerInfo->funcName[10]=SCI_CreatePortProfile
+[INFO][ 0xE2AFFB4][Nov 25 04:09:03.898][replay][serverInfoHand] lServerInfo->funcName[11]=SCI_CreateVmnd
+[INFO][ 0xE2AFFB4][Nov 25 04:09:03.898][replay][serverInfoHand] lServerInfo->funcName[12]=SCI_CreateVmndPool
+[INFO][ 0xE2AFFB4][Nov 25 04:09:03.898][replay][serverInfoHand] lServerInfo->funcName[13]=SCI_DeleteFND
+[INFO][ 0xE2AFFB4][Nov 25 04:09:03.898][replay][serverInfoHand] lServerInfo->funcName[14]=SCI_DeleteNameServer
+[INFO][ 0xE2AFFB4][Nov 25 04:09:03.898][replay][serverInfoHand] lServerInfo->funcName[15]=SCI_DeleteNtpServer
+[INFO][ 0xE2AFFB4][Nov 25 04:09:03.898][replay][serverInfoHand] lServerInfo->funcName[16]=SCI_DeletePolicyMap
+[INFO][ 0xE2AFFB4][Nov 25 04:09:03.898][replay][serverInfoHand] lServerInfo->funcName[17]=SCI_DeletePortProfile
+[INFO][ 0xE2AFFB4][Nov 25 04:09:03.898][replay][serverInfoHand] lServerInfo->funcName[18]=SCI_DeleteSnmpCommunity
+[INFO][ 0xE2AFFB4][Nov 25 04:09:03.898][replay][serverInfoHand] lServerInfo->funcName[19]=SCI_DeleteSnmpHost
+[INFO][ 0xE2AFFB4][Nov 25 04:09:03.898][replay][serverInfoHand] lServerInfo->funcName[20]=SCI_DeleteSnmpHostV2
+[INFO][ 0xE2AFFB4][Nov 25 04:09:03.898][replay][serverInfoHand] lServerInfo->funcName[21]=SCI_DeleteSnmpHostV3
+[INFO][ 0xE2AFFB4][Nov 25 04:09:03.898][replay][serverInfoHand] lServerInfo->funcName[22]=SCI_DeleteSnmpUser
+[INFO][ 0xE2AFFB4][Nov 25 04:09:03.898][replay][serverInfoHand] lServerInfo->funcName[23]=SCI_DeleteVmnd
+[INFO][ 0xE2AFFB4][Nov 25 04:09:03.898][replay][serverInfoHand] lServerInfo->funcName[24]=SCI_DeleteVmndPool
+[INFO][ 0xE2AFFB4][Nov 25 04:09:03.898][replay][serverInfoHand] lServerInfo->funcName[25]=SCI_DisableSnmp
+[INFO][ 0xE2AFFB4][Nov 25 04:09:03.898][replay][serverInfoHand] lServerInfo->funcName[26]=SCI_EnableSnmp
+[INFO][ 0xE2AFFB4][Nov 25 04:09:03.898][replay][serverInfoHand] lServerInfo->funcName[27]=SCI_ExtvmmCreatePP
+[INFO][ 0xE2AFFB4][Nov 25 04:09:03.898][replay][serverInfoHand] lServerInfo->funcName[28]=SCI_ExtvmmDeletePP
+[INFO][ 0xE2AFFB4][Nov 25 04:09:03.898][replay][serverInfoHand] lServerInfo->funcName[29]=SCI_ExtvmmFreeProfileInventory
+[INFO][ 0xE2AFFB4][Nov 25 04:09:03.898][replay][serverInfoHand] lServerInfo->funcName[30]=SCI_ExtvmmGetProfileInventory
+[INFO][ 0xE2AFFB4][Nov 25 04:09:03.898][replay][serverInfoHand] lServerInfo->funcName[31]=SCI_FreePortProfileBriefInv
+[INFO][ 0xE2AFFB4][Nov 25 04:09:03.898][replay][serverInfoHand] lServerInfo->funcName[32]=SCI_FreePortProfileInv
+[INFO][ 0xE2AFFB4][Nov 25 04:09:03.898][replay][serverInfoHand] lServerInfo->funcName[33]=SCI_FreePortProfileNetflowInv
+[INFO][ 0xE2AFFB4][Nov 25 04:09:03.898][replay][serverInfoHand] lServerInfo->funcName[34]=SCI_FreeServerList
+[INFO][ 0xE2AFFB4][Nov 25 04:09:03.898][replay][serverInfoHand] lServerInfo->funcName[35]=SCI_FreeVmndInv
+[INFO][ 0xE2AFFB4][Nov 25 04:09:03.898][replay][serverInfoHand] lServerInfo->funcName[36]=SCI_GetDynamicPortProfileInv
+[INFO][ 0xE2AFFB4][Nov 25 04:09:03.898][replay][serverInfoHand] lServerInfo->funcName[37]=SCI_GetGarbageCollectionState
+[INFO][ 0xE2AFFB4][Nov 25 04:09:03.898][replay][serverInfoHand] lServerInfo->funcName[38]=SCI_GetNameServers
+[INFO][ 0xE2AFFB4][Nov 25 04:09:03.898][replay][serverInfoHand] lServerInfo->funcName[39]=SCI_GetNtpServers
+[INFO][ 0xE2AFFB4][Nov 25 04:09:03.898][replay][serverInfoHand] lServerInfo->funcName[40]=SCI_GetPortIdInfoForVeth
+[INFO][ 0xE2AFFB4][Nov 25 04:09:03.898][replay][serverInfoHand] lServerInfo->funcName[41]=SCI_GetPortProfileBriefInv
+[INFO][ 0xE2AFFB4][Nov 25 04:09:03.898][replay][serverInfoHand] lServerInfo->funcName[42]=SCI_GetPortProfileInv
+[INFO][ 0xE2AFFB4][Nov 25 04:09:03.898][replay][serverInfoHand] lServerInfo->funcName[43]=SCI_GetPortProfileNetflowInv
+[INFO][ 0xE2AFFB4][Nov 25 04:09:03.898][replay][serverInfoHand] lServerInfo->funcName[44]=SCI_GetPortProfileSyncState
+[INFO][ 0xE2AFFB4][Nov 25 04:09:03.898][replay][serverInfoHand] lServerInfo->funcName[45]=SCI_GetSnmpCommunity
+[INFO][ 0xE2AFFB4][Nov 25 04:09:03.898][replay][serverInfoHand] lServerInfo->funcName[46]=SCI_GetSnmpHosts
+[INFO][ 0xE2AFFB4][Nov 25 04:09:03.898][replay][serverInfoHand] lServerInfo->funcName[47]=SCI_GetSnmpHostsV2
+[INFO][ 0xE2AFFB4][Nov 25 04:09:03.898][replay][serverInfoHand] lServerInfo->funcName[48]=SCI_GetSnmpHostsV3
+[INFO][ 0xE2AFFB4][Nov 25 04:09:03.898][replay][serverInfoHand] lServerInfo->funcName[49]=SCI_GetSnmpUsers
+[INFO][ 0xE2AFFB4][Nov 25 04:09:03.898][replay][serverInfoHand] lServerInfo->funcName[50]=SCI_GetVmndInv
+[INFO][ 0xE2AFFB4][Nov 25 04:09:03.898][replay][serverInfoHand] lServerInfo->funcName[51]=SCI_MarkPortProfileConfigDone
+[INFO][ 0xE2AFFB4][Nov 25 04:09:03.898][replay][serverInfoHand] lServerInfo->funcName[52]=SCI_MarkTrusted
+[INFO][ 0xE2AFFB4][Nov 25 04:09:03.898][replay][serverInfoHand] lServerInfo->funcName[53]=SCI_MarkUntrusted
+[INFO][ 0xE2AFFB4][Nov 25 04:09:03.898][replay][serverInfoHand] lServerInfo->funcName[54]=SCI_NppmRequestVifSet
+[INFO][ 0xE2AFFB4][Nov 25 04:09:03.898][replay][serverInfoHand] lServerInfo->funcName[55]=SCI_RemovePrivHostAssocVlanVmnd
+[INFO][ 0xE2AFFB4][Nov 25 04:09:03.898][replay][serverInfoHand] lServerInfo->funcName[56]=SCI_RemoveVmndPool
+[INFO][ 0xE2AFFB4][Nov 25 04:09:03.898][replay][serverInfoHand] lServerInfo->funcName[57]=SCI_ResetEgressPolicyMap
+[INFO][ 0xE2AFFB4][Nov 25 04:09:03.898][replay][serverInfoHand] lServerInfo->funcName[58]=SCI_ResetIngressPolicyMap
+[INFO][ 0xE2AFFB4][Nov 25 04:09:03.898][replay][serverInfoHand] lServerInfo->funcName[59]=SCI_ResetIntfCos
+[INFO][ 0xE2AFFB4][Nov 25 04:09:03.898][replay][serverInfoHand] lServerInfo->funcName[60]=SCI_ResetRateLimit
+[INFO][ 0xE2AFFB4][Nov 25 04:09:03.898][replay][serverInfoHand] lServerInfo->funcName[61]=SCI_SetAccessVlanVmnd
+[INFO][ 0xE2AFFB4][Nov 25 04:09:03.898][replay][serverInfoHand] lServerInfo->funcName[62]=SCI_SetChassisId
+[INFO][ 0xE2AFFB4][Nov 25 04:09:03.898][replay][serverInfoHand] lServerInfo->funcName[63]=SCI_SetDescVmnd
+[INFO][ 0xE2AFFB4][Nov 25 04:09:03.898][replay][serverInfoHand] lServerInfo->funcName[64]=SCI_SetFexQueueLimit
+[INFO][ 0xE2AFFB4][Nov 25 04:09:03.898][replay][serverInfoHand] lServerInfo->funcName[65]=SCI_SetFlowExporter
+[INFO][ 0xE2AFFB4][Nov 25 04:09:03.898][replay][serverInfoHand] lServerInfo->funcName[66]=SCI_SetFlowMonitor
+[INFO][ 0xE2AFFB4][Nov 25 04:09:03.898][replay][serverInfoHand] lServerInfo->funcName[67]=SCI_SetFlowPP
+[INFO][ 0xE2AFFB4][Nov 25 04:09:03.898][replay][serverInfoHand] lServerInfo->funcName[68]=SCI_SetFlowRecord
+[INFO][ 0xE2AFFB4][Nov 25 04:09:03.898][replay][serverInfoHand] lServerInfo->funcName[69]=SCI_SetFlowSvi
+[INFO][ 0xE2AFFB4][Nov 25 04:09:03.898][replay][serverInfoHand] lServerInfo->funcName[70]=SCI_SetFlowTimeout
+[INFO][ 0xE2AFFB4][Nov 25 04:09:03.898][replay][serverInfoHand] lServerInfo->funcName[71]=SCI_SetFlowVc
+[INFO][ 0xE2AFFB4][Nov 25 04:09:03.898][replay][serverInfoHand] lServerInfo->funcName[72]=SCI_SetGuidVmnd
+[INFO][ 0xE2AFFB4][Nov 25 04:09:03.898][replay][serverInfoHand] lServerInfo->funcName[73]=SCI_SetIntfCos
+[INFO][ 0xE2AFFB4][Nov 25 04:09:03.898][replay][serverInfoHand] lServerInfo->funcName[74]=SCI_SetIpRoute
+[INFO][ 0xE2AFFB4][Nov 25 04:09:03.898][replay][serverInfoHand] lServerInfo->funcName[75]=SCI_SetModeAccessVlanVmnd
+[INFO][ 0xE2AFFB4][Nov 25 04:09:03.898][replay][serverInfoHand] lServerInfo->funcName[76]=SCI_SetModePrivCommVlanVmnd
+[INFO][ 0xE2AFFB4][Nov 25 04:09:03.898][replay][serverInfoHand] lServerInfo->funcName[77]=SCI_SetModePrivIsoltdVlanVmnd
+[INFO][ 0xE2AFFB4][Nov 25 04:09:03.898][replay][serverInfoHand] lServerInfo->funcName[78]=SCI_SetModePrivPromiscVlanVmnd
+[INFO][ 0xE2AFFB4][Nov 25 04:09:03.898][replay][serverInfoHand] lServerInfo->funcName[79]=SCI_SetNTPServer
+[INFO][ 0xE2AFFB4][Nov 25 04:09:03.899][replay][serverInfoHand] lServerInfo->funcName[80]=SCI_SetNameServer
+[INFO][ 0xE2AFFB4][Nov 25 04:09:03.899][replay][serverInfoHand] lServerInfo->funcName[81]=SCI_SetPPGuid
+[INFO][ 0xE2AFFB4][Nov 25 04:09:03.899][replay][serverInfoHand] lServerInfo->funcName[82]=SCI_SetPfcMmuBuffer
+[INFO][ 0xE2AFFB4][Nov 25 04:09:03.899][replay][serverInfoHand] lServerInfo->funcName[83]=SCI_SetPfcWatchDogInterval
+[INFO][ 0xE2AFFB4][Nov 25 04:09:03.899][replay][serverInfoHand] lServerInfo->funcName[84]=SCI_SetPfcWatchDogShutdownMultip
+[INFO][ 0xE2AFFB4][Nov 25 04:09:03.899][replay][serverInfoHand] lServerInfo->funcName[85]=SCI_SetPfcWatchDogState
+[INFO][ 0xE2AFFB4][Nov 25 04:09:03.899][replay][serverInfoHand] lServerInfo->funcName[86]=SCI_SetPortProfileDescription
+[INFO][ 0xE2AFFB4][Nov 25 04:09:03.899][replay][serverInfoHand] lServerInfo->funcName[87]=SCI_SetPortProfileMaxPorts
+[INFO][ 0xE2AFFB4][Nov 25 04:09:03.899][replay][serverInfoHand] lServerInfo->funcName[88]=SCI_SetPortProfileSyncState
+[INFO][ 0xE2AFFB4][Nov 25 04:09:03.899][replay][serverInfoHand] lServerInfo->funcName[89]=SCI_SetPrimaryVlanFND
+[INFO][ 0xE2AFFB4][Nov 25 04:09:03.899][replay][serverInfoHand] lServerInfo->funcName[90]=SCI_SetPrivHostAssocVlanVmnd
+[INFO][ 0xE2AFFB4][Nov 25 04:09:03.899][replay][serverInfoHand] lServerInfo->funcName[91]=SCI_SetPrivMappVlanVmnd
+[INFO][ 0xE2AFFB4][Nov 25 04:09:03.899][replay][serverInfoHand] lServerInfo->funcName[92]=SCI_SetProfileAliasInfo
+[INFO][ 0xE2AFFB4][Nov 25 04:09:03.899][replay][serverInfoHand] lServerInfo->funcName[93]=SCI_SetQinQForwarding
+[INFO][ 0xE2AFFB4][Nov 25 04:09:03.899][replay][serverInfoHand] lServerInfo->funcName[94]=SCI_SetQoSGlobalECN
+[INFO][ 0xE2AFFB4][Nov 25 04:09:03.899][replay][serverInfoHand] lServerInfo->funcName[95]=SCI_SetRateLimit
+[INFO][ 0xE2AFFB4][Nov 25 04:09:03.899][replay][serverInfoHand] lServerInfo->funcName[96]=SCI_SetRetentionTimer
+[INFO][ 0xE2AFFB4][Nov 25 04:09:03.899][replay][serverInfoHand] lServerInfo->funcName[97]=SCI_SetRole
+[INFO][ 0xE2AFFB4][Nov 25 04:09:03.899][replay][serverInfoHand] lServerInfo->funcName[98]=SCI_SetSnmpHost
+[INFO][ 0xE2AFFB4][Nov 25 04:09:03.899][replay][serverInfoHand] lServerInfo->funcName[99]=SCI_SetSnmpHostV2
+[INFO][ 0xE2AFFB4][Nov 25 04:09:03.899][replay][serverInfoHand] lServerInfo->funcName[100]=SCI_SetSnmpHostV3
+[INFO][ 0xE2AFFB4][Nov 25 04:09:03.899][replay][serverInfoHand] lServerInfo->funcName[101]=SCI_SetSnmpSysContact
+[INFO][ 0xE2AFFB4][Nov 25 04:09:03.899][replay][serverInfoHand] lServerInfo->funcName[102]=SCI_SetSnmpSysLocation
+[INFO][ 0xE2AFFB4][Nov 25 04:09:03.899][replay][serverInfoHand] lServerInfo->funcName[103]=SCI_SetSnmpUser
+[INFO][ 0xE2AFFB4][Nov 25 04:09:03.899][replay][serverInfoHand] lServerInfo->funcName[104]=SCI_SetSyslogRfcCompliance
+[INFO][ 0xE2AFFB4][Nov 25 04:09:03.899][replay][serverInfoHand] lServerInfo->funcName[105]=SCI_SetUntaggedCos
+[INFO][ 0xE2AFFB4][Nov 25 04:09:03.899][replay][serverInfoHand] lServerInfo->funcName[106]=SCI_SetVmndPrimaryVlan
+[INFO][ 0xE2AFFB4][Nov 25 04:09:03.899][replay][serverInfoHand] lServerInfo->funcName[107]=SCI_SetVmndVlanModePrimary
+[INFO][ 0xE2AFFB4][Nov 25 04:09:03.899][replay][serverInfoHand] lServerInfo->funcName[108]=SCI_UnconfigSwPortNivMode
+[INFO][ 0xE2AFFB4][Nov 25 04:09:03.899][replay][serverInfoHand] lServerInfo->funcName[109]=SCI_UnsetUntaggedCos
+[INFO][ 0xE2AFFB4][Nov 25 04:09:03.899][replay][serverInfoHand] lServerInfo->funcName[110]=SCI_VmndPoolMemberShip
+[INFO][ 0xE2AFFB4][Nov 25 04:09:03.899][replay][serverInfoHand] lServerInfo->funcName[111]=SCI_cli_append_slash
+[INFO][ 0xE2AFFB4][Nov 25 04:09:03.899][replay][serverInfoHand] lServerInfo->funcName[112]=SCI_cli_close_output
+[INFO][ 0xE2AFFB4][Nov 25 04:09:03.899][replay][serverInfoHand] lServerInfo->funcName[113]=SCI_cli_convert_dcos_fileuri
+[INFO][ 0xE2AFFB4][Nov 25 04:09:03.899][replay][serverInfoHand] lServerInfo->funcName[114]=SCI_cli_convert_dcos_fileuri2vsh
+[INFO][ 0xE2AFFB4][Nov 25 04:09:03.899][replay][serverInfoHand] lServerInfo->funcName[115]=SCI_cli_convert_dcos_paraminfo
+[INFO][ 0xE2AFFB4][Nov 25 04:09:03.899][replay][serverInfoHand] lServerInfo->funcName[116]=SCI_cli_expand_fileuri
+[INFO][ 0xE2AFFB4][Nov 25 04:09:03.899][replay][serverInfoHand] lServerInfo->funcName[117]=SCI_cli_flush
+[INFO][ 0xE2AFFB4][Nov 25 04:09:03.899][replay][serverInfoHand] lServerInfo->funcName[118]=SCI_cli_free_session_iterator
+[INFO][ 0xE2AFFB4][Nov 25 04:09:03.899][replay][serverInfoHand] lServerInfo->funcName[119]=SCI_cli_get_mode_name
+[INFO][ 0xE2AFFB4][Nov 25 04:09:03.899][replay][serverInfoHand] lServerInfo->funcName[120]=SCI_cli_get_next_session
+[INFO][ 0xE2AFFB4][Nov 25 04:09:03.899][replay][serverInfoHand] lServerInfo->funcName[121]=SCI_cli_get_output
+[INFO][ 0xE2AFFB4][Nov 25 04:09:03.899][replay][serverInfoHand] lServerInfo->funcName[122]=SCI_cli_get_sessions
+[INFO][ 0xE2AFFB4][Nov 25 04:09:03.899][replay][serverInfoHand] lServerInfo->funcName[123]=SCI_cli_get_ttyname
+[INFO][ 0xE2AFFB4][Nov 25 04:09:03.899][replay][serverInfoHand] lServerInfo->funcName[124]=SCI_cli_get_ttypid
+[INFO][ 0xE2AFFB4][Nov 25 04:09:03.899][replay][serverInfoHand] lServerInfo->funcName[125]=SCI_cli_get_user_input
+[INFO][ 0xE2AFFB4][Nov 25 04:09:03.899][replay][serverInfoHand] lServerInfo->funcName[126]=SCI_cli_has_next_session
+[INFO][ 0xE2AFFB4][Nov 25 04:09:03.899][replay][serverInfoHand] lServerInfo->funcName[127]=SCI_cli_iget_ethernet
+[INFO][ 0xE2AFFB4][Nov 25 04:09:03.899][replay][serverInfoHand] lServerInfo->funcName[128]=SCI_cli_iget_fileuri
+[INFO][ 0xE2AFFB4][Nov 25 04:09:03.899][replay][serverInfoHand] lServerInfo->funcName[129]=SCI_cli_iget_float
+[INFO][ 0xE2AFFB4][Nov 25 04:09:03.899][replay][serverInfoHand] lServerInfo->funcName[130]=SCI_cli_iget_integer
+[INFO][ 0xE2AFFB4][Nov 25 04:09:03.899][replay][serverInfoHand] lServerInfo->funcName[131]=SCI_cli_iget_ipaddr
+[INFO][ 0xE2AFFB4][Nov 25 04:09:03.899][replay][serverInfoHand] lServerInfo->funcName[132]=SCI_cli_iget_ipv6addr
+[INFO][ 0xE2AFFB4][Nov 25 04:09:03.899][replay][serverInfoHand] lServerInfo->funcName[133]=SCI_cli_iget_longlong
+[INFO][ 0xE2AFFB4][Nov 25 04:09:03.899][replay][serverInfoHand] lServerInfo->funcName[134]=SCI_cli_iget_str_ethernet
+[INFO][ 0xE2AFFB4][Nov 25 04:09:03.899][replay][serverInfoHand] lServerInfo->funcName[135]=SCI_cli_iget_str_fileuri
+[INFO][ 0xE2AFFB4][Nov 25 04:09:03.899][replay][serverInfoHand] lServerInfo->funcName[136]=SCI_cli_iget_str_float
+[INFO][ 0xE2AFFB4][Nov 25 04:09:03.899][replay][serverInfoHand] lServerInfo->funcName[137]=SCI_cli_iget_str_integer
+[INFO][ 0xE2AFFB4][Nov 25 04:09:03.899][replay][serverInfoHand] lServerInfo->funcName[138]=SCI_cli_iget_str_ipaddr
+[INFO][ 0xE2AFFB4][Nov 25 04:09:03.899][replay][serverInfoHand] lServerInfo->funcName[139]=SCI_cli_iget_str_ipv6addr
+[INFO][ 0xE2AFFB4][Nov 25 04:09:03.899][replay][serverInfoHand] lServerInfo->funcName[140]=SCI_cli_iget_str_longlong
+[INFO][ 0xE2AFFB4][Nov 25 04:09:03.899][replay][serverInfoHand] lServerInfo->funcName[141]=SCI_cli_iget_str_string
+[INFO][ 0xE2AFFB4][Nov 25 04:09:03.899][replay][serverInfoHand] lServerInfo->funcName[142]=SCI_cli_iget_str_uinteger
+[INFO][ 0xE2AFFB4][Nov 25 04:09:03.899][replay][serverInfoHand] lServerInfo->funcName[143]=SCI_cli_iget_str_ulonglong
+[INFO][ 0xE2AFFB4][Nov 25 04:09:03.899][replay][serverInfoHand] lServerInfo->funcName[144]=SCI_cli_iget_str_wwn
+[INFO][ 0xE2AFFB4][Nov 25 04:09:03.899][replay][serverInfoHand] lServerInfo->funcName[145]=SCI_cli_iget_string
+[INFO][ 0xE2AFFB4][Nov 25 04:09:03.899][replay][serverInfoHand] lServerInfo->funcName[146]=SCI_cli_iget_uinteger
+[INFO][ 0xE2AFFB4][Nov 25 04:09:03.899][replay][serverInfoHand] lServerInfo->funcName[147]=SCI_cli_iget_ulonglong
+[INFO][ 0xE2AFFB4][Nov 25 04:09:03.899][replay][serverInfoHand] lServerInfo->funcName[148]=SCI_cli_iget_wwn
+[INFO][ 0xE2AFFB4][Nov 25 04:09:03.899][replay][serverInfoHand] lServerInfo->funcName[149]=SCI_cli_iis_set
+[INFO][ 0xE2AFFB4][Nov 25 04:09:03.899][replay][serverInfoHand] lServerInfo->funcName[150]=SCI_cli_is_user_remote
+[INFO][ 0xE2AFFB4][Nov 25 04:09:03.899][replay][serverInfoHand] lServerInfo->funcName[151]=SCI_cli_range_ethernet
+[INFO][ 0xE2AFFB4][Nov 25 04:09:03.899][replay][serverInfoHand] lServerInfo->funcName[152]=SCI_cli_range_fileuri
+[INFO][ 0xE2AFFB4][Nov 25 04:09:03.899][replay][serverInfoHand] lServerInfo->funcName[153]=SCI_cli_range_float
+[INFO][ 0xE2AFFB4][Nov 25 04:09:03.899][replay][serverInfoHand] lServerInfo->funcName[154]=SCI_cli_range_integer
+[INFO][ 0xE2AFFB4][Nov 25 04:09:03.899][replay][serverInfoHand] lServerInfo->funcName[155]=SCI_cli_range_ipaddr
+[INFO][ 0xE2AFFB4][Nov 25 04:09:03.899][replay][serverInfoHand] lServerInfo->funcName[156]=SCI_cli_range_ipv6addr
+[INFO][ 0xE2AFFB4][Nov 25 04:09:03.899][replay][serverInfoHand] lServerInfo->funcName[157]=SCI_cli_range_longlong
+[INFO][ 0xE2AFFB4][Nov 25 04:09:03.899][replay][serverInfoHand] lServerInfo->funcName[158]=SCI_cli_range_string
+[INFO][ 0xE2AFFB4][Nov 25 04:09:03.899][replay][serverInfoHand] lServerInfo->funcName[159]=SCI_cli_range_uinteger
+[INFO][ 0xE2AFFB4][Nov 25 04:09:03.899][replay][serverInfoHand] lServerInfo->funcName[160]=SCI_cli_range_ulonglong
+[INFO][ 0xE2AFFB4][Nov 25 04:09:03.899][replay][serverInfoHand] lServerInfo->funcName[161]=SCI_cli_range_uuid
+[INFO][ 0xE2AFFB4][Nov 25 04:09:03.899][replay][serverInfoHand] lServerInfo->funcName[162]=SCI_cli_range_uuidprefix
+[INFO][ 0xE2AFFB4][Nov 25 04:09:03.899][replay][serverInfoHand] lServerInfo->funcName[163]=SCI_cli_range_uuidsuffix
+[INFO][ 0xE2AFFB4][Nov 25 04:09:03.899][replay][serverInfoHand] lServerInfo->funcName[164]=SCI_cli_range_wwn
+[INFO][ 0xE2AFFB4][Nov 25 04:09:03.899][replay][serverInfoHand] lServerInfo->funcName[165]=SCI_cli_register_cmd
+[INFO][ 0xE2AFFB4][Nov 25 04:09:03.899][replay][serverInfoHand] lServerInfo->funcName[166]=SCI_cli_register_exit_cmd
+[INFO][ 0xE2AFFB4][Nov 25 04:09:03.899][replay][serverInfoHand] lServerInfo->funcName[167]=SCI_cli_retrieve_session_pinfo
+[INFO][ 0xE2AFFB4][Nov 25 04:09:03.899][replay][serverInfoHand] lServerInfo->funcName[168]=SCI_cli_set_cmd_extra_arg
+[INFO][ 0xE2AFFB4][Nov 25 04:09:03.899][replay][serverInfoHand] lServerInfo->funcName[169]=SCI_cli_set_dynamic_chmode
+[INFO][ 0xE2AFFB4][Nov 25 04:09:03.899][replay][serverInfoHand] lServerInfo->funcName[170]=SCI_cli_set_dynamic_prompt
+[INFO][ 0xE2AFFB4][Nov 25 04:09:03.899][replay][serverInfoHand] lServerInfo->funcName[171]=SCI_cli_set_output
+[INFO][ 0xE2AFFB4][Nov 25 04:09:03.899][replay][serverInfoHand] lServerInfo->funcName[172]=SCI_cli_vcmd_printf
+[INFO][ 0xE2AFFB4][Nov 25 04:09:03.899][replay][serverInfoHand] lServerInfo->funcName[173]=SCI_enableTacacsPlus
+[INFO][ 0xE2AFFB4][Nov 25 04:09:03.899][replay][serverInfoHand] lServerInfo->funcName[174]=SCI_freeAaaDomainMethod
+[INFO][ 0xE2AFFB4][Nov 25 04:09:03.899][replay][serverInfoHand] lServerInfo->funcName[175]=SCI_freeErspanSviInventory
+[INFO][ 0xE2AFFB4][Nov 25 04:09:03.899][replay][serverInfoHand] lServerInfo->funcName[176]=SCI_freeLdapServers
+[INFO][ 0xE2AFFB4][Nov 25 04:09:03.899][replay][serverInfoHand] lServerInfo->funcName[177]=SCI_freeNetflowIntfInventory
+[INFO][ 0xE2AFFB4][Nov 25 04:09:03.899][replay][serverInfoHand] lServerInfo->funcName[178]=SCI_freeNetflowInventory
+[INFO][ 0xE2AFFB4][Nov 25 04:09:03.899][replay][serverInfoHand] lServerInfo->funcName[179]=SCI_freeNiEthPortPktStatsInvento
+[INFO][ 0xE2AFFB4][Nov 25 04:09:03.899][replay][serverInfoHand] lServerInfo->funcName[180]=SCI_freeUdldInventory
+[INFO][ 0xE2AFFB4][Nov 25 04:09:03.899][replay][serverInfoHand] lServerInfo->funcName[181]=SCI_getAllErspanSviInventory
+[INFO][ 0xE2AFFB4][Nov 25 04:09:03.899][replay][serverInfoHand] lServerInfo->funcName[182]=SCI_getAllNetflowInventory
+[INFO][ 0xE2AFFB4][Nov 25 04:09:03.899][replay][serverInfoHand] lServerInfo->funcName[183]=SCI_getAllUdldInventory
+[INFO][ 0xE2AFFB4][Nov 25 04:09:03.899][replay][serverInfoHand] lServerInfo->funcName[184]=SCI_getErspanSviInventory
+[INFO][ 0xE2AFFB4][Nov 25 04:09:03.899][replay][serverInfoHand] lServerInfo->funcName[185]=SCI_getExtVMServerInventory
+[INFO][ 0xE2AFFB4][Nov 25 04:09:03.899][replay][serverInfoHand] lServerInfo->funcName[186]=SCI_getExtVMServerVersion
+[INFO][ 0xE2AFFB4][Nov 25 04:09:03.899][replay][serverInfoHand] lServerInfo->funcName[187]=SCI_getExtVMServerVersionWithTcp
+[INFO][ 0xE2AFFB4][Nov 25 04:09:03.899][replay][serverInfoHand] lServerInfo->funcName[188]=SCI_getNetflowIntfInventory
+[INFO][ 0xE2AFFB4][Nov 25 04:09:03.899][replay][serverInfoHand] lServerInfo->funcName[189]=SCI_getPfcMmuBuffer
+[INFO][ 0xE2AFFB4][Nov 25 04:09:03.899][replay][serverInfoHand] lServerInfo->funcName[190]=SCI_getPortAdminState
+[INFO][ 0xE2AFFB4][Nov 25 04:09:03.899][replay][serverInfoHand] lServerInfo->funcName[191]=SCI_getShellType
+[INFO][ 0xE2AFFB4][Nov 25 04:09:03.899][replay][serverInfoHand] lServerInfo->funcName[192]=SCI_getUdldInventory
+[INFO][ 0xE2AFFB4][Nov 25 04:09:03.899][replay][serverInfoHand] lServerInfo->funcName[193]=SCI_initSamCli
+[INFO][ 0xE2AFFB4][Nov 25 04:09:03.899][replay][serverInfoHand] lServerInfo->funcName[194]=SCI_printCommandStatus
+[INFO][ 0xE2AFFB4][Nov 25 04:09:03.899][replay][serverInfoHand] lServerInfo->funcName[195]=SCI_printShellType
+[INFO][ 0xE2AFFB4][Nov 25 04:09:03.899][replay][serverInfoHand] lServerInfo->funcName[196]=SCI_setGlobalRadiusConfig
+[INFO][ 0xE2AFFB4][Nov 25 04:09:03.899][replay][serverInfoHand] lServerInfo->funcName[197]=SCI_setKeyRing
+[INFO][ 0xE2AFFB4][Nov 25 04:09:03.899][replay][serverInfoHand] lServerInfo->funcName[198]=SCI_setRadiusGroup
+[INFO][ 0xE2AFFB4][Nov 25 04:09:03.899][replay][serverInfoHand] lServerInfo->funcName[199]=SCI_setRadiusServer
+[INFO][ 0xE2AFFB4][Nov 25 04:09:03.899][replay][serverInfoHand] lServerInfo->funcName[200]=SCI_setSshService
+[INFO][ 0xE2AFFB4][Nov 25 04:09:03.899][replay][serverInfoHand] lServerInfo->funcName[201]=SCI_setTacacsGroup
+[INFO][ 0xE2AFFB4][Nov 25 04:09:03.899][replay][serverInfoHand] lServerInfo->funcName[202]=SCI_setTacacsPlusGlobalConfig
+[INFO][ 0xE2AFFB4][Nov 25 04:09:03.899][replay][serverInfoHand] lServerInfo->funcName[203]=SCI_setTacacsPlusServer
+[INFO][ 0xE2AFFB4][Nov 25 04:09:03.899][replay][serverInfoHand] lServerInfo->funcName[204]=SCI_setTelnetService
+[INFO][ 0xE2AFFB4][Nov 25 04:09:03.899][replay][serverInfoHand] lServerInfo->funcName[205]=SCI_waitForCliEvents
+[INFO][ 0xE2AFFB4][Nov 25 04:09:03.900][replay][print]          lStr = {"type":"REQUEST","api":"SCI_configLdapGroup","args":{"aInConf":{"name":"ldap","basedn":"","attribute":"","filter":""}}}
+[INFO][ 0xE2AFFB4][Nov 25 04:09:03.900][replay][get_another_mt] MTS bind successful. MTSq=44, SAP=6341, PID=28869, Descr=sam_coupler
+[INFO][ 0xE2AFFB4][Nov 25 04:09:03.900][replay][get_mts_queue_] Created new MTS queue 44 for thread 0xe2affb40
+[INFO][ 0xE2AFFB4][Nov 25 04:09:03.901][replay][write]          Writing PAYLOAD!
+[INFO][ 0xE2AFFB4][Nov 25 04:09:03.901][replay][write]          write: Writing this string: {"type":"REPLY","api":"SCI_configLdapGroup","retval":0,"args":{}}
+[INFO][ 0xE2AFFB4][Nov 25 04:09:04.206][replay][print]          lStr = {"type":"REQUEST","api":"SCI_setAaaDomainMethod","args":{"aInName":"default","aInAuthMod":1,"aInVal":{"type":1,"realm":0,"server_group":"local"}}}
+[INFO][ 0xE2AFFB4][Nov 25 04:09:04.206][replay][SCI_setAaaDoma] SCI_setAaaDomainMethod
+[INFO][ 0xE2AFFB4][Nov 25 04:09:04.206][replay][SCI_setAaaDoma] AAA type 1, Appl type login, appl sub type default, realm 0 group local
+[INFO][ 0xE2AFFB4][Nov 25 04:09:04.206][replay][SCI_setAaaDoma] Methods to be configured for login: default local 
+[INFO][ 0xE2AFFB4][Nov 25 04:09:04.206][replay][SCI_setAaaDoma] Methods Read for login:default local 
+[INFO][ 0xE2AFFB4][Nov 25 04:09:04.206][replay][SCI_setAaaDoma] cmi_aaa_method_config() successful!
+[INFO][ 0xE2AFFB4][Nov 25 04:09:04.206][replay][write]          Writing PAYLOAD!
+[INFO][ 0xE2AFFB4][Nov 25 04:09:04.206][replay][write]          write: Writing this string: {"type":"REPLY","api":"SCI_setAaaDomainMethod","retval":0,"args":{}}
+[INFO][ 0xE2AFFB4][Nov 25 04:09:04.206][replay][print]          lStr = {"type":"REQUEST","api":"SCI_deleteNonSamServerGroups","args":{"aInRealm":3,"aInSamGroupList":[],"aInSamGroupCount":0}}
+[INFO][ 0xE2AFFB4][Nov 25 04:09:04.207][replay][SCI_deleteNonS] SCI_deleteNonSamServerGroups: sam groups 0
+[INFO][ 0xE2AFFB4][Nov 25 04:09:04.207][replay][SCI_deleteNonS] 0 groups from NXOS which are not sam
+[INFO][ 0xE2AFFB4][Nov 25 04:09:04.207][replay][SCI_deleteNonS] Exiting function: SCI_deleteNonSamServerGroups ret: 0
+[INFO][ 0xE2AFFB4][Nov 25 04:09:04.207][replay][write]          Writing PAYLOAD!
+[INFO][ 0xE2AFFB4][Nov 25 04:09:04.207][replay][write]          write: Writing this string: {"type":"REPLY","api":"SCI_deleteNonSamServerGroups","retval":0,"args":{}}
+[INFO][ 0xE2AFFB4][Nov 25 04:09:04.496][replay][print]          lStr = {"type":"REQUEST","api":"SCI_setLdapGroupMap","args":{"aInVal":[],"aInCount":0}}
+[INFO][ 0xE2AFFB4][Nov 25 04:09:04.497][replay][SCI_setLdapGro] Group maps configured 0
+[INFO][ 0xE2AFFB4][Nov 25 04:09:04.498][replay][write]          Writing PAYLOAD!
+[INFO][ 0xE2AFFB4][Nov 25 04:09:04.498][replay][write]          write: Writing this string: {"type":"REPLY","api":"SCI_setLdapGroupMap","retval":0,"args":{}}
+[INFO][ 0xE2AFFB4][Nov 25 04:09:04.498][replay][print]          lStr = {"type":"REQUEST","api":"SCI_setLdapGroupMap","args":{"aInVal":[],"aInCount":0}}
+[INFO][ 0xE2AFFB4][Nov 25 04:09:04.499][replay][SCI_setLdapGro] Group maps configured 0
+[INFO][ 0xE2AFFB4][Nov 25 04:09:04.500][replay][write]          Writing PAYLOAD!
+[INFO][ 0xE2AFFB4][Nov 25 04:09:04.500][replay][write]          write: Writing this string: {"type":"REPLY","api":"SCI_setLdapGroupMap","retval":0,"args":{}}
+[INFO][ 0xE2AFFB4][Nov 25 04:09:04.500][replay][print]          lStr = {"type":"REQUEST","api":"SCI_setLdapGlobalConfig","args":{"aInVal":{"group_recurse":0,"group_enable":0,"timeout":0,"memberof_attribute":"","basedn":"","attribute":"","filter":""}}}
+[INFO][ 0xE2AFFB4][Nov 25 04:09:04.501][replay][write]          Writing PAYLOAD!
+[INFO][ 0xE2AFFB4][Nov 25 04:09:04.501][replay][write]          write: Writing this string: {"type":"REPLY","api":"SCI_setLdapGlobalConfig","retval":0,"args":{}}
+[INFO][ 0xE304DB4][Nov 25 04:14:04.083][clean-mts-buffers][pri] lStr = {"type":"REQUEST","api":"SCI_CleanMtsReceivingQueue","args":{}}
+[INFO][ 0xE304DB4][Nov 25 04:14:04.083][clean-mts-buffers][SC_] Flushing MTSq 41...
+[INFO][ 0xE304DB4][Nov 25 04:14:04.083][clean-mts-buffers][SC_] Flushing global MTSq 9...
+[INFO][ 0xE304DB4][Nov 25 04:14:04.083][clean-mts-buffers][wri] Writing PAYLOAD!
+[INFO][ 0xE304DB4][Nov 25 04:14:04.083][clean-mts-buffers][wri] write: Writing this string: {"type":"REPLY","api":"SCI_CleanMtsReceivingQueue","args":{}}
+[INFO][ 0xE304DB4][Nov 25 04:19:04.083][clean-mts-buffers][pri] lStr = {"type":"REQUEST","api":"SCI_CleanMtsReceivingQueue","args":{}}
+[INFO][ 0xE304DB4][Nov 25 04:19:04.083][clean-mts-buffers][SC_] Flushing MTSq 41...
+[INFO][ 0xE304DB4][Nov 25 04:19:04.083][clean-mts-buffers][SC_] Flushing global MTSq 9...
+[INFO][ 0xE304DB4][Nov 25 04:19:04.083][clean-mts-buffers][wri] Writing PAYLOAD!
+[INFO][ 0xE304DB4][Nov 25 04:19:04.083][clean-mts-buffers][wri] write: Writing this string: {"type":"REPLY","api":"SCI_CleanMtsReceivingQueue","args":{}}
+[INFO][ 0xE304DB4][Nov 25 04:24:04.084][clean-mts-buffers][pri] lStr = {"type":"REQUEST","api":"SCI_CleanMtsReceivingQueue","args":{}}
+[INFO][ 0xE304DB4][Nov 25 04:24:04.084][clean-mts-buffers][SC_] Flushing MTSq 41...
+[INFO][ 0xE304DB4][Nov 25 04:24:04.084][clean-mts-buffers][SC_] Flushing global MTSq 9...
+[INFO][ 0xE304DB4][Nov 25 04:24:04.084][clean-mts-buffers][wri] Writing PAYLOAD!
+[INFO][ 0xE304DB4][Nov 25 04:24:04.084][clean-mts-buffers][wri] write: Writing this string: {"type":"REPLY","api":"SCI_CleanMtsReceivingQueue","args":{}}
+[INFO][ 0xE304DB4][Nov 25 04:29:04.085][clean-mts-buffers][pri] lStr = {"type":"REQUEST","api":"SCI_CleanMtsReceivingQueue","args":{}}
+[INFO][ 0xE304DB4][Nov 25 04:29:04.085][clean-mts-buffers][SC_] Flushing MTSq 41...
+[INFO][ 0xE304DB4][Nov 25 04:29:04.085][clean-mts-buffers][SC_] Flushing global MTSq 9...
+[INFO][ 0xE304DB4][Nov 25 04:29:04.085][clean-mts-buffers][wri] Writing PAYLOAD!
+[INFO][ 0xE304DB4][Nov 25 04:29:04.085][clean-mts-buffers][wri] write: Writing this string: {"type":"REPLY","api":"SCI_CleanMtsReceivingQueue","args":{}}
+[INFO][ 0xE304DB4][Nov 25 04:34:04.094][clean-mts-buffers][pri] lStr = {"type":"REQUEST","api":"SCI_CleanMtsReceivingQueue","args":{}}
+[INFO][ 0xE304DB4][Nov 25 04:34:04.094][clean-mts-buffers][SC_] Flushing MTSq 41...
+[INFO][ 0xE304DB4][Nov 25 04:34:04.094][clean-mts-buffers][SC_] Flushing global MTSq 9...
+[INFO][ 0xE304DB4][Nov 25 04:34:04.094][clean-mts-buffers][wri] Writing PAYLOAD!
+[INFO][ 0xE304DB4][Nov 25 04:34:04.094][clean-mts-buffers][wri] write: Writing this string: {"type":"REPLY","api":"SCI_CleanMtsReceivingQueue","args":{}}
+[INFO][ 0xE304DB4][Nov 25 04:39:04.095][clean-mts-buffers][pri] lStr = {"type":"REQUEST","api":"SCI_CleanMtsReceivingQueue","args":{}}
+[INFO][ 0xE304DB4][Nov 25 04:39:04.095][clean-mts-buffers][SC_] Flushing MTSq 41...
+[INFO][ 0xE304DB4][Nov 25 04:39:04.095][clean-mts-buffers][SC_] Flushing global MTSq 9...
+[INFO][ 0xE304DB4][Nov 25 04:39:04.095][clean-mts-buffers][wri] Writing PAYLOAD!
+[INFO][ 0xE304DB4][Nov 25 04:39:04.095][clean-mts-buffers][wri] write: Writing this string: {"type":"REPLY","api":"SCI_CleanMtsReceivingQueue","args":{}}
+[INFO][ 0xE304DB4][Nov 25 04:44:04.120][clean-mts-buffers][pri] lStr = {"type":"REQUEST","api":"SCI_CleanMtsReceivingQueue","args":{}}
+[INFO][ 0xE304DB4][Nov 25 04:44:04.120][clean-mts-buffers][SC_] Flushing MTSq 41...
+[INFO][ 0xE304DB4][Nov 25 04:44:04.120][clean-mts-buffers][SC_] Flushing global MTSq 9...
+[INFO][ 0xE304DB4][Nov 25 04:44:04.120][clean-mts-buffers][wri] Writing PAYLOAD!
+[INFO][ 0xE304DB4][Nov 25 04:44:04.120][clean-mts-buffers][wri] write: Writing this string: {"type":"REPLY","api":"SCI_CleanMtsReceivingQueue","args":{}}
+[INFO][ 0xE304DB4][Nov 25 04:49:04.121][clean-mts-buffers][pri] lStr = {"type":"REQUEST","api":"SCI_CleanMtsReceivingQueue","args":{}}
+[INFO][ 0xE304DB4][Nov 25 04:49:04.121][clean-mts-buffers][SC_] Flushing MTSq 41...
+[INFO][ 0xE304DB4][Nov 25 04:49:04.121][clean-mts-buffers][SC_] Flushing global MTSq 9...
+[INFO][ 0xE304DB4][Nov 25 04:49:04.121][clean-mts-buffers][wri] Writing PAYLOAD!
+[INFO][ 0xE304DB4][Nov 25 04:49:04.121][clean-mts-buffers][wri] write: Writing this string: {"type":"REPLY","api":"SCI_CleanMtsReceivingQueue","args":{}}
+[INFO][ 0xE304DB4][Nov 25 04:54:04.121][clean-mts-buffers][pri] lStr = {"type":"REQUEST","api":"SCI_CleanMtsReceivingQueue","args":{}}
+[INFO][ 0xE304DB4][Nov 25 04:54:04.121][clean-mts-buffers][SC_] Flushing MTSq 41...
+[INFO][ 0xE304DB4][Nov 25 04:54:04.121][clean-mts-buffers][SC_] Flushing global MTSq 9...
+[INFO][ 0xE304DB4][Nov 25 04:54:04.121][clean-mts-buffers][wri] Writing PAYLOAD!
+[INFO][ 0xE304DB4][Nov 25 04:54:04.121][clean-mts-buffers][wri] write: Writing this string: {"type":"REPLY","api":"SCI_CleanMtsReceivingQueue","args":{}}
+[INFO][ 0xE304DB4][Nov 25 04:59:04.122][clean-mts-buffers][pri] lStr = {"type":"REQUEST","api":"SCI_CleanMtsReceivingQueue","args":{}}
+[INFO][ 0xE304DB4][Nov 25 04:59:04.122][clean-mts-buffers][SC_] Flushing MTSq 41...
+[INFO][ 0xE304DB4][Nov 25 04:59:04.122][clean-mts-buffers][SC_] Flushing global MTSq 9...
+[INFO][ 0xE304DB4][Nov 25 04:59:04.122][clean-mts-buffers][wri] Writing PAYLOAD!
+[INFO][ 0xE304DB4][Nov 25 04:59:04.122][clean-mts-buffers][wri] write: Writing this string: {"type":"REPLY","api":"SCI_CleanMtsReceivingQueue","args":{}}
+[INFO][ 0xE304DB4][Nov 25 05:04:04.122][clean-mts-buffers][pri] lStr = {"type":"REQUEST","api":"SCI_CleanMtsReceivingQueue","args":{}}
+[INFO][ 0xE304DB4][Nov 25 05:04:04.122][clean-mts-buffers][SC_] Flushing MTSq 41...
+[INFO][ 0xE304DB4][Nov 25 05:04:04.122][clean-mts-buffers][SC_] Flushing global MTSq 9...
+[INFO][ 0xE304DB4][Nov 25 05:04:04.123][clean-mts-buffers][wri] Writing PAYLOAD!
+[INFO][ 0xE304DB4][Nov 25 05:04:04.123][clean-mts-buffers][wri] write: Writing this string: {"type":"REPLY","api":"SCI_CleanMtsReceivingQueue","args":{}}
+[INFO][ 0xE304DB4][Nov 25 05:09:04.123][clean-mts-buffers][pri] lStr = {"type":"REQUEST","api":"SCI_CleanMtsReceivingQueue","args":{}}
+[INFO][ 0xE304DB4][Nov 25 05:09:04.123][clean-mts-buffers][SC_] Flushing MTSq 41...
+[INFO][ 0xE304DB4][Nov 25 05:09:04.123][clean-mts-buffers][SC_] Flushing global MTSq 9...
+[INFO][ 0xE304DB4][Nov 25 05:09:04.123][clean-mts-buffers][wri] Writing PAYLOAD!
+[INFO][ 0xE304DB4][Nov 25 05:09:04.123][clean-mts-buffers][wri] write: Writing this string: {"type":"REPLY","api":"SCI_CleanMtsReceivingQueue","args":{}}
+[INFO][ 0xE304DB4][Nov 25 05:14:04.124][clean-mts-buffers][pri] lStr = {"type":"REQUEST","api":"SCI_CleanMtsReceivingQueue","args":{}}
+[INFO][ 0xE304DB4][Nov 25 05:14:04.124][clean-mts-buffers][SC_] Flushing MTSq 41...
+[INFO][ 0xE304DB4][Nov 25 05:14:04.124][clean-mts-buffers][SC_] Flushing global MTSq 9...
+[INFO][ 0xE304DB4][Nov 25 05:14:04.124][clean-mts-buffers][wri] Writing PAYLOAD!
+[INFO][ 0xE304DB4][Nov 25 05:14:04.124][clean-mts-buffers][wri] write: Writing this string: {"type":"REPLY","api":"SCI_CleanMtsReceivingQueue","args":{}}
+[INFO][ 0xE304DB4][Nov 25 05:19:04.125][clean-mts-buffers][pri] lStr = {"type":"REQUEST","api":"SCI_CleanMtsReceivingQueue","args":{}}
+[INFO][ 0xE304DB4][Nov 25 05:19:04.125][clean-mts-buffers][SC_] Flushing MTSq 41...
+[INFO][ 0xE304DB4][Nov 25 05:19:04.125][clean-mts-buffers][SC_] Flushing global MTSq 9...
+[INFO][ 0xE304DB4][Nov 25 05:19:04.125][clean-mts-buffers][wri] Writing PAYLOAD!
+[INFO][ 0xE304DB4][Nov 25 05:19:04.125][clean-mts-buffers][wri] write: Writing this string: {"type":"REPLY","api":"SCI_CleanMtsReceivingQueue","args":{}}
+[INFO][ 0xE304DB4][Nov 25 05:24:04.127][clean-mts-buffers][pri] lStr = {"type":"REQUEST","api":"SCI_CleanMtsReceivingQueue","args":{}}
+[INFO][ 0xE304DB4][Nov 25 05:24:04.127][clean-mts-buffers][SC_] Flushing MTSq 41...
+[INFO][ 0xE304DB4][Nov 25 05:24:04.127][clean-mts-buffers][SC_] Flushing global MTSq 9...
+[INFO][ 0xE304DB4][Nov 25 05:24:04.127][clean-mts-buffers][wri] Writing PAYLOAD!
+[INFO][ 0xE304DB4][Nov 25 05:24:04.127][clean-mts-buffers][wri] write: Writing this string: {"type":"REPLY","api":"SCI_CleanMtsReceivingQueue","args":{}}
+[INFO][ 0xE304DB4][Nov 25 05:29:04.128][clean-mts-buffers][pri] lStr = {"type":"REQUEST","api":"SCI_CleanMtsReceivingQueue","args":{}}
+[INFO][ 0xE304DB4][Nov 25 05:29:04.128][clean-mts-buffers][SC_] Flushing MTSq 41...
+[INFO][ 0xE304DB4][Nov 25 05:29:04.128][clean-mts-buffers][SC_] Flushing global MTSq 9...
+[INFO][ 0xE304DB4][Nov 25 05:29:04.128][clean-mts-buffers][wri] Writing PAYLOAD!
+[INFO][ 0xE304DB4][Nov 25 05:29:04.128][clean-mts-buffers][wri] write: Writing this string: {"type":"REPLY","api":"SCI_CleanMtsReceivingQueue","args":{}}
+[INFO][ 0xE304DB4][Nov 25 05:34:04.129][clean-mts-buffers][pri] lStr = {"type":"REQUEST","api":"SCI_CleanMtsReceivingQueue","args":{}}
+[INFO][ 0xE304DB4][Nov 25 05:34:04.129][clean-mts-buffers][SC_] Flushing MTSq 41...
+[INFO][ 0xE304DB4][Nov 25 05:34:04.129][clean-mts-buffers][SC_] Flushing global MTSq 9...
+[INFO][ 0xE304DB4][Nov 25 05:34:04.129][clean-mts-buffers][wri] Writing PAYLOAD!
+[INFO][ 0xE304DB4][Nov 25 05:34:04.129][clean-mts-buffers][wri] write: Writing this string: {"type":"REPLY","api":"SCI_CleanMtsReceivingQueue","args":{}}
+[INFO][ 0xE304DB4][Nov 25 05:39:04.130][clean-mts-buffers][pri] lStr = {"type":"REQUEST","api":"SCI_CleanMtsReceivingQueue","args":{}}
+[INFO][ 0xE304DB4][Nov 25 05:39:04.130][clean-mts-buffers][SC_] Flushing MTSq 41...
+[INFO][ 0xE304DB4][Nov 25 05:39:04.130][clean-mts-buffers][SC_] Flushing global MTSq 9...
+[INFO][ 0xE304DB4][Nov 25 05:39:04.130][clean-mts-buffers][wri] Writing PAYLOAD!
+[INFO][ 0xE304DB4][Nov 25 05:39:04.130][clean-mts-buffers][wri] write: Writing this string: {"type":"REPLY","api":"SCI_CleanMtsReceivingQueue","args":{}}
+[INFO][ 0xE304DB4][Nov 25 05:44:04.136][clean-mts-buffers][pri] lStr = {"type":"REQUEST","api":"SCI_CleanMtsReceivingQueue","args":{}}
+[INFO][ 0xE304DB4][Nov 25 05:44:04.136][clean-mts-buffers][SC_] Flushing MTSq 41...
+[INFO][ 0xE304DB4][Nov 25 05:44:04.136][clean-mts-buffers][SC_] Flushing global MTSq 9...
+[INFO][ 0xE304DB4][Nov 25 05:44:04.136][clean-mts-buffers][wri] Writing PAYLOAD!
+[INFO][ 0xE304DB4][Nov 25 05:44:04.136][clean-mts-buffers][wri] write: Writing this string: {"type":"REPLY","api":"SCI_CleanMtsReceivingQueue","args":{}}
+[INFO][ 0xE304DB4][Nov 25 05:49:04.137][clean-mts-buffers][pri] lStr = {"type":"REQUEST","api":"SCI_CleanMtsReceivingQueue","args":{}}
+[INFO][ 0xE304DB4][Nov 25 05:49:04.137][clean-mts-buffers][SC_] Flushing MTSq 41...
+[INFO][ 0xE304DB4][Nov 25 05:49:04.137][clean-mts-buffers][SC_] Flushing global MTSq 9...
+[INFO][ 0xE304DB4][Nov 25 05:49:04.137][clean-mts-buffers][wri] Writing PAYLOAD!
+[INFO][ 0xE304DB4][Nov 25 05:49:04.137][clean-mts-buffers][wri] write: Writing this string: {"type":"REPLY","api":"SCI_CleanMtsReceivingQueue","args":{}}
+[INFO][ 0xE304DB4][Nov 25 05:54:04.150][clean-mts-buffers][pri] lStr = {"type":"REQUEST","api":"SCI_CleanMtsReceivingQueue","args":{}}
+[INFO][ 0xE304DB4][Nov 25 05:54:04.150][clean-mts-buffers][SC_] Flushing MTSq 41...
+[INFO][ 0xE304DB4][Nov 25 05:54:04.150][clean-mts-buffers][SC_] Flushing global MTSq 9...
+[INFO][ 0xE304DB4][Nov 25 05:54:04.150][clean-mts-buffers][wri] Writing PAYLOAD!
+[INFO][ 0xE304DB4][Nov 25 05:54:04.150][clean-mts-buffers][wri] write: Writing this string: {"type":"REPLY","api":"SCI_CleanMtsReceivingQueue","args":{}}
+[INFO][ 0xE304DB4][Nov 25 05:59:04.151][clean-mts-buffers][pri] lStr = {"type":"REQUEST","api":"SCI_CleanMtsReceivingQueue","args":{}}
+[INFO][ 0xE304DB4][Nov 25 05:59:04.151][clean-mts-buffers][SC_] Flushing MTSq 41...
+[INFO][ 0xE304DB4][Nov 25 05:59:04.151][clean-mts-buffers][SC_] Flushing global MTSq 9...
+[INFO][ 0xE304DB4][Nov 25 05:59:04.151][clean-mts-buffers][wri] Writing PAYLOAD!
+[INFO][ 0xE304DB4][Nov 25 05:59:04.151][clean-mts-buffers][wri] write: Writing this string: {"type":"REPLY","api":"SCI_CleanMtsReceivingQueue","args":{}}
+[INFO][ 0xE304DB4][Nov 25 06:04:04.152][clean-mts-buffers][pri] lStr = {"type":"REQUEST","api":"SCI_CleanMtsReceivingQueue","args":{}}
+[INFO][ 0xE304DB4][Nov 25 06:04:04.152][clean-mts-buffers][SC_] Flushing MTSq 41...
+[INFO][ 0xE304DB4][Nov 25 06:04:04.152][clean-mts-buffers][SC_] Flushing global MTSq 9...
+[INFO][ 0xE304DB4][Nov 25 06:04:04.152][clean-mts-buffers][wri] Writing PAYLOAD!
+[INFO][ 0xE304DB4][Nov 25 06:04:04.152][clean-mts-buffers][wri] write: Writing this string: {"type":"REPLY","api":"SCI_CleanMtsReceivingQueue","args":{}}
+[INFO][ 0xE304DB4][Nov 25 06:09:04.153][clean-mts-buffers][pri] lStr = {"type":"REQUEST","api":"SCI_CleanMtsReceivingQueue","args":{}}
+[INFO][ 0xE304DB4][Nov 25 06:09:04.153][clean-mts-buffers][SC_] Flushing MTSq 41...
+[INFO][ 0xE304DB4][Nov 25 06:09:04.153][clean-mts-buffers][SC_] Flushing global MTSq 9...
+[INFO][ 0xE304DB4][Nov 25 06:09:04.153][clean-mts-buffers][wri] Writing PAYLOAD!
+[INFO][ 0xE304DB4][Nov 25 06:09:04.153][clean-mts-buffers][wri] write: Writing this string: {"type":"REPLY","api":"SCI_CleanMtsReceivingQueue","args":{}}
+[INFO][ 0xE304DB4][Nov 25 06:14:04.153][clean-mts-buffers][pri] lStr = {"type":"REQUEST","api":"SCI_CleanMtsReceivingQueue","args":{}}
+[INFO][ 0xE304DB4][Nov 25 06:14:04.153][clean-mts-buffers][SC_] Flushing MTSq 41...
+[INFO][ 0xE304DB4][Nov 25 06:14:04.153][clean-mts-buffers][SC_] Flushing global MTSq 9...
+[INFO][ 0xE304DB4][Nov 25 06:14:04.153][clean-mts-buffers][wri] Writing PAYLOAD!
+[INFO][ 0xE304DB4][Nov 25 06:14:04.153][clean-mts-buffers][wri] write: Writing this string: {"type":"REPLY","api":"SCI_CleanMtsReceivingQueue","args":{}}
+[INFO][ 0xE304DB4][Nov 25 06:19:04.154][clean-mts-buffers][pri] lStr = {"type":"REQUEST","api":"SCI_CleanMtsReceivingQueue","args":{}}
+[INFO][ 0xE304DB4][Nov 25 06:19:04.154][clean-mts-buffers][SC_] Flushing MTSq 41...
+[INFO][ 0xE304DB4][Nov 25 06:19:04.154][clean-mts-buffers][SC_] Flushing global MTSq 9...
+[INFO][ 0xE304DB4][Nov 25 06:19:04.154][clean-mts-buffers][wri] Writing PAYLOAD!
+[INFO][ 0xE304DB4][Nov 25 06:19:04.154][clean-mts-buffers][wri] write: Writing this string: {"type":"REPLY","api":"SCI_CleanMtsReceivingQueue","args":{}}
+[INFO][ 0xE304DB4][Nov 25 06:24:04.155][clean-mts-buffers][pri] lStr = {"type":"REQUEST","api":"SCI_CleanMtsReceivingQueue","args":{}}
+[INFO][ 0xE304DB4][Nov 25 06:24:04.155][clean-mts-buffers][SC_] Flushing MTSq 41...
+[INFO][ 0xE304DB4][Nov 25 06:24:04.155][clean-mts-buffers][SC_] Flushing global MTSq 9...
+[INFO][ 0xE304DB4][Nov 25 06:24:04.155][clean-mts-buffers][wri] Writing PAYLOAD!
+[INFO][ 0xE304DB4][Nov 25 06:24:04.155][clean-mts-buffers][wri] write: Writing this string: {"type":"REPLY","api":"SCI_CleanMtsReceivingQueue","args":{}}
+[INFO][ 0xE304DB4][Nov 25 06:29:04.156][clean-mts-buffers][pri] lStr = {"type":"REQUEST","api":"SCI_CleanMtsReceivingQueue","args":{}}
+[INFO][ 0xE304DB4][Nov 25 06:29:04.156][clean-mts-buffers][SC_] Flushing MTSq 41...
+[INFO][ 0xE304DB4][Nov 25 06:29:04.156][clean-mts-buffers][SC_] Flushing global MTSq 9...
+[INFO][ 0xE304DB4][Nov 25 06:29:04.156][clean-mts-buffers][wri] Writing PAYLOAD!
+[INFO][ 0xE304DB4][Nov 25 06:29:04.156][clean-mts-buffers][wri] write: Writing this string: {"type":"REPLY","api":"SCI_CleanMtsReceivingQueue","args":{}}
+[INFO][ 0xE304DB4][Nov 25 06:34:04.156][clean-mts-buffers][pri] lStr = {"type":"REQUEST","api":"SCI_CleanMtsReceivingQueue","args":{}}
+[INFO][ 0xE304DB4][Nov 25 06:34:04.156][clean-mts-buffers][SC_] Flushing MTSq 41...
+[INFO][ 0xE304DB4][Nov 25 06:34:04.156][clean-mts-buffers][SC_] Flushing global MTSq 9...
+[INFO][ 0xE304DB4][Nov 25 06:34:04.156][clean-mts-buffers][wri] Writing PAYLOAD!
+[INFO][ 0xE304DB4][Nov 25 06:34:04.156][clean-mts-buffers][wri] write: Writing this string: {"type":"REPLY","api":"SCI_CleanMtsReceivingQueue","args":{}}
+[INFO][ 0xE304DB4][Nov 25 06:39:04.157][clean-mts-buffers][pri] lStr = {"type":"REQUEST","api":"SCI_CleanMtsReceivingQueue","args":{}}
+[INFO][ 0xE304DB4][Nov 25 06:39:04.157][clean-mts-buffers][SC_] Flushing MTSq 41...
+[INFO][ 0xE304DB4][Nov 25 06:39:04.157][clean-mts-buffers][SC_] Flushing global MTSq 9...
+[INFO][ 0xE304DB4][Nov 25 06:39:04.157][clean-mts-buffers][wri] Writing PAYLOAD!
+[INFO][ 0xE304DB4][Nov 25 06:39:04.157][clean-mts-buffers][wri] write: Writing this string: {"type":"REPLY","api":"SCI_CleanMtsReceivingQueue","args":{}}
+[INFO][ 0xE304DB4][Nov 25 06:44:04.160][clean-mts-buffers][pri] lStr = {"type":"REQUEST","api":"SCI_CleanMtsReceivingQueue","args":{}}
+[INFO][ 0xE304DB4][Nov 25 06:44:04.160][clean-mts-buffers][SC_] Flushing MTSq 41...
+[INFO][ 0xE304DB4][Nov 25 06:44:04.160][clean-mts-buffers][SC_] Flushing global MTSq 9...
+[INFO][ 0xE304DB4][Nov 25 06:44:04.160][clean-mts-buffers][wri] Writing PAYLOAD!
+[INFO][ 0xE304DB4][Nov 25 06:44:04.160][clean-mts-buffers][wri] write: Writing this string: {"type":"REPLY","api":"SCI_CleanMtsReceivingQueue","args":{}}
+[INFO][ 0xE304DB4][Nov 25 06:49:04.162][clean-mts-buffers][pri] lStr = {"type":"REQUEST","api":"SCI_CleanMtsReceivingQueue","args":{}}
+[INFO][ 0xE304DB4][Nov 25 06:49:04.162][clean-mts-buffers][SC_] Flushing MTSq 41...
+[INFO][ 0xE304DB4][Nov 25 06:49:04.162][clean-mts-buffers][SC_] Flushing global MTSq 9...
+[INFO][ 0xE304DB4][Nov 25 06:49:04.162][clean-mts-buffers][wri] Writing PAYLOAD!
+[INFO][ 0xE304DB4][Nov 25 06:49:04.162][clean-mts-buffers][wri] write: Writing this string: {"type":"REPLY","api":"SCI_CleanMtsReceivingQueue","args":{}}
+[INFO][ 0xE304DB4][Nov 25 06:54:04.169][clean-mts-buffers][pri] lStr = {"type":"REQUEST","api":"SCI_CleanMtsReceivingQueue","args":{}}
+[INFO][ 0xE304DB4][Nov 25 06:54:04.169][clean-mts-buffers][SC_] Flushing MTSq 41...
+[INFO][ 0xE304DB4][Nov 25 06:54:04.169][clean-mts-buffers][SC_] Flushing global MTSq 9...
+[INFO][ 0xE304DB4][Nov 25 06:54:04.169][clean-mts-buffers][wri] Writing PAYLOAD!
+[INFO][ 0xE304DB4][Nov 25 06:54:04.169][clean-mts-buffers][wri] write: Writing this string: {"type":"REPLY","api":"SCI_CleanMtsReceivingQueue","args":{}}
+[INFO][ 0xE304DB4][Nov 25 06:59:04.170][clean-mts-buffers][pri] lStr = {"type":"REQUEST","api":"SCI_CleanMtsReceivingQueue","args":{}}
+[INFO][ 0xE304DB4][Nov 25 06:59:04.170][clean-mts-buffers][SC_] Flushing MTSq 41...
+[INFO][ 0xE304DB4][Nov 25 06:59:04.170][clean-mts-buffers][SC_] Flushing global MTSq 9...
+[INFO][ 0xE304DB4][Nov 25 06:59:04.170][clean-mts-buffers][wri] Writing PAYLOAD!
+[INFO][ 0xE304DB4][Nov 25 06:59:04.170][clean-mts-buffers][wri] write: Writing this string: {"type":"REPLY","api":"SCI_CleanMtsReceivingQueue","args":{}}
+[INFO][ 0xE304DB4][Nov 25 07:04:04.186][clean-mts-buffers][pri] lStr = {"type":"REQUEST","api":"SCI_CleanMtsReceivingQueue","args":{}}
+[INFO][ 0xE304DB4][Nov 25 07:04:04.186][clean-mts-buffers][SC_] Flushing MTSq 41...
+[INFO][ 0xE304DB4][Nov 25 07:04:04.186][clean-mts-buffers][SC_] Flushing global MTSq 9...
+[INFO][ 0xE304DB4][Nov 25 07:04:04.186][clean-mts-buffers][wri] Writing PAYLOAD!
+[INFO][ 0xE304DB4][Nov 25 07:04:04.186][clean-mts-buffers][wri] write: Writing this string: {"type":"REPLY","api":"SCI_CleanMtsReceivingQueue","args":{}}
+[INFO][ 0xE304DB4][Nov 25 07:09:04.187][clean-mts-buffers][pri] lStr = {"type":"REQUEST","api":"SCI_CleanMtsReceivingQueue","args":{}}
+[INFO][ 0xE304DB4][Nov 25 07:09:04.187][clean-mts-buffers][SC_] Flushing MTSq 41...
+[INFO][ 0xE304DB4][Nov 25 07:09:04.187][clean-mts-buffers][SC_] Flushing global MTSq 9...
+[INFO][ 0xE304DB4][Nov 25 07:09:04.187][clean-mts-buffers][wri] Writing PAYLOAD!
+[INFO][ 0xE304DB4][Nov 25 07:09:04.187][clean-mts-buffers][wri] write: Writing this string: {"type":"REPLY","api":"SCI_CleanMtsReceivingQueue","args":{}}

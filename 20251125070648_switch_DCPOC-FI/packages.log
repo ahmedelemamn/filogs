@@ -1,0 +1,100 @@
+{
+    "base-runtime": {
+        "VERSION": "1.0.11-202411060721", 
+        "FILE": "base-runtime-1.0.11-202411060721.bin"
+    }, 
+    "techsupport": {
+        "VERSION": "1.0.11-202411060721", 
+        "FILE": "techsupport-1.0.11-202411060721.bin"
+    }, 
+    "audit": {
+        "VERSION": "1.0.11-202411060718", 
+        "FILE": "audit-1.0.11-202411060718.bin"
+    }, 
+    "static-lib": {
+        "VERSION": "1.0.11-202411060718", 
+        "FILE": "static-lib-1.0.11-202411060718.bin"
+    }, 
+    "core": {
+        "VERSION": "1.0.11-202411060712", 
+        "FILE": "core-1.0.11-202411060712.bin", 
+        "DEPS": [
+            "base-runtime"
+        ]
+    }, 
+    "bmc-dc": {
+        "VERSION": "1.0.11-202411060721", 
+        "FILE": "bmc-dc-1.0.11-202411060721.bin", 
+        "DEPS": [
+            "core"
+        ]
+    }, 
+    "security": {
+        "VERSION": "1.0.11-202411060714", 
+        "FILE": "security-1.0.11-202411060714.bin", 
+        "DEPS": [
+            "core"
+        ]
+    }, 
+    "cli": {
+        "VERSION": "1.0.11-202411060721", 
+        "FILE": "cli-1.0.11-202411060721.bin", 
+        "DEPS": [
+            "core", 
+            "security"
+        ]
+    }, 
+    "webserver": {
+        "VERSION": "1.0.11-202411060719", 
+        "FILE": "webserver-1.0.11-202411060719.bin", 
+        "DEPS": [
+            "core", 
+            "security"
+        ]
+    }, 
+    "ui": {
+        "VERSION": "1.0.11-20241106044124777", 
+        "FILE": "ui-1.0.11-20241106044124777.bin", 
+        "DEPS": [
+            "webserver"
+        ]
+    }, 
+    "pmon": {
+        "VERSION": "1.0.11-202411060712", 
+        "FILE": "pmon-1.0.11-202411060712.bin", 
+        "DEPS": [
+            "core"
+        ]
+    }, 
+    "proxy": {
+        "VERSION": "1.0.11-202411060725", 
+        "FILE": "proxy-1.0.11-202411060725.bin", 
+        "DEPS": [
+            "pmon"
+        ]
+    }, 
+    "log-cleaner": {
+        "VERSION": "1.0.11-202411060721", 
+        "FILE": "log-cleaner-1.0.11-202411060721.bin", 
+        "DEPS": [
+            "pmon"
+        ]
+    }, 
+    "api-explorer": {
+        "VERSION": "1.0.11-202411060712", 
+        "FILE": "api-explorer-1.0.11-202411060712.bin", 
+        "DEPS": [
+            "proxy", 
+            "pmon"
+        ]
+    }, 
+    "apidocs": {
+        "VERSION": "1.0.11-20241106071113311", 
+        "FILE": "apidocs-1.0.11-20241106071113311.bin", 
+        "DEPS": [
+            "core", 
+            "webserver", 
+            "api-explorer"
+        ]
+    }
+}

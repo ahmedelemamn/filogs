@@ -1,0 +1,137 @@
+2025-11-25T04:09:00.846Z	INFO	helpers/utils.go:138	Reading sam.config	{"genericString": "/opt/db/sam.config"}
+2025-11-25T04:09:00.847Z	INFO	helpers/utils.go:157	Ha enabled
+2025-11-25T04:09:00.847Z	INFO	cmd/api-explorer.go:121	Fetch inventory details	{"genericString": 1}
+2025-11-25T04:09:00.847Z	INFO	helpers/server_operations.go:94	Getting the inventory details from DC
+2025-11-25T04:09:00.853Z	ERROR	helpers/server_operations.go:104	Failed to read the interface ip	{"error": "System could not find IP address on the interface"}
+2025-11-25T04:09:00.853Z	ERROR	cmd/api-explorer.go:129	Error while fetching inventories from DC	{"error": "System could not find IP address on the interface"}
+2025-11-25T04:09:30.853Z	INFO	cmd/api-explorer.go:121	Fetch inventory details	{"genericString": 2}
+2025-11-25T04:09:30.853Z	INFO	helpers/server_operations.go:94	Getting the inventory details from DC
+2025-11-25T04:09:30.854Z	INFO	helpers/server_operations.go:304	Getting server details from DC
+2025-11-25T04:09:30.855Z	ERROR	helpers/utils.go:307	Error in response: 	{"error": "Get \"http://[fe80::200:ff:fe01:101%25vlan4044]:9753/Servers\": dial tcp [fe80::200:ff:fe01:101%vlan4044]:9753: connect: connection refused"}
+2025-11-25T04:09:30.855Z	ERROR	helpers/server_operations.go:309	Failed to read server details from DC	{"error": "Get \"http://[fe80::200:ff:fe01:101%25vlan4044]:9753/Servers\": dial tcp [fe80::200:ff:fe01:101%vlan4044]:9753: connect: connection refused"}
+2025-11-25T04:09:30.855Z	ERROR	helpers/server_operations.go:111	Failed to read servers list from DC	{"error": "Get \"http://[fe80::200:ff:fe01:101%25vlan4044]:9753/Servers\": dial tcp [fe80::200:ff:fe01:101%vlan4044]:9753: connect: connection refused"}
+2025-11-25T04:09:30.855Z	ERROR	cmd/api-explorer.go:129	Error while fetching inventories from DC	{"error": "Get \"http://[fe80::200:ff:fe01:101%25vlan4044]:9753/Servers\": dial tcp [fe80::200:ff:fe01:101%vlan4044]:9753: connect: connection refused"}
+2025-11-25T04:10:00.915Z	INFO	cmd/api-explorer.go:121	Fetch inventory details	{"genericString": 3}
+2025-11-25T04:10:00.915Z	INFO	helpers/server_operations.go:94	Getting the inventory details from DC
+2025-11-25T04:10:00.917Z	INFO	helpers/server_operations.go:304	Getting server details from DC
+2025-11-25T04:10:00.918Z	INFO	helpers/server_operations.go:323	Getting Chassis details from DC
+2025-11-25T04:10:00.919Z	INFO	helpers/server_operations.go:245	Successfully fetched the inventories
+2025-11-25T06:47:15.528Z	INFO	helpers/server_operations.go:94	Getting the inventory details from DC
+2025-11-25T06:47:15.530Z	INFO	helpers/server_operations.go:304	Getting server details from DC
+2025-11-25T06:47:15.532Z	INFO	helpers/server_operations.go:323	Getting Chassis details from DC
+2025-11-25T06:47:15.533Z	INFO	helpers/server_operations.go:245	Successfully fetched the inventories
+2025-11-25T06:47:15.533Z	INFO	helpers/server_operations.go:94	Getting the inventory details from DC
+2025-11-25T06:47:15.535Z	ERROR	helpers/server_operations.go:104	Failed to read the interface ip	{"error": "System could not find IP address on the interface"}
+2025-11-25T06:47:15.535Z	ERROR	helpers/server_operations.go:359	Error while updating inventory in cache	{"error": "System could not find IP address on the interface", "httpStatus": 500}
+2025-11-25T06:47:15.560Z	INFO	helpers/server_operations.go:94	Getting the inventory details from DC
+2025-11-25T06:47:15.561Z	INFO	helpers/server_operations.go:304	Getting server details from DC
+2025-11-25T06:47:15.562Z	INFO	helpers/server_operations.go:323	Getting Chassis details from DC
+2025-11-25T06:47:15.563Z	INFO	helpers/server_operations.go:245	Successfully fetched the inventories
+2025-11-25T06:47:15.563Z	INFO	helpers/server_operations.go:94	Getting the inventory details from DC
+2025-11-25T06:47:15.565Z	INFO	helpers/server_operations.go:304	Getting server details from DC
+2025-11-25T06:47:15.567Z	INFO	helpers/server_operations.go:323	Getting Chassis details from DC
+2025-11-25T06:47:15.568Z	INFO	helpers/server_operations.go:245	Successfully fetched the inventories
+2025-11-25T06:47:15.571Z	INFO	helpers/server_operations.go:94	Getting the inventory details from DC
+2025-11-25T06:47:15.572Z	INFO	helpers/server_operations.go:304	Getting server details from DC
+2025-11-25T06:47:15.573Z	INFO	helpers/server_operations.go:323	Getting Chassis details from DC
+2025-11-25T06:47:15.573Z	INFO	helpers/server_operations.go:245	Successfully fetched the inventories
+2025-11-25T06:47:15.573Z	INFO	helpers/server_operations.go:94	Getting the inventory details from DC
+2025-11-25T06:47:15.575Z	INFO	helpers/server_operations.go:304	Getting server details from DC
+2025-11-25T06:47:15.576Z	INFO	helpers/server_operations.go:323	Getting Chassis details from DC
+2025-11-25T06:47:15.577Z	INFO	helpers/server_operations.go:245	Successfully fetched the inventories
+2025-11-25T06:50:29.898Z	INFO	helpers/server_operations.go:94	Getting the inventory details from DC
+2025-11-25T06:50:29.899Z	INFO	helpers/server_operations.go:304	Getting server details from DC
+2025-11-25T06:50:29.901Z	INFO	helpers/server_operations.go:323	Getting Chassis details from DC
+2025-11-25T06:50:29.902Z	INFO	helpers/server_operations.go:245	Successfully fetched the inventories
+2025-11-25T06:50:29.902Z	INFO	helpers/server_operations.go:94	Getting the inventory details from DC
+2025-11-25T06:50:29.904Z	INFO	helpers/server_operations.go:304	Getting server details from DC
+2025-11-25T06:50:29.905Z	INFO	helpers/server_operations.go:323	Getting Chassis details from DC
+2025-11-25T06:50:29.905Z	INFO	helpers/server_operations.go:245	Successfully fetched the inventories
+2025-11-25T06:50:29.932Z	INFO	helpers/server_operations.go:94	Getting the inventory details from DC
+2025-11-25T06:50:29.934Z	INFO	helpers/server_operations.go:304	Getting server details from DC
+2025-11-25T06:50:29.935Z	INFO	helpers/server_operations.go:323	Getting Chassis details from DC
+2025-11-25T06:50:29.935Z	INFO	helpers/server_operations.go:245	Successfully fetched the inventories
+2025-11-25T06:50:29.935Z	INFO	helpers/server_operations.go:94	Getting the inventory details from DC
+2025-11-25T06:50:29.938Z	INFO	helpers/server_operations.go:304	Getting server details from DC
+2025-11-25T06:50:29.943Z	INFO	helpers/server_operations.go:323	Getting Chassis details from DC
+2025-11-25T06:50:29.944Z	INFO	helpers/server_operations.go:245	Successfully fetched the inventories
+2025-11-25T06:50:29.946Z	INFO	helpers/server_operations.go:94	Getting the inventory details from DC
+2025-11-25T06:50:29.948Z	INFO	helpers/server_operations.go:304	Getting server details from DC
+2025-11-25T06:50:29.949Z	INFO	helpers/server_operations.go:323	Getting Chassis details from DC
+2025-11-25T06:50:29.949Z	INFO	helpers/server_operations.go:245	Successfully fetched the inventories
+2025-11-25T06:50:29.949Z	INFO	helpers/server_operations.go:94	Getting the inventory details from DC
+2025-11-25T06:50:29.950Z	INFO	helpers/server_operations.go:304	Getting server details from DC
+2025-11-25T06:50:29.951Z	INFO	helpers/server_operations.go:323	Getting Chassis details from DC
+2025-11-25T06:50:29.952Z	INFO	helpers/server_operations.go:245	Successfully fetched the inventories
+2025-11-25T07:02:20.693Z	INFO	helpers/server_operations.go:94	Getting the inventory details from DC
+2025-11-25T07:02:20.694Z	INFO	helpers/server_operations.go:304	Getting server details from DC
+2025-11-25T07:02:20.696Z	INFO	helpers/server_operations.go:323	Getting Chassis details from DC
+2025-11-25T07:02:20.697Z	INFO	helpers/server_operations.go:245	Successfully fetched the inventories
+2025-11-25T07:02:20.697Z	INFO	helpers/server_operations.go:94	Getting the inventory details from DC
+2025-11-25T07:02:20.699Z	INFO	helpers/server_operations.go:304	Getting server details from DC
+2025-11-25T07:02:20.699Z	INFO	helpers/server_operations.go:323	Getting Chassis details from DC
+2025-11-25T07:02:20.701Z	INFO	helpers/server_operations.go:245	Successfully fetched the inventories
+2025-11-25T07:02:20.725Z	INFO	helpers/server_operations.go:94	Getting the inventory details from DC
+2025-11-25T07:02:20.726Z	INFO	helpers/server_operations.go:304	Getting server details from DC
+2025-11-25T07:02:20.727Z	INFO	helpers/server_operations.go:323	Getting Chassis details from DC
+2025-11-25T07:02:20.728Z	INFO	helpers/server_operations.go:245	Successfully fetched the inventories
+2025-11-25T07:02:20.728Z	INFO	helpers/server_operations.go:94	Getting the inventory details from DC
+2025-11-25T07:02:20.730Z	INFO	helpers/server_operations.go:304	Getting server details from DC
+2025-11-25T07:02:20.730Z	INFO	helpers/server_operations.go:323	Getting Chassis details from DC
+2025-11-25T07:02:20.734Z	INFO	helpers/server_operations.go:245	Successfully fetched the inventories
+2025-11-25T07:02:20.736Z	INFO	helpers/server_operations.go:94	Getting the inventory details from DC
+2025-11-25T07:02:20.737Z	INFO	helpers/server_operations.go:304	Getting server details from DC
+2025-11-25T07:02:20.738Z	INFO	helpers/server_operations.go:323	Getting Chassis details from DC
+2025-11-25T07:02:20.739Z	INFO	helpers/server_operations.go:245	Successfully fetched the inventories
+2025-11-25T07:02:20.739Z	INFO	helpers/server_operations.go:94	Getting the inventory details from DC
+2025-11-25T07:02:20.740Z	INFO	helpers/server_operations.go:304	Getting server details from DC
+2025-11-25T07:02:20.741Z	INFO	helpers/server_operations.go:323	Getting Chassis details from DC
+2025-11-25T07:02:20.742Z	INFO	helpers/server_operations.go:245	Successfully fetched the inventories
+2025-11-25T07:02:42.212Z	INFO	helpers/server_operations.go:94	Getting the inventory details from DC
+2025-11-25T07:02:42.213Z	INFO	helpers/server_operations.go:304	Getting server details from DC
+2025-11-25T07:02:42.214Z	INFO	helpers/server_operations.go:323	Getting Chassis details from DC
+2025-11-25T07:02:42.215Z	INFO	helpers/server_operations.go:245	Successfully fetched the inventories
+2025-11-25T07:02:42.215Z	INFO	helpers/server_operations.go:94	Getting the inventory details from DC
+2025-11-25T07:02:42.217Z	INFO	helpers/server_operations.go:304	Getting server details from DC
+2025-11-25T07:02:42.218Z	INFO	helpers/server_operations.go:323	Getting Chassis details from DC
+2025-11-25T07:02:42.218Z	INFO	helpers/server_operations.go:245	Successfully fetched the inventories
+2025-11-25T07:02:42.255Z	INFO	helpers/server_operations.go:94	Getting the inventory details from DC
+2025-11-25T07:02:42.256Z	INFO	helpers/server_operations.go:304	Getting server details from DC
+2025-11-25T07:02:42.257Z	INFO	helpers/server_operations.go:323	Getting Chassis details from DC
+2025-11-25T07:02:42.258Z	INFO	helpers/server_operations.go:245	Successfully fetched the inventories
+2025-11-25T07:02:42.258Z	INFO	helpers/server_operations.go:94	Getting the inventory details from DC
+2025-11-25T07:02:42.260Z	INFO	helpers/server_operations.go:304	Getting server details from DC
+2025-11-25T07:02:42.262Z	INFO	helpers/server_operations.go:323	Getting Chassis details from DC
+2025-11-25T07:02:42.263Z	INFO	helpers/server_operations.go:245	Successfully fetched the inventories
+2025-11-25T07:02:42.270Z	INFO	helpers/server_operations.go:94	Getting the inventory details from DC
+2025-11-25T07:02:42.272Z	INFO	helpers/server_operations.go:304	Getting server details from DC
+2025-11-25T07:02:42.276Z	INFO	helpers/server_operations.go:323	Getting Chassis details from DC
+2025-11-25T07:02:42.277Z	INFO	helpers/server_operations.go:245	Successfully fetched the inventories
+2025-11-25T07:02:42.277Z	INFO	helpers/server_operations.go:94	Getting the inventory details from DC
+2025-11-25T07:02:42.280Z	INFO	helpers/server_operations.go:304	Getting server details from DC
+2025-11-25T07:02:42.280Z	INFO	helpers/server_operations.go:323	Getting Chassis details from DC
+2025-11-25T07:02:42.281Z	INFO	helpers/server_operations.go:245	Successfully fetched the inventories
+2025-11-25T07:09:34.437Z	INFO	helpers/server_operations.go:94	Getting the inventory details from DC
+2025-11-25T07:09:34.439Z	INFO	helpers/server_operations.go:304	Getting server details from DC
+2025-11-25T07:09:34.441Z	INFO	helpers/server_operations.go:323	Getting Chassis details from DC
+2025-11-25T07:09:34.442Z	INFO	helpers/server_operations.go:245	Successfully fetched the inventories
+2025-11-25T07:09:34.442Z	INFO	helpers/server_operations.go:94	Getting the inventory details from DC
+2025-11-25T07:09:34.443Z	INFO	helpers/server_operations.go:304	Getting server details from DC
+2025-11-25T07:09:34.444Z	INFO	helpers/server_operations.go:323	Getting Chassis details from DC
+2025-11-25T07:09:34.445Z	INFO	helpers/server_operations.go:245	Successfully fetched the inventories
+2025-11-25T07:09:34.471Z	INFO	helpers/server_operations.go:94	Getting the inventory details from DC
+2025-11-25T07:09:34.474Z	INFO	helpers/server_operations.go:304	Getting server details from DC
+2025-11-25T07:09:34.476Z	INFO	helpers/server_operations.go:323	Getting Chassis details from DC
+2025-11-25T07:09:34.476Z	INFO	helpers/server_operations.go:245	Successfully fetched the inventories
+2025-11-25T07:09:34.477Z	INFO	helpers/server_operations.go:94	Getting the inventory details from DC
+2025-11-25T07:09:34.478Z	INFO	helpers/server_operations.go:304	Getting server details from DC
+2025-11-25T07:09:34.480Z	INFO	helpers/server_operations.go:323	Getting Chassis details from DC
+2025-11-25T07:09:34.481Z	INFO	helpers/server_operations.go:245	Successfully fetched the inventories
+2025-11-25T07:09:34.484Z	INFO	helpers/server_operations.go:94	Getting the inventory details from DC
+2025-11-25T07:09:34.486Z	INFO	helpers/server_operations.go:304	Getting server details from DC
+2025-11-25T07:09:34.490Z	INFO	helpers/server_operations.go:323	Getting Chassis details from DC
+2025-11-25T07:09:34.490Z	INFO	helpers/server_operations.go:245	Successfully fetched the inventories
+2025-11-25T07:09:34.490Z	INFO	helpers/server_operations.go:94	Getting the inventory details from DC
+2025-11-25T07:09:34.492Z	INFO	helpers/server_operations.go:304	Getting server details from DC
+2025-11-25T07:09:34.492Z	INFO	helpers/server_operations.go:323	Getting Chassis details from DC
+2025-11-25T07:09:34.493Z	INFO	helpers/server_operations.go:245	Successfully fetched the inventories

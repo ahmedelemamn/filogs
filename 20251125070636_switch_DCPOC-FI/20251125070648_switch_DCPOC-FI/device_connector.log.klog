@@ -1,0 +1,1 @@
+2025-11-25T04:07:57Z  Service Startup : adcore_base.Version{coreVersion:"1.0.11", Version:"1.0.11-20241025002040067.20241206222056709", BuildNumber:"3", Branch:"hotfix/dolphin/1.0.11-20241025002040067", GitCommit:"a0cc7067c2b4602f56e6a9e0aa9e53f9f87fc594", BuildHost:"f4615990eed9", BuildTime:"2024-12-06T22:30:45Z", User:"jenkins", GoRuntimePatch:"", GoToolChain:"go1.22.4"}

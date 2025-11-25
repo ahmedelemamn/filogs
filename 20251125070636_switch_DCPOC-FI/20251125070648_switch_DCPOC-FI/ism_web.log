@@ -1,0 +1,270 @@
+2025-11-25T04:07:12.986Z	INFO	cmd/ism_web.go:45	Starting webserver
+2025-11-25T04:07:12.986Z	ERROR	session/manager.go:848	Error while reading from db,	{"error": "Bucket is empty"}
+2025-11-25T04:08:01.615Z	ERROR	session/session.go:167	Session:76akco_uF8xl3jPaUTgaDYUmRdl8e4x-K440izsvloE=
+2025-11-25T04:08:01.664Z	INFO	session/manager.go:638	Entered Domain Name
+2025-11-25T04:08:01.665Z	ERROR	session/session.go:167	Session:76akco_uF8xl3jPaUTgaDYUmRdl8e4x-K440izsvloE=
+2025-11-25T04:08:01.693Z	ERROR	session/session.go:167	Session:76akco_uF8xl3jPaUTgaDYUmRdl8e4x-K440izsvloE=
+2025-11-25T04:08:01.693Z	INFO	session/manager.go:421	returning session /an/system-info/images/device-console-bg.png
+2025-11-25T04:08:23.477Z	INFO	session/manager.go:285	HandleLogin
+2025-11-25T04:08:23.537Z	INFO	session/manager.go:341	Success	{"msg": "Authentication succeeded!"}
+2025-11-25T04:08:23.537Z	WARN	audit/audit.go:101	ReqBody to update in DB	{"MYCONT": "/Login"}
+2025-11-25T04:08:23.608Z	INFO	session/manager.go:638	Entered Domain Name
+2025-11-25T04:08:23.608Z	INFO	utils/namespaceUtils.go:40	Running under namespace restrictions
+2025-11-25T04:08:23.609Z	INFO	session/manager.go:660	Output of DomainComand command is	{"genericString": "systemName=DCPOC-FI\n"}
+2025-11-25T04:08:23.651Z	INFO	session/manager.go:1639	Entered SystemInfo
+2025-11-25T04:08:23.656Z	INFO	session/manager.go:2551	Get systems Info: [{"AdminState":true,"ReadOnlyMode":false,"ConnectionState":"Internal Error","ConnectionStateQualifier":"internal error","ConnectionLastDownTimeTs":"0001-01-01T00:00:00Z","AccountOwnershipState":"Not Claimed","AccountOwnershipUser":"","AccountOwnershipTime":"0001-01-01T00:00:00Z","AccountOwnershipName":"","Leadership":"Unknown","DeviceRegistrationMoid":""}]
+2025-11-25T04:08:23.656Z	INFO	utils/namespaceUtils.go:40	Running under namespace restrictions
+2025-11-25T04:08:23.656Z	ERROR	session/manager.go:1932	oobIPv6Addr not present in config file.
+2025-11-25T04:08:23.656Z	ERROR	session/manager.go:1970	connectorHaPort not present in config file.
+2025-11-25T04:08:23.658Z	INFO	utils/namespaceUtils.go:40	Running under namespace restrictions
+2025-11-25T04:08:23.658Z	ERROR	session/manager.go:273	environment not set for ROOT_HOME
+2025-11-25T04:08:23.933Z	ERROR	session/manager.go:1740	Error running command	{"error": "ssh: handshake failed: ssh: unable to authenticate, attempted methods [none publickey], no supported methods remain"}
+2025-11-25T04:08:23.933Z	ERROR	session/manager.go:1677	Error running command	{"error": "ssh: handshake failed: ssh: unable to authenticate, attempted methods [none publickey], no supported methods remain"}
+2025-11-25T04:12:44.053Z	INFO	session/manager.go:1639	Entered SystemInfo
+2025-11-25T04:12:44.058Z	INFO	session/manager.go:2551	Get systems Info: [{"AdminState":true,"ReadOnlyMode":false,"ConnectionState":"Internal Error","ConnectionStateQualifier":"Could not get device details: exit status 1","ConnectionLastDownTimeTs":"2025-11-25T04:09:23.871279918Z","AccountOwnershipState":"Not Claimed","AccountOwnershipUser":"","AccountOwnershipTime":"0001-01-01T00:00:00Z","AccountOwnershipName":"","Leadership":"Primary","DeviceRegistrationMoid":""}]
+2025-11-25T04:12:44.058Z	INFO	utils/namespaceUtils.go:40	Running under namespace restrictions
+2025-11-25T04:12:44.058Z	ERROR	session/manager.go:1932	oobIPv6Addr not present in config file.
+2025-11-25T04:12:44.058Z	ERROR	session/manager.go:1970	connectorHaPort not present in config file.
+2025-11-25T04:12:44.060Z	INFO	utils/namespaceUtils.go:40	Running under namespace restrictions
+2025-11-25T04:12:44.332Z	ERROR	session/manager.go:1740	Error running command	{"error": "ssh: handshake failed: ssh: unable to authenticate, attempted methods [none publickey], no supported methods remain"}
+2025-11-25T04:12:44.332Z	ERROR	session/manager.go:1677	Error running command	{"error": "ssh: handshake failed: ssh: unable to authenticate, attempted methods [none publickey], no supported methods remain"}
+2025-11-25T04:13:31.915Z	INFO	utils/namespaceUtils.go:40	Running under namespace restrictions
+2025-11-25T04:13:31.917Z	INFO	session/manager.go:507	Address information	{"genericString": "127.5.254.1"}
+2025-11-25T04:13:31.917Z	INFO	session/manager.go:507	Address information	{"genericString": "fe80::200:ff:fe01:101"}
+2025-11-25T04:13:31.917Z	INFO	session/manager.go:455	Parameters	{"genericString": "fe80::200:ff:fe01:101", "genericInt": 9753, "command": "/Servers"}
+2025-11-25T04:13:31.917Z	INFO	session/manager.go:526	Connection params: 	{"Timeout": 10, "addr": "fe80::200:ff:fe01:101", "target": "/Servers", "Payload ": ""}
+2025-11-25T04:13:31.917Z	INFO	session/manager.go:533	Successfully dialed endpoint:	{"addr": "fe80::200:ff:fe01:101"}
+2025-11-25T04:13:31.919Z	INFO	session/manager.go:594	Successfully Retrieved the data from DC
+2025-11-25T04:13:31.919Z	INFO	session/manager.go:472	Retrieved the data from dc
+2025-11-25T04:13:31.922Z	INFO	utils/namespaceUtils.go:40	Running under namespace restrictions
+2025-11-25T04:13:31.922Z	INFO	session/manager.go:1787	Entered HandleFEXInfo
+2025-11-25T04:13:31.922Z	INFO	utils/namespaceUtils.go:40	Running under namespace restrictions
+2025-11-25T04:13:31.924Z	INFO	session/manager.go:507	Address information	{"genericString": "127.5.254.1"}
+2025-11-25T04:13:31.924Z	INFO	session/manager.go:507	Address information	{"genericString": "fe80::200:ff:fe01:101"}
+2025-11-25T04:13:31.924Z	INFO	session/manager.go:455	Parameters	{"genericString": "fe80::200:ff:fe01:101", "genericInt": 9753, "command": "/Chassis"}
+2025-11-25T04:13:31.924Z	INFO	session/manager.go:526	Connection params: 	{"Timeout": 10, "addr": "fe80::200:ff:fe01:101", "target": "/Chassis", "Payload ": ""}
+2025-11-25T04:13:31.924Z	INFO	session/manager.go:533	Successfully dialed endpoint:	{"addr": "fe80::200:ff:fe01:101"}
+2025-11-25T04:13:31.925Z	INFO	session/manager.go:594	Successfully Retrieved the data from DC
+2025-11-25T04:13:31.925Z	INFO	session/manager.go:472	Retrieved the data from dc
+2025-11-25T04:13:31.926Z	INFO	session/manager.go:638	Entered Domain Name
+2025-11-25T04:13:31.926Z	INFO	utils/namespaceUtils.go:40	Running under namespace restrictions
+2025-11-25T04:13:31.926Z	INFO	session/manager.go:660	Output of DomainComand command is	{"genericString": "systemName=DCPOC-FI\n"}
+2025-11-25T04:13:31.931Z	INFO	session/manager.go:780	Get all techsupport from DB
+2025-11-25T04:13:31.931Z	ERROR	session/manager.go:790	Error while reading from db,	{"error": "Bucket is empty"}
+2025-11-25T04:13:37.432Z	INFO	session/manager.go:1078	Initiate Techsupport Collection	{"genericString": "/TechSupport"}
+2025-11-25T04:13:37.432Z	INFO	utils/namespaceUtils.go:40	Running under namespace restrictions
+2025-11-25T04:13:37.433Z	ERROR	session/manager.go:886	Error while reading from db,	{"error": "Bucket is empty"}
+2025-11-25T04:13:37.433Z	INFO	session/manager.go:1200	Mode local Level minimal for Chassis/Switch techsupport collection
+2025-11-25T04:13:37.433Z	INFO	session/manager.go:1212	Collecting techsupport. Please wait until we fetch it from the server.
+	{"Server": "switch", "tsname": "20251125041337_switch_DCPOC-FI"}
+2025-11-25T04:13:37.434Z	INFO	session/manager.go:1236	Successfully pushed to channel
+2025-11-25T04:13:37.434Z	INFO	utils/namespaceUtils.go:40	Running under namespace restrictions
+2025-11-25T04:13:37.434Z	INFO	session/manager.go:1351	Command parameters Name:tscollect, ServerType:--switch, Mode:local, File:--filename, Filename:20251125041337_switch_DCPOC-FI.tar.gz, Level:minimal
+2025-11-25T04:13:37.449Z	INFO	session/manager.go:780	Get all techsupport from DB
+2025-11-25T04:14:32.633Z	INFO	session/manager.go:780	Get all techsupport from DB
+2025-11-25T04:15:32.872Z	INFO	session/manager.go:780	Get all techsupport from DB
+2025-11-25T04:16:33.114Z	INFO	session/manager.go:780	Get all techsupport from DB
+2025-11-25T04:17:33.421Z	INFO	session/manager.go:780	Get all techsupport from DB
+2025-11-25T04:18:33.686Z	INFO	session/manager.go:780	Get all techsupport from DB
+2025-11-25T04:19:33.916Z	INFO	session/manager.go:780	Get all techsupport from DB
+2025-11-25T04:20:34.142Z	INFO	session/manager.go:780	Get all techsupport from DB
+2025-11-25T04:20:50.589Z	INFO	session/manager.go:1418	[OUTPUT:]	{"Obtained output :": "Successfully added sw_trace_logs\nSuccessfully copied boltDb logs\nSuccess: Techsupport files are saved in workspace:/techsupport, Tech-support filename:20251125041337_switch_DCPOC-FI.tar.gz\n"}
+2025-11-25T04:20:51.590Z	INFO	session/manager.go:1441	File size is	{"genericNumber": 16041174}
+2025-11-25T04:20:51.603Z	INFO	session/manager.go:1473	worker finished collecting TechSupport 	{"workerID": 3, "TechsupportName": "20251125041337_switch_DCPOC-FI"}
+2025-11-25T04:21:34.386Z	INFO	session/manager.go:780	Get all techsupport from DB
+2025-11-25T04:22:34.702Z	INFO	session/manager.go:780	Get all techsupport from DB
+2025-11-25T04:23:34.946Z	INFO	session/manager.go:780	Get all techsupport from DB
+2025-11-25T04:24:34.954Z	INFO	session/manager.go:780	Get all techsupport from DB
+2025-11-25T04:24:59.665Z	INFO	session/manager.go:804	Download specific techsupport
+2025-11-25T04:25:35.154Z	INFO	session/manager.go:780	Get all techsupport from DB
+2025-11-25T04:26:35.453Z	INFO	session/manager.go:780	Get all techsupport from DB
+2025-11-25T04:27:35.789Z	INFO	session/manager.go:780	Get all techsupport from DB
+2025-11-25T04:28:36.093Z	INFO	session/manager.go:780	Get all techsupport from DB
+2025-11-25T04:29:36.464Z	INFO	session/manager.go:780	Get all techsupport from DB
+2025-11-25T04:30:36.910Z	INFO	session/manager.go:780	Get all techsupport from DB
+2025-11-25T04:31:37.164Z	INFO	session/manager.go:780	Get all techsupport from DB
+2025-11-25T04:32:37.535Z	INFO	session/manager.go:780	Get all techsupport from DB
+2025-11-25T04:33:37.985Z	INFO	session/manager.go:780	Get all techsupport from DB
+2025-11-25T04:34:38.414Z	INFO	session/manager.go:780	Get all techsupport from DB
+2025-11-25T04:35:38.872Z	INFO	session/manager.go:780	Get all techsupport from DB
+2025-11-25T04:36:39.359Z	INFO	session/manager.go:780	Get all techsupport from DB
+2025-11-25T04:37:39.787Z	INFO	session/manager.go:780	Get all techsupport from DB
+2025-11-25T04:38:40.255Z	INFO	session/manager.go:780	Get all techsupport from DB
+2025-11-25T04:39:40.750Z	INFO	session/manager.go:780	Get all techsupport from DB
+2025-11-25T04:40:41.131Z	INFO	session/manager.go:780	Get all techsupport from DB
+2025-11-25T04:41:41.585Z	INFO	session/manager.go:780	Get all techsupport from DB
+2025-11-25T04:42:41.982Z	INFO	session/manager.go:780	Get all techsupport from DB
+2025-11-25T04:43:42.480Z	INFO	session/manager.go:780	Get all techsupport from DB
+2025-11-25T04:44:43.042Z	INFO	session/manager.go:780	Get all techsupport from DB
+2025-11-25T04:45:43.497Z	INFO	session/manager.go:780	Get all techsupport from DB
+2025-11-25T04:46:43.902Z	INFO	session/manager.go:780	Get all techsupport from DB
+2025-11-25T04:47:44.344Z	INFO	session/manager.go:780	Get all techsupport from DB
+2025-11-25T04:48:44.856Z	INFO	session/manager.go:780	Get all techsupport from DB
+2025-11-25T04:49:45.306Z	INFO	session/manager.go:780	Get all techsupport from DB
+2025-11-25T04:50:45.688Z	INFO	session/manager.go:780	Get all techsupport from DB
+2025-11-25T04:51:45.928Z	INFO	session/manager.go:780	Get all techsupport from DB
+2025-11-25T04:52:46.177Z	INFO	session/manager.go:780	Get all techsupport from DB
+2025-11-25T04:52:56.363Z	INFO	session/manager.go:1639	Entered SystemInfo
+2025-11-25T04:52:56.368Z	INFO	session/manager.go:2551	Get systems Info: [{"AdminState":true,"ReadOnlyMode":false,"ConnectionState":"Internal Error","ConnectionStateQualifier":"Could not get device details: exit status 1","ConnectionLastDownTimeTs":"2025-11-25T04:09:23.871279918Z","AccountOwnershipState":"Not Claimed","AccountOwnershipUser":"","AccountOwnershipTime":"0001-01-01T00:00:00Z","AccountOwnershipName":"","Leadership":"Primary","DeviceRegistrationMoid":""}]
+2025-11-25T04:52:56.368Z	INFO	utils/namespaceUtils.go:40	Running under namespace restrictions
+2025-11-25T04:52:56.368Z	ERROR	session/manager.go:1932	oobIPv6Addr not present in config file.
+2025-11-25T04:52:56.368Z	ERROR	session/manager.go:1970	connectorHaPort not present in config file.
+2025-11-25T04:52:56.370Z	INFO	utils/namespaceUtils.go:40	Running under namespace restrictions
+2025-11-25T04:52:56.643Z	ERROR	session/manager.go:1740	Error running command	{"error": "ssh: handshake failed: ssh: unable to authenticate, attempted methods [none publickey], no supported methods remain"}
+2025-11-25T04:52:56.643Z	ERROR	session/manager.go:1677	Error running command	{"error": "ssh: handshake failed: ssh: unable to authenticate, attempted methods [none publickey], no supported methods remain"}
+2025-11-25T06:44:30.688Z	INFO	session/manager.go:285	HandleLogin
+2025-11-25T06:44:30.724Z	INFO	session/manager.go:341	Success	{"msg": "Authentication succeeded!"}
+2025-11-25T06:44:30.724Z	WARN	audit/audit.go:101	ReqBody to update in DB	{"MYCONT": "/Login"}
+2025-11-25T06:44:30.789Z	INFO	session/manager.go:638	Entered Domain Name
+2025-11-25T06:44:30.789Z	INFO	utils/namespaceUtils.go:40	Running under namespace restrictions
+2025-11-25T06:44:30.789Z	INFO	session/manager.go:660	Output of DomainComand command is	{"genericString": "systemName=DCPOC-FI\n"}
+2025-11-25T06:44:30.820Z	INFO	session/manager.go:1639	Entered SystemInfo
+2025-11-25T06:44:30.825Z	INFO	session/manager.go:2551	Get systems Info: [{"AdminState":true,"ReadOnlyMode":false,"ConnectionState":"Internal Error","ConnectionStateQualifier":"Could not get device details: exit status 1","ConnectionLastDownTimeTs":"2025-11-25T04:09:23.871279918Z","AccountOwnershipState":"Not Claimed","AccountOwnershipUser":"","AccountOwnershipTime":"0001-01-01T00:00:00Z","AccountOwnershipName":"","Leadership":"Primary","DeviceRegistrationMoid":""}]
+2025-11-25T06:44:30.825Z	INFO	utils/namespaceUtils.go:40	Running under namespace restrictions
+2025-11-25T06:44:30.825Z	ERROR	session/manager.go:1932	oobIPv6Addr not present in config file.
+2025-11-25T06:44:30.825Z	ERROR	session/manager.go:1970	connectorHaPort not present in config file.
+2025-11-25T06:44:30.828Z	INFO	utils/namespaceUtils.go:40	Running under namespace restrictions
+2025-11-25T06:44:31.539Z	ERROR	session/manager.go:1740	Error running command	{"error": "ssh: handshake failed: ssh: unable to authenticate, attempted methods [none publickey], no supported methods remain"}
+2025-11-25T06:44:31.539Z	ERROR	session/manager.go:1677	Error running command	{"error": "ssh: handshake failed: ssh: unable to authenticate, attempted methods [none publickey], no supported methods remain"}
+2025-11-25T06:44:42.889Z	INFO	utils/namespaceUtils.go:40	Running under namespace restrictions
+2025-11-25T06:44:42.890Z	INFO	session/manager.go:507	Address information	{"genericString": "127.5.254.1"}
+2025-11-25T06:44:42.891Z	INFO	session/manager.go:507	Address information	{"genericString": "fe80::200:ff:fe01:101"}
+2025-11-25T06:44:42.891Z	INFO	session/manager.go:455	Parameters	{"genericString": "fe80::200:ff:fe01:101", "genericInt": 9753, "command": "/Servers"}
+2025-11-25T06:44:42.891Z	INFO	session/manager.go:526	Connection params: 	{"Timeout": 10, "addr": "fe80::200:ff:fe01:101", "target": "/Servers", "Payload ": ""}
+2025-11-25T06:44:42.891Z	INFO	session/manager.go:533	Successfully dialed endpoint:	{"addr": "fe80::200:ff:fe01:101"}
+2025-11-25T06:44:42.893Z	INFO	session/manager.go:594	Successfully Retrieved the data from DC
+2025-11-25T06:44:42.893Z	INFO	session/manager.go:472	Retrieved the data from dc
+2025-11-25T06:44:42.905Z	INFO	utils/namespaceUtils.go:40	Running under namespace restrictions
+2025-11-25T06:44:42.906Z	INFO	session/manager.go:507	Address information	{"genericString": "127.5.254.1"}
+2025-11-25T06:44:42.906Z	INFO	session/manager.go:507	Address information	{"genericString": "fe80::200:ff:fe01:101"}
+2025-11-25T06:44:42.906Z	INFO	session/manager.go:455	Parameters	{"genericString": "fe80::200:ff:fe01:101", "genericInt": 9753, "command": "/Chassis"}
+2025-11-25T06:44:42.906Z	INFO	session/manager.go:526	Connection params: 	{"Timeout": 10, "addr": "fe80::200:ff:fe01:101", "target": "/Chassis", "Payload ": ""}
+2025-11-25T06:44:42.906Z	INFO	session/manager.go:533	Successfully dialed endpoint:	{"addr": "fe80::200:ff:fe01:101"}
+2025-11-25T06:44:42.907Z	INFO	session/manager.go:594	Successfully Retrieved the data from DC
+2025-11-25T06:44:42.907Z	INFO	session/manager.go:472	Retrieved the data from dc
+2025-11-25T06:44:43.840Z	INFO	utils/namespaceUtils.go:40	Running under namespace restrictions
+2025-11-25T06:44:43.841Z	INFO	session/manager.go:507	Address information	{"genericString": "127.5.254.1"}
+2025-11-25T06:44:43.841Z	INFO	session/manager.go:507	Address information	{"genericString": "fe80::200:ff:fe01:101"}
+2025-11-25T06:44:43.841Z	INFO	session/manager.go:455	Parameters	{"genericString": "fe80::200:ff:fe01:101", "genericInt": 9753, "command": "/Servers"}
+2025-11-25T06:44:43.841Z	INFO	session/manager.go:526	Connection params: 	{"Timeout": 10, "addr": "fe80::200:ff:fe01:101", "target": "/Servers", "Payload ": ""}
+2025-11-25T06:44:43.841Z	INFO	session/manager.go:533	Successfully dialed endpoint:	{"addr": "fe80::200:ff:fe01:101"}
+2025-11-25T06:44:43.842Z	INFO	session/manager.go:594	Successfully Retrieved the data from DC
+2025-11-25T06:44:43.842Z	INFO	session/manager.go:472	Retrieved the data from dc
+2025-11-25T06:44:43.843Z	INFO	utils/namespaceUtils.go:40	Running under namespace restrictions
+2025-11-25T06:44:43.843Z	INFO	session/manager.go:1787	Entered HandleFEXInfo
+2025-11-25T06:44:43.843Z	INFO	session/manager.go:638	Entered Domain Name
+2025-11-25T06:44:43.843Z	INFO	session/manager.go:780	Get all techsupport from DB
+2025-11-25T06:44:43.843Z	INFO	utils/namespaceUtils.go:40	Running under namespace restrictions
+2025-11-25T06:44:43.843Z	INFO	utils/namespaceUtils.go:40	Running under namespace restrictions
+2025-11-25T06:44:43.844Z	INFO	session/manager.go:660	Output of DomainComand command is	{"genericString": "systemName=DCPOC-FI\n"}
+2025-11-25T06:44:43.845Z	INFO	session/manager.go:507	Address information	{"genericString": "127.5.254.1"}
+2025-11-25T06:44:43.845Z	INFO	session/manager.go:507	Address information	{"genericString": "fe80::200:ff:fe01:101"}
+2025-11-25T06:44:43.845Z	INFO	session/manager.go:455	Parameters	{"genericString": "fe80::200:ff:fe01:101", "genericInt": 9753, "command": "/Chassis"}
+2025-11-25T06:44:43.845Z	INFO	session/manager.go:526	Connection params: 	{"Timeout": 10, "addr": "fe80::200:ff:fe01:101", "target": "/Chassis", "Payload ": ""}
+2025-11-25T06:44:43.845Z	INFO	session/manager.go:533	Successfully dialed endpoint:	{"addr": "fe80::200:ff:fe01:101"}
+2025-11-25T06:44:43.846Z	INFO	session/manager.go:594	Successfully Retrieved the data from DC
+2025-11-25T06:44:43.846Z	INFO	session/manager.go:472	Retrieved the data from dc
+2025-11-25T06:45:44.156Z	INFO	session/manager.go:780	Get all techsupport from DB
+2025-11-25T06:46:44.711Z	INFO	session/manager.go:780	Get all techsupport from DB
+2025-11-25T06:47:01.437Z	INFO	session/manager.go:1639	Entered SystemInfo
+2025-11-25T06:47:01.442Z	INFO	session/manager.go:2551	Get systems Info: [{"AdminState":true,"ReadOnlyMode":false,"ConnectionState":"Internal Error","ConnectionStateQualifier":"Could not get device details: exit status 1","ConnectionLastDownTimeTs":"2025-11-25T04:09:23.871279918Z","AccountOwnershipState":"Not Claimed","AccountOwnershipUser":"","AccountOwnershipTime":"0001-01-01T00:00:00Z","AccountOwnershipName":"","Leadership":"Primary","DeviceRegistrationMoid":""}]
+2025-11-25T06:47:01.442Z	INFO	utils/namespaceUtils.go:40	Running under namespace restrictions
+2025-11-25T06:47:01.442Z	ERROR	session/manager.go:1932	oobIPv6Addr not present in config file.
+2025-11-25T06:47:01.442Z	ERROR	session/manager.go:1970	connectorHaPort not present in config file.
+2025-11-25T06:47:01.444Z	INFO	utils/namespaceUtils.go:40	Running under namespace restrictions
+2025-11-25T06:47:01.713Z	ERROR	session/manager.go:1740	Error running command	{"error": "ssh: handshake failed: ssh: unable to authenticate, attempted methods [none publickey], no supported methods remain"}
+2025-11-25T06:47:01.713Z	ERROR	session/manager.go:1677	Error running command	{"error": "ssh: handshake failed: ssh: unable to authenticate, attempted methods [none publickey], no supported methods remain"}
+2025-11-25T06:50:51.153Z	INFO	session/manager.go:1639	Entered SystemInfo
+2025-11-25T06:50:51.158Z	INFO	session/manager.go:2551	Get systems Info: [{"AdminState":true,"ReadOnlyMode":false,"ConnectionState":"Internal Error","ConnectionStateQualifier":"Could not get device details: exit status 1","ConnectionLastDownTimeTs":"2025-11-25T04:09:23.871279918Z","AccountOwnershipState":"Not Claimed","AccountOwnershipUser":"","AccountOwnershipTime":"0001-01-01T00:00:00Z","AccountOwnershipName":"","Leadership":"Primary","DeviceRegistrationMoid":""}]
+2025-11-25T06:50:51.158Z	INFO	utils/namespaceUtils.go:40	Running under namespace restrictions
+2025-11-25T06:50:51.158Z	ERROR	session/manager.go:1932	oobIPv6Addr not present in config file.
+2025-11-25T06:50:51.158Z	ERROR	session/manager.go:1970	connectorHaPort not present in config file.
+2025-11-25T06:50:51.160Z	INFO	utils/namespaceUtils.go:40	Running under namespace restrictions
+2025-11-25T06:50:51.428Z	ERROR	session/manager.go:1740	Error running command	{"error": "ssh: handshake failed: ssh: unable to authenticate, attempted methods [none publickey], no supported methods remain"}
+2025-11-25T06:50:51.428Z	ERROR	session/manager.go:1677	Error running command	{"error": "ssh: handshake failed: ssh: unable to authenticate, attempted methods [none publickey], no supported methods remain"}
+2025-11-25T07:02:50.549Z	INFO	session/manager.go:1639	Entered SystemInfo
+2025-11-25T07:02:50.554Z	INFO	session/manager.go:2551	Get systems Info: [{"AdminState":true,"ReadOnlyMode":false,"ConnectionState":"Internal Error","ConnectionStateQualifier":"Could not get device details: exit status 1","ConnectionLastDownTimeTs":"2025-11-25T04:09:23.871279918Z","AccountOwnershipState":"Not Claimed","AccountOwnershipUser":"","AccountOwnershipTime":"0001-01-01T00:00:00Z","AccountOwnershipName":"","Leadership":"Primary","DeviceRegistrationMoid":""}]
+2025-11-25T07:02:50.554Z	INFO	utils/namespaceUtils.go:40	Running under namespace restrictions
+2025-11-25T07:02:50.554Z	ERROR	session/manager.go:1932	oobIPv6Addr not present in config file.
+2025-11-25T07:02:50.554Z	ERROR	session/manager.go:1970	connectorHaPort not present in config file.
+2025-11-25T07:02:50.556Z	INFO	utils/namespaceUtils.go:40	Running under namespace restrictions
+2025-11-25T07:02:50.842Z	ERROR	session/manager.go:1740	Error running command	{"error": "ssh: handshake failed: ssh: unable to authenticate, attempted methods [none publickey], no supported methods remain"}
+2025-11-25T07:02:50.842Z	ERROR	session/manager.go:1677	Error running command	{"error": "ssh: handshake failed: ssh: unable to authenticate, attempted methods [none publickey], no supported methods remain"}
+2025-11-25T07:03:53.634Z	INFO	session/manager.go:638	Entered Domain Name
+2025-11-25T07:03:53.634Z	INFO	utils/namespaceUtils.go:40	Running under namespace restrictions
+2025-11-25T07:03:53.634Z	INFO	session/manager.go:660	Output of DomainComand command is	{"genericString": "systemName=DCPOC-FI\n"}
+2025-11-25T07:03:53.652Z	INFO	session/manager.go:1639	Entered SystemInfo
+2025-11-25T07:03:53.657Z	INFO	session/manager.go:2551	Get systems Info: [{"AdminState":true,"ReadOnlyMode":false,"ConnectionState":"Establishing Connection","ConnectionStateQualifier":"","ConnectionLastDownTimeTs":"2025-11-25T04:09:23.871279918Z","AccountOwnershipState":"Not Claimed","AccountOwnershipUser":"","AccountOwnershipTime":"0001-01-01T00:00:00Z","AccountOwnershipName":"","Leadership":"Unknown","DeviceRegistrationMoid":""}]
+2025-11-25T07:03:53.657Z	INFO	utils/namespaceUtils.go:40	Running under namespace restrictions
+2025-11-25T07:03:53.657Z	ERROR	session/manager.go:1932	oobIPv6Addr not present in config file.
+2025-11-25T07:03:53.657Z	ERROR	session/manager.go:1970	connectorHaPort not present in config file.
+2025-11-25T07:03:53.659Z	INFO	utils/namespaceUtils.go:40	Running under namespace restrictions
+2025-11-25T07:03:55.523Z	ERROR	session/manager.go:1740	Error running command	{"error": "dial tcp 127.12.0.2:22: connect: no route to host"}
+2025-11-25T07:03:55.523Z	ERROR	session/manager.go:1677	Error running command	{"error": "dial tcp 127.12.0.2:22: connect: no route to host"}
+2025-11-25T07:06:42.931Z	INFO	session/manager.go:1787	Entered HandleFEXInfo
+2025-11-25T07:06:42.931Z	INFO	utils/namespaceUtils.go:40	Running under namespace restrictions
+2025-11-25T07:06:42.931Z	INFO	utils/namespaceUtils.go:40	Running under namespace restrictions
+2025-11-25T07:06:42.931Z	INFO	utils/namespaceUtils.go:40	Running under namespace restrictions
+2025-11-25T07:06:42.934Z	INFO	session/manager.go:507	Address information	{"genericString": "127.5.254.1"}
+2025-11-25T07:06:42.934Z	INFO	session/manager.go:507	Address information	{"genericString": "fe80::200:ff:fe01:101"}
+2025-11-25T07:06:42.934Z	INFO	session/manager.go:455	Parameters	{"genericString": "fe80::200:ff:fe01:101", "genericInt": 9753, "command": "/Servers"}
+2025-11-25T07:06:42.934Z	INFO	session/manager.go:526	Connection params: 	{"Timeout": 10, "addr": "fe80::200:ff:fe01:101", "target": "/Servers", "Payload ": ""}
+2025-11-25T07:06:42.934Z	INFO	session/manager.go:507	Address information	{"genericString": "127.5.254.1"}
+2025-11-25T07:06:42.934Z	INFO	session/manager.go:507	Address information	{"genericString": "fe80::200:ff:fe01:101"}
+2025-11-25T07:06:42.934Z	INFO	session/manager.go:455	Parameters	{"genericString": "fe80::200:ff:fe01:101", "genericInt": 9753, "command": "/Chassis"}
+2025-11-25T07:06:42.934Z	INFO	session/manager.go:526	Connection params: 	{"Timeout": 10, "addr": "fe80::200:ff:fe01:101", "target": "/Chassis", "Payload ": ""}
+2025-11-25T07:06:42.934Z	INFO	session/manager.go:533	Successfully dialed endpoint:	{"addr": "fe80::200:ff:fe01:101"}
+2025-11-25T07:06:42.935Z	INFO	session/manager.go:533	Successfully dialed endpoint:	{"addr": "fe80::200:ff:fe01:101"}
+2025-11-25T07:06:42.936Z	INFO	session/manager.go:594	Successfully Retrieved the data from DC
+2025-11-25T07:06:42.936Z	INFO	session/manager.go:594	Successfully Retrieved the data from DC
+2025-11-25T07:06:42.936Z	INFO	session/manager.go:472	Retrieved the data from dc
+2025-11-25T07:06:42.936Z	INFO	session/manager.go:472	Retrieved the data from dc
+2025-11-25T07:06:42.936Z	INFO	session/manager.go:780	Get all techsupport from DB
+2025-11-25T07:06:42.936Z	INFO	session/manager.go:638	Entered Domain Name
+2025-11-25T07:06:42.936Z	INFO	utils/namespaceUtils.go:40	Running under namespace restrictions
+2025-11-25T07:06:42.937Z	INFO	session/manager.go:660	Output of DomainComand command is	{"genericString": "systemName=DCPOC-FI\n"}
+2025-11-25T07:06:48.918Z	INFO	session/manager.go:1078	Initiate Techsupport Collection	{"genericString": "/TechSupport"}
+2025-11-25T07:06:48.918Z	INFO	utils/namespaceUtils.go:40	Running under namespace restrictions
+2025-11-25T07:06:48.919Z	INFO	session/manager.go:1200	Mode local Level minimal for Chassis/Switch techsupport collection
+2025-11-25T07:06:48.919Z	INFO	session/manager.go:1212	Collecting techsupport. Please wait until we fetch it from the server.
+	{"Server": "switch", "tsname": "20251125070648_switch_DCPOC-FI"}
+2025-11-25T07:06:48.920Z	INFO	session/manager.go:1236	Successfully pushed to channel
+2025-11-25T07:06:48.920Z	INFO	utils/namespaceUtils.go:40	Running under namespace restrictions
+2025-11-25T07:06:48.920Z	INFO	session/manager.go:1351	Command parameters Name:tscollect, ServerType:--switch, Mode:local, File:--filename, Filename:20251125070648_switch_DCPOC-FI.tar.gz, Level:minimal
+2025-11-25T07:06:48.936Z	INFO	session/manager.go:780	Get all techsupport from DB
+2025-11-25T07:08:23.212Z	INFO	session/manager.go:285	HandleLogin
+2025-11-25T07:08:23.246Z	INFO	session/manager.go:341	Success	{"msg": "Authentication succeeded!"}
+2025-11-25T07:08:23.246Z	WARN	audit/audit.go:101	ReqBody to update in DB	{"MYCONT": "/Login"}
+2025-11-25T07:08:23.439Z	INFO	session/manager.go:638	Entered Domain Name
+2025-11-25T07:08:23.439Z	INFO	utils/namespaceUtils.go:40	Running under namespace restrictions
+2025-11-25T07:08:23.440Z	INFO	session/manager.go:660	Output of DomainComand command is	{"genericString": "systemName=DCPOC-FI\n"}
+2025-11-25T07:08:23.528Z	INFO	session/manager.go:1639	Entered SystemInfo
+2025-11-25T07:08:23.533Z	INFO	session/manager.go:2551	Get systems Info: [{"AdminState":true,"ReadOnlyMode":false,"ConnectionState":"Internal Error","ConnectionStateQualifier":"Could not get device details: exit status 1","ConnectionLastDownTimeTs":"2025-11-25T04:09:23.871279918Z","AccountOwnershipState":"Not Claimed","AccountOwnershipUser":"","AccountOwnershipTime":"0001-01-01T00:00:00Z","AccountOwnershipName":"","Leadership":"Primary","DeviceRegistrationMoid":""}]
+2025-11-25T07:08:23.533Z	INFO	utils/namespaceUtils.go:40	Running under namespace restrictions
+2025-11-25T07:08:23.533Z	ERROR	session/manager.go:1932	oobIPv6Addr not present in config file.
+2025-11-25T07:08:23.533Z	ERROR	session/manager.go:1970	connectorHaPort not present in config file.
+2025-11-25T07:08:23.535Z	INFO	utils/namespaceUtils.go:40	Running under namespace restrictions
+2025-11-25T07:08:23.808Z	ERROR	session/manager.go:1740	Error running command	{"error": "ssh: handshake failed: ssh: unable to authenticate, attempted methods [none publickey], no supported methods remain"}
+2025-11-25T07:08:23.808Z	ERROR	session/manager.go:1677	Error running command	{"error": "ssh: handshake failed: ssh: unable to authenticate, attempted methods [none publickey], no supported methods remain"}
+2025-11-25T07:12:10.553Z	INFO	session/manager.go:1787	Entered HandleFEXInfo
+2025-11-25T07:12:10.553Z	INFO	utils/namespaceUtils.go:40	Running under namespace restrictions
+2025-11-25T07:12:10.553Z	INFO	session/manager.go:638	Entered Domain Name
+2025-11-25T07:12:10.553Z	INFO	utils/namespaceUtils.go:40	Running under namespace restrictions
+2025-11-25T07:12:10.553Z	INFO	session/manager.go:660	Output of DomainComand command is	{"genericString": "systemName=DCPOC-FI\n"}
+2025-11-25T07:12:10.558Z	INFO	utils/namespaceUtils.go:40	Running under namespace restrictions
+2025-11-25T07:12:10.558Z	INFO	utils/namespaceUtils.go:40	Running under namespace restrictions
+2025-11-25T07:12:10.561Z	INFO	session/manager.go:780	Get all techsupport from DB
+2025-11-25T07:12:10.561Z	INFO	session/manager.go:507	Address information	{"genericString": "127.5.254.1"}
+2025-11-25T07:12:10.561Z	INFO	session/manager.go:507	Address information	{"genericString": "fe80::200:ff:fe01:101"}
+2025-11-25T07:12:10.561Z	INFO	session/manager.go:455	Parameters	{"genericString": "fe80::200:ff:fe01:101", "genericInt": 9753, "command": "/Chassis"}
+2025-11-25T07:12:10.561Z	INFO	session/manager.go:526	Connection params: 	{"Timeout": 10, "addr": "fe80::200:ff:fe01:101", "target": "/Chassis", "Payload ": ""}
+2025-11-25T07:12:10.561Z	INFO	session/manager.go:507	Address information	{"genericString": "127.5.254.1"}
+2025-11-25T07:12:10.562Z	INFO	session/manager.go:507	Address information	{"genericString": "fe80::200:ff:fe01:101"}
+2025-11-25T07:12:10.562Z	INFO	session/manager.go:533	Successfully dialed endpoint:	{"addr": "fe80::200:ff:fe01:101"}
+2025-11-25T07:12:10.562Z	INFO	session/manager.go:455	Parameters	{"genericString": "fe80::200:ff:fe01:101", "genericInt": 9753, "command": "/Servers"}
+2025-11-25T07:12:10.562Z	INFO	session/manager.go:526	Connection params: 	{"Timeout": 10, "addr": "fe80::200:ff:fe01:101", "target": "/Servers", "Payload ": ""}
+2025-11-25T07:12:10.562Z	INFO	session/manager.go:533	Successfully dialed endpoint:	{"addr": "fe80::200:ff:fe01:101"}
+2025-11-25T07:12:10.567Z	INFO	session/manager.go:594	Successfully Retrieved the data from DC
+2025-11-25T07:12:10.567Z	INFO	session/manager.go:594	Successfully Retrieved the data from DC
+2025-11-25T07:12:10.568Z	INFO	session/manager.go:472	Retrieved the data from dc
+2025-11-25T07:12:10.568Z	INFO	session/manager.go:472	Retrieved the data from dc

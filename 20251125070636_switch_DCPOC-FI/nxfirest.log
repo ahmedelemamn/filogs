@@ -1,0 +1,455 @@
+[2025-11-25 04:09:03]  URL is:http://127.0.0.1:8080/api_local/mo/sys/snmp/inst/globals.json PostData:{"snmpGlobals":{"attributes":{"dn":"sys/snmp/inst/globals","status":"created,modified","protocolEnable":"no"}}}
+
+[2025-11-25 04:09:03]  URL is:http://127.0.0.1:8080/api_local/mo%2Fsys%2Fsnmp%2Finst%2Fglobals.json Encoded Req:{"snmpGlobals":{"attributes":{"dn":"sys/snmp/inst/globals","status":"created,modified","protocolEnable":"no"}}}
+
+[2025-11-25 04:09:03]  SUCCESS
+[2025-11-25 04:09:03]  URL is:http://127.0.0.1:8080/api_local/mo/sys/snmp/inst/sysinfo.json PostData:{ "snmpSysInfo": { "attributes": { "sysContact": "DME_UNSET_PROPERTY_MARKER", "sysLocation": "DME_UNSET_PROPERTY_MARKER" } } }
+
+[2025-11-25 04:09:03]  URL is:http://127.0.0.1:8080/api_local/mo%2Fsys%2Fsnmp%2Finst%2Fsysinfo.json Encoded Req:{ "snmpSysInfo": { "attributes": { "sysContact": "DME_UNSET_PROPERTY_MARKER", "sysLocation": "DME_UNSET_PROPERTY_MARKER" } } }
+
+[2025-11-25 04:09:03]  SUCCESS
+[2025-11-25 04:09:49]  URL is:http://127.0.0.1:8080/api_local/mo/sys/time/prov-198.18.128.1.json PostData:{"datetimeNtpProvider":{"attributes":{"dn":"sys/time/prov-198.18.128.1","name":"198.18.128.1","provT":"server","vrf":"management"}}}
+
+[2025-11-25 04:09:49]  URL is:http://127.0.0.1:8080/api_local/mo%2Fsys%2Ftime%2Fprov-198.18.128.1.json Encoded Req:{"datetimeNtpProvider":{"attributes":{"dn":"sys/time/prov-198.18.128.1","name":"198.18.128.1","provT":"server","vrf":"management"}}}
+
+[2025-11-25 04:09:49]  SUCCESS
+[2025-11-25 04:09:49]  URL is:http://127.0.0.1:8080/api_local/mo/sys/dns/prof-management/prov-.json PostData:{"dnsProvider":{"attributes":{"dn":"sys/dns/prof-management/prov-","status":"deleted"}}}
+
+[2025-11-25 04:09:49]  URL is:http://127.0.0.1:8080/api_local/mo%2Fsys%2Fdns%2Fprof-management%2Fprov-.json Encoded Req:{"dnsProvider":{"attributes":{"dn":"sys/dns/prof-management/prov-","status":"deleted"}}}
+
+[2025-11-25 04:09:49]  SUCCESS
+[2025-11-25 04:09:49]  URL is:http://127.0.0.1:8080/api_local/mo/sys/dns/prof-management.json PostData:{"dnsProf":{"attributes":{"dn":"sys/dns/prof-management","name":"management"}}}
+
+[2025-11-25 04:09:49]  URL is:http://127.0.0.1:8080/api_local/mo%2Fsys%2Fdns%2Fprof-management.json Encoded Req:{"dnsProf":{"attributes":{"dn":"sys/dns/prof-management","name":"management"}}}
+
+[2025-11-25 04:09:49]  SUCCESS
+[2025-11-25 04:09:49]  URL is:http://127.0.0.1:8080/api_local/mo/sys/dns/prof-management/prov-198.18.133.1.json PostData:{"dnsProvider":{"attributes":{"dn":"sys/dns/prof-management/prov-198.18.133.1","addr":"198.18.133.1","name":"198.18.133.1"}}}
+
+[2025-11-25 04:09:49]  URL is:http://127.0.0.1:8080/api_local/mo%2Fsys%2Fdns%2Fprof-management%2Fprov-198.18.133.1.json Encoded Req:{"dnsProvider":{"attributes":{"dn":"sys/dns/prof-management/prov-198.18.133.1","addr":"198.18.133.1","name":"198.18.133.1"}}}
+
+[2025-11-25 04:09:49]  SUCCESS
+[2025-11-25 04:09:49]  URL is:http://127.0.0.1:8080/api_local/mo/sys/dns.json PostData:{"dnsEntity":{"attributes":{"dn":"sys/dns","adminSt":"enabled"}}}
+
+[2025-11-25 04:09:49]  URL is:http://127.0.0.1:8080/api_local/mo%2Fsys%2Fdns.json Encoded Req:{"dnsEntity":{"attributes":{"dn":"sys/dns","adminSt":"enabled"}}}
+
+[2025-11-25 04:09:49]  SUCCESS
+[2025-11-25 04:09:49]  URL is:http://127.0.0.1:8080/api_local/mo/sys/dns/prof-management.json PostData:{"dnsProf":{"attributes":{"dn":"sys/dns/prof-management","name":"management"}}}
+
+[2025-11-25 04:09:49]  URL is:http://127.0.0.1:8080/api_local/mo%2Fsys%2Fdns%2Fprof-management.json Encoded Req:{"dnsProf":{"attributes":{"dn":"sys/dns/prof-management","name":"management"}}}
+
+[2025-11-25 04:09:49]  SUCCESS
+[2025-11-25 04:09:49]  URL is:http://127.0.0.1:8080/api_local/mo/sys/dns/prof-management/dom.json PostData:{"dnsDom":{"attributes":{"dn":"sys/dns/prof-management/dom","name":"dcloud.cisco.com"}}}
+
+[2025-11-25 04:09:49]  URL is:http://127.0.0.1:8080/api_local/mo%2Fsys%2Fdns%2Fprof-management%2Fdom.json Encoded Req:{"dnsDom":{"attributes":{"dn":"sys/dns/prof-management/dom","name":"dcloud.cisco.com"}}}
+
+[2025-11-25 04:09:49]  SUCCESS
+[2025-11-25 04:10:04]  URL is:http://127.0.0.1:8080/api_local/mo/sys/ipqos/queuing/p/name-system_q_in_policy.json?rsp-subtree=sync PostData:{"ipqosPMapInst":{"attributes":{"name":"system_q_in_policy","dn":"sys/ipqos/queuing/p/name-system_q_in_policy"}}}
+
+[2025-11-25 04:10:04]  URL is:http://127.0.0.1:8080/api_local/mo%2Fsys%2Fipqos%2Fqueuing%2Fp%2Fname-system_q_in_policy.json?rsp-subtree=sync Encoded Req:{"ipqosPMapInst":{"attributes":{"name":"system_q_in_policy","dn":"sys/ipqos/queuing/p/name-system_q_in_policy"}}}
+
+[2025-11-25 04:10:04]  SUCCESS
+[2025-11-25 04:10:04]  URL is:http://127.0.0.1:8080/api_local/mo/sys/ipqos/queuing/p/name-system_q_out_policy.json?rsp-subtree=sync PostData:{"ipqosPMapInst":{"attributes":{"name":"system_q_out_policy","dn":"sys/ipqos/queuing/p/name-system_q_out_policy"}}}
+
+[2025-11-25 04:10:04]  URL is:http://127.0.0.1:8080/api_local/mo%2Fsys%2Fipqos%2Fqueuing%2Fp%2Fname-system_q_out_policy.json?rsp-subtree=sync Encoded Req:{"ipqosPMapInst":{"attributes":{"name":"system_q_out_policy","dn":"sys/ipqos/queuing/p/name-system_q_out_policy"}}}
+
+[2025-11-25 04:10:04]  SUCCESS
+[2025-11-25 04:10:04]  URL is:http://127.0.0.1:8080/api_local/mo/sys/ipqos/queuing/p/name-system_q_out_policy.json?rsp-subtree=sync PostData:{"ipqosPMapInst":{"attributes":{"name":"system_q_out_policy","dn":"sys/ipqos/queuing/p/name-system_q_out_policy"}}}
+
+[2025-11-25 04:10:04]  URL is:http://127.0.0.1:8080/api_local/mo%2Fsys%2Fipqos%2Fqueuing%2Fp%2Fname-system_q_out_policy.json?rsp-subtree=sync Encoded Req:{"ipqosPMapInst":{"attributes":{"name":"system_q_out_policy","dn":"sys/ipqos/queuing/p/name-system_q_out_policy"}}}
+
+[2025-11-25 04:10:04]  SUCCESS
+[2025-11-25 04:10:04]  URL is:http://127.0.0.1:8080/api_local/mo/sys/ipqos/queuing/p/name-system_q_out_policy/cmap-c-out-8q-q-default.json?rsp-subtree=sync PostData:{"ipqosMatchCMap":{"attributes":{"name":"c-out-8q-q-default","userSetBit":"1","dn":"sys/ipqos/queuing/p/name-system_q_out_policy/cmap-c-out-8q-q-default"}}}
+
+[2025-11-25 04:10:04]  URL is:http://127.0.0.1:8080/api_local/mo%2Fsys%2Fipqos%2Fqueuing%2Fp%2Fname-system_q_out_policy%2Fcmap-c-out-8q-q-default.json?rsp-subtree=sync Encoded Req:{"ipqosMatchCMap":{"attributes":{"name":"c-out-8q-q-default","userSetBit":"1","dn":"sys/ipqos/queuing/p/name-system_q_out_policy/cmap-c-out-8q-q-default"}}}
+
+[2025-11-25 04:10:04]  SUCCESS
+[2025-11-25 04:10:04]  URL is:http://127.0.0.1:8080/api_local/mo/sys/ipqos/queuing/p/name-system_q_out_policy/cmap-c-out-8q-q-default/setBW.json?rsp-subtree=sync PostData:{"ipqosSetBW":{"attributes":{"val":"0","dn":"sys/ipqos/queuing/p/name-system_q_out_policy/cmap-c-out-8q-q-default/setBW"}}}
+
+[2025-11-25 04:10:04]  URL is:http://127.0.0.1:8080/api_local/mo%2Fsys%2Fipqos%2Fqueuing%2Fp%2Fname-system_q_out_policy%2Fcmap-c-out-8q-q-default%2FsetBW.json?rsp-subtree=sync Encoded Req:{"ipqosSetBW":{"attributes":{"val":"0","dn":"sys/ipqos/queuing/p/name-system_q_out_policy/cmap-c-out-8q-q-default/setBW"}}}
+
+[2025-11-25 04:10:04]  SUCCESS
+[2025-11-25 04:10:04]  URL is:http://127.0.0.1:8080/api_local/mo/sys/ipqos/queuing/p/name-system_q_out_policy.json?rsp-subtree=sync PostData:{"ipqosPMapInst":{"attributes":{"name":"system_q_out_policy","dn":"sys/ipqos/queuing/p/name-system_q_out_policy"}}}
+
+[2025-11-25 04:10:04]  URL is:http://127.0.0.1:8080/api_local/mo%2Fsys%2Fipqos%2Fqueuing%2Fp%2Fname-system_q_out_policy.json?rsp-subtree=sync Encoded Req:{"ipqosPMapInst":{"attributes":{"name":"system_q_out_policy","dn":"sys/ipqos/queuing/p/name-system_q_out_policy"}}}
+
+[2025-11-25 04:10:04]  SUCCESS
+[2025-11-25 04:10:04]  URL is:http://127.0.0.1:8080/api_local/mo/sys/ipqos/queuing/p/name-system_q_out_policy/cmap-c-out-8q-q1.json?rsp-subtree=sync PostData:{"ipqosMatchCMap":{"attributes":{"name":"c-out-8q-q1","userSetBit":"1","dn":"sys/ipqos/queuing/p/name-system_q_out_policy/cmap-c-out-8q-q1"}}}
+
+[2025-11-25 04:10:04]  URL is:http://127.0.0.1:8080/api_local/mo%2Fsys%2Fipqos%2Fqueuing%2Fp%2Fname-system_q_out_policy%2Fcmap-c-out-8q-q1.json?rsp-subtree=sync Encoded Req:{"ipqosMatchCMap":{"attributes":{"name":"c-out-8q-q1","userSetBit":"1","dn":"sys/ipqos/queuing/p/name-system_q_out_policy/cmap-c-out-8q-q1"}}}
+
+[2025-11-25 04:10:04]  SUCCESS
+[2025-11-25 04:10:04]  URL is:http://127.0.0.1:8080/api_local/mo/sys/ipqos/queuing/p/name-system_q_out_policy/cmap-c-out-8q-q1/setBW.json?rsp-subtree=sync PostData:{"ipqosSetBW":{"attributes":{"val":"0","dn":"sys/ipqos/queuing/p/name-system_q_out_policy/cmap-c-out-8q-q1/setBW"}}}
+
+[2025-11-25 04:10:04]  URL is:http://127.0.0.1:8080/api_local/mo%2Fsys%2Fipqos%2Fqueuing%2Fp%2Fname-system_q_out_policy%2Fcmap-c-out-8q-q1%2FsetBW.json?rsp-subtree=sync Encoded Req:{"ipqosSetBW":{"attributes":{"val":"0","dn":"sys/ipqos/queuing/p/name-system_q_out_policy/cmap-c-out-8q-q1/setBW"}}}
+
+[2025-11-25 04:10:04]  SUCCESS
+[2025-11-25 04:10:04]  URL is:http://127.0.0.1:8080/api_local/mo/sys/ipqos/queuing/p/name-system_q_out_policy.json?rsp-subtree=sync PostData:{"ipqosPMapInst":{"attributes":{"name":"system_q_out_policy","dn":"sys/ipqos/queuing/p/name-system_q_out_policy"}}}
+
+[2025-11-25 04:10:04]  URL is:http://127.0.0.1:8080/api_local/mo%2Fsys%2Fipqos%2Fqueuing%2Fp%2Fname-system_q_out_policy.json?rsp-subtree=sync Encoded Req:{"ipqosPMapInst":{"attributes":{"name":"system_q_out_policy","dn":"sys/ipqos/queuing/p/name-system_q_out_policy"}}}
+
+[2025-11-25 04:10:04]  SUCCESS
+[2025-11-25 04:10:04]  URL is:http://127.0.0.1:8080/api_local/mo/sys/ipqos/queuing/p/name-system_q_out_policy/cmap-c-out-8q-q2.json?rsp-subtree=sync PostData:{"ipqosMatchCMap":{"attributes":{"name":"c-out-8q-q2","userSetBit":"1","dn":"sys/ipqos/queuing/p/name-system_q_out_policy/cmap-c-out-8q-q2"}}}
+
+[2025-11-25 04:10:04]  URL is:http://127.0.0.1:8080/api_local/mo%2Fsys%2Fipqos%2Fqueuing%2Fp%2Fname-system_q_out_policy%2Fcmap-c-out-8q-q2.json?rsp-subtree=sync Encoded Req:{"ipqosMatchCMap":{"attributes":{"name":"c-out-8q-q2","userSetBit":"1","dn":"sys/ipqos/queuing/p/name-system_q_out_policy/cmap-c-out-8q-q2"}}}
+
+[2025-11-25 04:10:04]  SUCCESS
+[2025-11-25 04:10:04]  URL is:http://127.0.0.1:8080/api_local/mo/sys/ipqos/queuing/p/name-system_q_out_policy/cmap-c-out-8q-q2/setBW.json?rsp-subtree=sync PostData:{"ipqosSetBW":{"attributes":{"val":"0","dn":"sys/ipqos/queuing/p/name-system_q_out_policy/cmap-c-out-8q-q2/setBW"}}}
+
+[2025-11-25 04:10:04]  URL is:http://127.0.0.1:8080/api_local/mo%2Fsys%2Fipqos%2Fqueuing%2Fp%2Fname-system_q_out_policy%2Fcmap-c-out-8q-q2%2FsetBW.json?rsp-subtree=sync Encoded Req:{"ipqosSetBW":{"attributes":{"val":"0","dn":"sys/ipqos/queuing/p/name-system_q_out_policy/cmap-c-out-8q-q2/setBW"}}}
+
+[2025-11-25 04:10:04]  SUCCESS
+[2025-11-25 04:10:04]  URL is:http://127.0.0.1:8080/api_local/mo/sys/ipqos/queuing/p/name-system_q_out_policy.json?rsp-subtree=sync PostData:{"ipqosPMapInst":{"attributes":{"name":"system_q_out_policy","dn":"sys/ipqos/queuing/p/name-system_q_out_policy"}}}
+
+[2025-11-25 04:10:04]  URL is:http://127.0.0.1:8080/api_local/mo%2Fsys%2Fipqos%2Fqueuing%2Fp%2Fname-system_q_out_policy.json?rsp-subtree=sync Encoded Req:{"ipqosPMapInst":{"attributes":{"name":"system_q_out_policy","dn":"sys/ipqos/queuing/p/name-system_q_out_policy"}}}
+
+[2025-11-25 04:10:04]  SUCCESS
+[2025-11-25 04:10:04]  URL is:http://127.0.0.1:8080/api_local/mo/sys/ipqos/queuing/p/name-system_q_out_policy/cmap-c-out-8q-q3.json?rsp-subtree=sync PostData:{"ipqosMatchCMap":{"attributes":{"name":"c-out-8q-q3","userSetBit":"1","dn":"sys/ipqos/queuing/p/name-system_q_out_policy/cmap-c-out-8q-q3"}}}
+
+[2025-11-25 04:10:04]  URL is:http://127.0.0.1:8080/api_local/mo%2Fsys%2Fipqos%2Fqueuing%2Fp%2Fname-system_q_out_policy%2Fcmap-c-out-8q-q3.json?rsp-subtree=sync Encoded Req:{"ipqosMatchCMap":{"attributes":{"name":"c-out-8q-q3","userSetBit":"1","dn":"sys/ipqos/queuing/p/name-system_q_out_policy/cmap-c-out-8q-q3"}}}
+
+[2025-11-25 04:10:04]  SUCCESS
+[2025-11-25 04:10:04]  URL is:http://127.0.0.1:8080/api_local/mo/sys/ipqos/queuing/p/name-system_q_out_policy/cmap-c-out-8q-q3/setBW.json?rsp-subtree=sync PostData:{"ipqosSetBW":{"attributes":{"val":"0","dn":"sys/ipqos/queuing/p/name-system_q_out_policy/cmap-c-out-8q-q3/setBW"}}}
+
+[2025-11-25 04:10:04]  URL is:http://127.0.0.1:8080/api_local/mo%2Fsys%2Fipqos%2Fqueuing%2Fp%2Fname-system_q_out_policy%2Fcmap-c-out-8q-q3%2FsetBW.json?rsp-subtree=sync Encoded Req:{"ipqosSetBW":{"attributes":{"val":"0","dn":"sys/ipqos/queuing/p/name-system_q_out_policy/cmap-c-out-8q-q3/setBW"}}}
+
+[2025-11-25 04:10:04]  SUCCESS
+[2025-11-25 04:10:04]  URL is:http://127.0.0.1:8080/api_local/mo/sys/ipqos/queuing/p/name-system_q_out_policy.json?rsp-subtree=sync PostData:{"ipqosPMapInst":{"attributes":{"name":"system_q_out_policy","dn":"sys/ipqos/queuing/p/name-system_q_out_policy"}}}
+
+[2025-11-25 04:10:04]  URL is:http://127.0.0.1:8080/api_local/mo%2Fsys%2Fipqos%2Fqueuing%2Fp%2Fname-system_q_out_policy.json?rsp-subtree=sync Encoded Req:{"ipqosPMapInst":{"attributes":{"name":"system_q_out_policy","dn":"sys/ipqos/queuing/p/name-system_q_out_policy"}}}
+
+[2025-11-25 04:10:04]  SUCCESS
+[2025-11-25 04:10:04]  URL is:http://127.0.0.1:8080/api_local/mo/sys/ipqos/queuing/p/name-system_q_out_policy/cmap-c-out-8q-q4.json?rsp-subtree=sync PostData:{"ipqosMatchCMap":{"attributes":{"name":"c-out-8q-q4","userSetBit":"1","dn":"sys/ipqos/queuing/p/name-system_q_out_policy/cmap-c-out-8q-q4"}}}
+
+[2025-11-25 04:10:04]  URL is:http://127.0.0.1:8080/api_local/mo%2Fsys%2Fipqos%2Fqueuing%2Fp%2Fname-system_q_out_policy%2Fcmap-c-out-8q-q4.json?rsp-subtree=sync Encoded Req:{"ipqosMatchCMap":{"attributes":{"name":"c-out-8q-q4","userSetBit":"1","dn":"sys/ipqos/queuing/p/name-system_q_out_policy/cmap-c-out-8q-q4"}}}
+
+[2025-11-25 04:10:04]  SUCCESS
+[2025-11-25 04:10:04]  URL is:http://127.0.0.1:8080/api_local/mo/sys/ipqos/queuing/p/name-system_q_out_policy/cmap-c-out-8q-q4/setBW.json?rsp-subtree=sync PostData:{"ipqosSetBW":{"attributes":{"val":"0","dn":"sys/ipqos/queuing/p/name-system_q_out_policy/cmap-c-out-8q-q4/setBW"}}}
+
+[2025-11-25 04:10:04]  URL is:http://127.0.0.1:8080/api_local/mo%2Fsys%2Fipqos%2Fqueuing%2Fp%2Fname-system_q_out_policy%2Fcmap-c-out-8q-q4%2FsetBW.json?rsp-subtree=sync Encoded Req:{"ipqosSetBW":{"attributes":{"val":"0","dn":"sys/ipqos/queuing/p/name-system_q_out_policy/cmap-c-out-8q-q4/setBW"}}}
+
+[2025-11-25 04:10:04]  SUCCESS
+[2025-11-25 04:10:05]  URL is:http://127.0.0.1:8080/api_local/mo/sys/ipqos/queuing/p/name-system_q_out_policy.json?rsp-subtree=sync PostData:{"ipqosPMapInst":{"attributes":{"name":"system_q_out_policy","dn":"sys/ipqos/queuing/p/name-system_q_out_policy"}}}
+
+[2025-11-25 04:10:05]  URL is:http://127.0.0.1:8080/api_local/mo%2Fsys%2Fipqos%2Fqueuing%2Fp%2Fname-system_q_out_policy.json?rsp-subtree=sync Encoded Req:{"ipqosPMapInst":{"attributes":{"name":"system_q_out_policy","dn":"sys/ipqos/queuing/p/name-system_q_out_policy"}}}
+
+[2025-11-25 04:10:05]  SUCCESS
+[2025-11-25 04:10:05]  URL is:http://127.0.0.1:8080/api_local/mo/sys/ipqos/queuing/p/name-system_q_out_policy/cmap-c-out-8q-q5.json?rsp-subtree=sync PostData:{"ipqosMatchCMap":{"attributes":{"name":"c-out-8q-q5","userSetBit":"1","dn":"sys/ipqos/queuing/p/name-system_q_out_policy/cmap-c-out-8q-q5"}}}
+
+[2025-11-25 04:10:05]  URL is:http://127.0.0.1:8080/api_local/mo%2Fsys%2Fipqos%2Fqueuing%2Fp%2Fname-system_q_out_policy%2Fcmap-c-out-8q-q5.json?rsp-subtree=sync Encoded Req:{"ipqosMatchCMap":{"attributes":{"name":"c-out-8q-q5","userSetBit":"1","dn":"sys/ipqos/queuing/p/name-system_q_out_policy/cmap-c-out-8q-q5"}}}
+
+[2025-11-25 04:10:05]  SUCCESS
+[2025-11-25 04:10:05]  URL is:http://127.0.0.1:8080/api_local/mo/sys/ipqos/queuing/p/name-system_q_out_policy/cmap-c-out-8q-q5/setBW.json?rsp-subtree=sync PostData:{"ipqosSetBW":{"attributes":{"val":"0","dn":"sys/ipqos/queuing/p/name-system_q_out_policy/cmap-c-out-8q-q5/setBW"}}}
+
+[2025-11-25 04:10:05]  URL is:http://127.0.0.1:8080/api_local/mo%2Fsys%2Fipqos%2Fqueuing%2Fp%2Fname-system_q_out_policy%2Fcmap-c-out-8q-q5%2FsetBW.json?rsp-subtree=sync Encoded Req:{"ipqosSetBW":{"attributes":{"val":"0","dn":"sys/ipqos/queuing/p/name-system_q_out_policy/cmap-c-out-8q-q5/setBW"}}}
+
+[2025-11-25 04:10:05]  SUCCESS
+[2025-11-25 04:10:05]  URL is:http://127.0.0.1:8080/api_local/mo/sys/ipqos/queuing/p/name-system_q_out_policy.json?rsp-subtree=sync PostData:{"ipqosPMapInst":{"attributes":{"name":"system_q_out_policy","dn":"sys/ipqos/queuing/p/name-system_q_out_policy"}}}
+
+[2025-11-25 04:10:05]  URL is:http://127.0.0.1:8080/api_local/mo%2Fsys%2Fipqos%2Fqueuing%2Fp%2Fname-system_q_out_policy.json?rsp-subtree=sync Encoded Req:{"ipqosPMapInst":{"attributes":{"name":"system_q_out_policy","dn":"sys/ipqos/queuing/p/name-system_q_out_policy"}}}
+
+[2025-11-25 04:10:05]  SUCCESS
+[2025-11-25 04:10:05]  URL is:http://127.0.0.1:8080/api_local/mo/sys/ipqos/queuing/p/name-system_q_out_policy/cmap-c-out-8q-q6.json?rsp-subtree=sync PostData:{"ipqosMatchCMap":{"attributes":{"name":"c-out-8q-q6","userSetBit":"1","dn":"sys/ipqos/queuing/p/name-system_q_out_policy/cmap-c-out-8q-q6"}}}
+
+[2025-11-25 04:10:05]  URL is:http://127.0.0.1:8080/api_local/mo%2Fsys%2Fipqos%2Fqueuing%2Fp%2Fname-system_q_out_policy%2Fcmap-c-out-8q-q6.json?rsp-subtree=sync Encoded Req:{"ipqosMatchCMap":{"attributes":{"name":"c-out-8q-q6","userSetBit":"1","dn":"sys/ipqos/queuing/p/name-system_q_out_policy/cmap-c-out-8q-q6"}}}
+
+[2025-11-25 04:10:05]  SUCCESS
+[2025-11-25 04:10:05]  URL is:http://127.0.0.1:8080/api_local/mo/sys/ipqos/queuing/p/name-system_q_out_policy/cmap-c-out-8q-q6/setBW.json?rsp-subtree=sync PostData:{"ipqosSetBW":{"attributes":{"val":"0","dn":"sys/ipqos/queuing/p/name-system_q_out_policy/cmap-c-out-8q-q6/setBW"}}}
+
+[2025-11-25 04:10:05]  URL is:http://127.0.0.1:8080/api_local/mo%2Fsys%2Fipqos%2Fqueuing%2Fp%2Fname-system_q_out_policy%2Fcmap-c-out-8q-q6%2FsetBW.json?rsp-subtree=sync Encoded Req:{"ipqosSetBW":{"attributes":{"val":"0","dn":"sys/ipqos/queuing/p/name-system_q_out_policy/cmap-c-out-8q-q6/setBW"}}}
+
+[2025-11-25 04:10:05]  SUCCESS
+[2025-11-25 04:10:05]  URL is:http://127.0.0.1:8080/api_local/mo/sys/ipqos/queuing/p/name-system_q_out_policy.json?rsp-subtree=sync PostData:{"ipqosPMapInst":{"attributes":{"name":"system_q_out_policy","dn":"sys/ipqos/queuing/p/name-system_q_out_policy"}}}
+
+[2025-11-25 04:10:05]  URL is:http://127.0.0.1:8080/api_local/mo%2Fsys%2Fipqos%2Fqueuing%2Fp%2Fname-system_q_out_policy.json?rsp-subtree=sync Encoded Req:{"ipqosPMapInst":{"attributes":{"name":"system_q_out_policy","dn":"sys/ipqos/queuing/p/name-system_q_out_policy"}}}
+
+[2025-11-25 04:10:05]  SUCCESS
+[2025-11-25 04:10:05]  URL is:http://127.0.0.1:8080/api_local/mo/sys/ipqos/queuing/p/name-system_q_out_policy/cmap-c-out-8q-q7.json?rsp-subtree=sync PostData:{"ipqosMatchCMap":{"attributes":{"name":"c-out-8q-q7","userSetBit":"1","dn":"sys/ipqos/queuing/p/name-system_q_out_policy/cmap-c-out-8q-q7"}}}
+
+[2025-11-25 04:10:05]  URL is:http://127.0.0.1:8080/api_local/mo%2Fsys%2Fipqos%2Fqueuing%2Fp%2Fname-system_q_out_policy%2Fcmap-c-out-8q-q7.json?rsp-subtree=sync Encoded Req:{"ipqosMatchCMap":{"attributes":{"name":"c-out-8q-q7","userSetBit":"1","dn":"sys/ipqos/queuing/p/name-system_q_out_policy/cmap-c-out-8q-q7"}}}
+
+[2025-11-25 04:10:05]  SUCCESS
+[2025-11-25 04:10:05]  URL is:http://127.0.0.1:8080/api_local/mo/sys/ipqos/queuing/p/name-system_q_out_policy/cmap-c-out-8q-q7/setBW.json?rsp-subtree=sync PostData:{"ipqosSetBW":{"attributes":{"val":"0","dn":"sys/ipqos/queuing/p/name-system_q_out_policy/cmap-c-out-8q-q7/setBW"}}}
+
+[2025-11-25 04:10:05]  URL is:http://127.0.0.1:8080/api_local/mo%2Fsys%2Fipqos%2Fqueuing%2Fp%2Fname-system_q_out_policy%2Fcmap-c-out-8q-q7%2FsetBW.json?rsp-subtree=sync Encoded Req:{"ipqosSetBW":{"attributes":{"val":"0","dn":"sys/ipqos/queuing/p/name-system_q_out_policy/cmap-c-out-8q-q7/setBW"}}}
+
+[2025-11-25 04:10:05]  SUCCESS
+[2025-11-25 04:10:05]  URL is:http://127.0.0.1:8080/api_local/mo/sys/ipqos/nw/p/name-system_nq_policy.json?rsp-subtree=sync PostData:{"ipqosPMapInst":{"attributes":{"name":"system_nq_policy","dn":"sys/ipqos/nw/p/name-system_nq_policy"}}}
+
+[2025-11-25 04:10:05]  URL is:http://127.0.0.1:8080/api_local/mo%2Fsys%2Fipqos%2Fnw%2Fp%2Fname-system_nq_policy.json?rsp-subtree=sync Encoded Req:{"ipqosPMapInst":{"attributes":{"name":"system_nq_policy","dn":"sys/ipqos/nw/p/name-system_nq_policy"}}}
+
+[2025-11-25 04:10:05]  SUCCESS
+[2025-11-25 04:10:05]  URL is:http://127.0.0.1:8080/api_local/mo/sys/ipqos/dflt/p/name-system_qos_policy.json?rsp-subtree=sync PostData:{"ipqosPMapInst":{"attributes":{"name":"system_qos_policy","dn":"sys/ipqos/dflt/p/name-system_qos_policy"}}}
+
+[2025-11-25 04:10:05]  URL is:http://127.0.0.1:8080/api_local/mo%2Fsys%2Fipqos%2Fdflt%2Fp%2Fname-system_qos_policy.json?rsp-subtree=sync Encoded Req:{"ipqosPMapInst":{"attributes":{"name":"system_qos_policy","dn":"sys/ipqos/dflt/p/name-system_qos_policy"}}}
+
+[2025-11-25 04:10:05]  SUCCESS
+[2025-11-25 04:10:05]  URL is:http://127.0.0.1:8080/api_local/mo/sys/ipqos/queuing/p/name-system_q_in_policy.json?rsp-subtree=sync PostData:{"ipqosPMapInst":{"attributes":{"name":"system_q_in_policy","dn":"sys/ipqos/queuing/p/name-system_q_in_policy"}}}
+
+[2025-11-25 04:10:05]  URL is:http://127.0.0.1:8080/api_local/mo%2Fsys%2Fipqos%2Fqueuing%2Fp%2Fname-system_q_in_policy.json?rsp-subtree=sync Encoded Req:{"ipqosPMapInst":{"attributes":{"name":"system_q_in_policy","dn":"sys/ipqos/queuing/p/name-system_q_in_policy"}}}
+
+[2025-11-25 04:10:05]  SUCCESS
+[2025-11-25 04:10:05]  URL is:http://127.0.0.1:8080/api_local/mo/sys/ipqos/queuing/p/name-system_q_out_policy.json?rsp-subtree=sync PostData:{"ipqosPMapInst":{"attributes":{"name":"system_q_out_policy","dn":"sys/ipqos/queuing/p/name-system_q_out_policy"}}}
+
+[2025-11-25 04:10:05]  URL is:http://127.0.0.1:8080/api_local/mo%2Fsys%2Fipqos%2Fqueuing%2Fp%2Fname-system_q_out_policy.json?rsp-subtree=sync Encoded Req:{"ipqosPMapInst":{"attributes":{"name":"system_q_out_policy","dn":"sys/ipqos/queuing/p/name-system_q_out_policy"}}}
+
+[2025-11-25 04:10:05]  SUCCESS
+[2025-11-25 04:10:05]  URL is:http://127.0.0.1:8080/api_local/mo/sys/ipqos/nw/p/name-system_nq_policy.json?rsp-subtree=sync PostData:{"ipqosPMapInst":{"attributes":{"name":"system_nq_policy","dn":"sys/ipqos/nw/p/name-system_nq_policy"}}}
+
+[2025-11-25 04:10:05]  URL is:http://127.0.0.1:8080/api_local/mo%2Fsys%2Fipqos%2Fnw%2Fp%2Fname-system_nq_policy.json?rsp-subtree=sync Encoded Req:{"ipqosPMapInst":{"attributes":{"name":"system_nq_policy","dn":"sys/ipqos/nw/p/name-system_nq_policy"}}}
+
+[2025-11-25 04:10:05]  SUCCESS
+[2025-11-25 04:10:05]  URL is:http://127.0.0.1:8080/api_local/mo/sys/ipqos/dflt/policy/in/sys.json?rsp-subtree=sync PostData:{"ipqosSystem":{"attributes":{"dn":"sys/ipqos/dflt/policy/in/sys"}}}
+
+[2025-11-25 04:10:05]  URL is:http://127.0.0.1:8080/api_local/mo%2Fsys%2Fipqos%2Fdflt%2Fpolicy%2Fin%2Fsys.json?rsp-subtree=sync Encoded Req:{"ipqosSystem":{"attributes":{"dn":"sys/ipqos/dflt/policy/in/sys"}}}
+
+[2025-11-25 04:10:05]  SUCCESS
+[2025-11-25 04:10:05]  URL is:http://127.0.0.1:8080/api_local/mo/sys/ipqos/dflt/policy/in/sys/pmap.json?rsp-subtree=sync PostData:{"ipqosInst":{"attributes":{"name":"system_qos_policy","dn":"sys/ipqos/dflt/policy/in/sys/pmap"}}}
+
+[2025-11-25 04:10:05]  URL is:http://127.0.0.1:8080/api_local/mo%2Fsys%2Fipqos%2Fdflt%2Fpolicy%2Fin%2Fsys%2Fpmap.json?rsp-subtree=sync Encoded Req:{"ipqosInst":{"attributes":{"name":"system_qos_policy","dn":"sys/ipqos/dflt/policy/in/sys/pmap"}}}
+
+[2025-11-25 04:10:05]  SUCCESS
+[2025-11-25 04:10:05]  URL is:http://127.0.0.1:8080/api_local/mo/sys/ipqos/nw/policy/in/sys.json?rsp-subtree=sync PostData:{"ipqosSystem":{"attributes":{"dn":"sys/ipqos/nw/policy/in/sys"}}}
+
+[2025-11-25 04:10:05]  URL is:http://127.0.0.1:8080/api_local/mo%2Fsys%2Fipqos%2Fnw%2Fpolicy%2Fin%2Fsys.json?rsp-subtree=sync Encoded Req:{"ipqosSystem":{"attributes":{"dn":"sys/ipqos/nw/policy/in/sys"}}}
+
+[2025-11-25 04:10:05]  SUCCESS
+[2025-11-25 04:10:05]  URL is:http://127.0.0.1:8080/api_local/mo/sys/ipqos/nw/policy/in/sys/pmap.json?rsp-subtree=sync PostData:{"ipqosInst":{"attributes":{"name":"system_nq_policy","dn":"sys/ipqos/nw/policy/in/sys/pmap"}}}
+
+[2025-11-25 04:10:05]  URL is:http://127.0.0.1:8080/api_local/mo%2Fsys%2Fipqos%2Fnw%2Fpolicy%2Fin%2Fsys%2Fpmap.json?rsp-subtree=sync Encoded Req:{"ipqosInst":{"attributes":{"name":"system_nq_policy","dn":"sys/ipqos/nw/policy/in/sys/pmap"}}}
+
+[2025-11-25 04:10:05]  resp failed: 400 Bad Request Policy-map system_nq_policy has no class-maps defined
+[2025-11-25 04:10:05]  URL is:http://127.0.0.1:8080/api_local/mo/sys/dns/prof-management.json PostData:{"dnsProf":{"attributes":{"dn":"sys/dns/prof-management","name":"management"}}}
+
+[2025-11-25 04:10:05]  URL is:http://127.0.0.1:8080/api_local/mo%2Fsys%2Fdns%2Fprof-management.json Encoded Req:{"dnsProf":{"attributes":{"dn":"sys/dns/prof-management","name":"management"}}}
+
+[2025-11-25 04:10:05]  SUCCESS
+[2025-11-25 04:10:05]  URL is:http://127.0.0.1:8080/api_local/mo/sys/dns/prof-management/prov-198.18.133.1.json PostData:{"dnsProvider":{"attributes":{"dn":"sys/dns/prof-management/prov-198.18.133.1","addr":"198.18.133.1","name":"198.18.133.1"}}}
+
+[2025-11-25 04:10:05]  URL is:http://127.0.0.1:8080/api_local/mo%2Fsys%2Fdns%2Fprof-management%2Fprov-198.18.133.1.json Encoded Req:{"dnsProvider":{"attributes":{"dn":"sys/dns/prof-management/prov-198.18.133.1","addr":"198.18.133.1","name":"198.18.133.1"}}}
+
+[2025-11-25 04:10:05]  SUCCESS
+[2025-11-25 04:10:05]  URL is:http://127.0.0.1:8080/api_local/mo/sys/dns.json PostData:{"dnsEntity":{"attributes":{"dn":"sys/dns","adminSt":"enabled"}}}
+
+[2025-11-25 04:10:05]  URL is:http://127.0.0.1:8080/api_local/mo%2Fsys%2Fdns.json Encoded Req:{"dnsEntity":{"attributes":{"dn":"sys/dns","adminSt":"enabled"}}}
+
+[2025-11-25 04:10:05]  SUCCESS
+[2025-11-25 04:10:05]  URL is:http://127.0.0.1:8080/api_local/mo/sys/dns/prof-management.json PostData:{"dnsProf":{"attributes":{"dn":"sys/dns/prof-management","name":"management"}}}
+
+[2025-11-25 04:10:05]  URL is:http://127.0.0.1:8080/api_local/mo%2Fsys%2Fdns%2Fprof-management.json Encoded Req:{"dnsProf":{"attributes":{"dn":"sys/dns/prof-management","name":"management"}}}
+
+[2025-11-25 04:10:05]  SUCCESS
+[2025-11-25 04:10:05]  URL is:http://127.0.0.1:8080/api_local/mo/sys/dns/prof-management/dom.json PostData:{"dnsDom":{"attributes":{"dn":"sys/dns/prof-management/dom","name":"dcloud.cisco.com"}}}
+
+[2025-11-25 04:10:05]  URL is:http://127.0.0.1:8080/api_local/mo%2Fsys%2Fdns%2Fprof-management%2Fdom.json Encoded Req:{"dnsDom":{"attributes":{"dn":"sys/dns/prof-management/dom","name":"dcloud.cisco.com"}}}
+
+[2025-11-25 04:10:05]  SUCCESS
+[2025-11-25 04:10:05]  URL is:http://127.0.0.1:8080/api_local/mo/sys/time/prov-198.18.128.1.json PostData:{"datetimeNtpProvider":{"attributes":{"dn":"sys/time/prov-198.18.128.1","status":"deleted","name":"198.18.128.1","provT":"server"}}}
+
+[2025-11-25 04:10:05]  URL is:http://127.0.0.1:8080/api_local/mo%2Fsys%2Ftime%2Fprov-198.18.128.1.json Encoded Req:{"datetimeNtpProvider":{"attributes":{"dn":"sys/time/prov-198.18.128.1","status":"deleted","name":"198.18.128.1","provT":"server"}}}
+
+[2025-11-25 04:10:05]  SUCCESS
+[2025-11-25 04:10:05]  URL is:http://127.0.0.1:8080/api_local/mo/sys/time/prov-198.18.128.1.json PostData:{"datetimeNtpProvider":{"attributes":{"dn":"sys/time/prov-198.18.128.1","name":"198.18.128.1","provT":"server","vrf":"management"}}}
+
+[2025-11-25 04:10:05]  URL is:http://127.0.0.1:8080/api_local/mo%2Fsys%2Ftime%2Fprov-198.18.128.1.json Encoded Req:{"datetimeNtpProvider":{"attributes":{"dn":"sys/time/prov-198.18.128.1","name":"198.18.128.1","provT":"server","vrf":"management"}}}
+
+[2025-11-25 04:10:05]  SUCCESS
+[2025-11-25 06:47:15]  URL is:http://127.0.0.1:8080/api_local/mo/sys/time/prov-198.18.128.1.json PostData:{"datetimeNtpProvider":{"attributes":{"dn":"sys/time/prov-198.18.128.1","status":"deleted","name":"198.18.128.1","provT":"server"}}}
+
+[2025-11-25 06:47:15]  URL is:http://127.0.0.1:8080/api_local/mo%2Fsys%2Ftime%2Fprov-198.18.128.1.json Encoded Req:{"datetimeNtpProvider":{"attributes":{"dn":"sys/time/prov-198.18.128.1","status":"deleted","name":"198.18.128.1","provT":"server"}}}
+
+[2025-11-25 06:47:15]  SUCCESS
+[2025-11-25 06:47:15]  URL is:http://127.0.0.1:8080/api_local/mo/sys/time/prov-198.18.128.1.json PostData:{"datetimeNtpProvider":{"attributes":{"dn":"sys/time/prov-198.18.128.1","name":"198.18.128.1","provT":"server","vrf":"management"}}}
+
+[2025-11-25 06:47:15]  URL is:http://127.0.0.1:8080/api_local/mo%2Fsys%2Ftime%2Fprov-198.18.128.1.json Encoded Req:{"datetimeNtpProvider":{"attributes":{"dn":"sys/time/prov-198.18.128.1","name":"198.18.128.1","provT":"server","vrf":"management"}}}
+
+[2025-11-25 06:47:15]  SUCCESS
+[2025-11-25 06:47:15]  URL is:http://127.0.0.1:8080/api_local/mo/sys/dns/prof-management.json PostData:{"dnsProf":{"attributes":{"dn":"sys/dns/prof-management","name":"management"}}}
+
+[2025-11-25 06:47:15]  URL is:http://127.0.0.1:8080/api_local/mo%2Fsys%2Fdns%2Fprof-management.json Encoded Req:{"dnsProf":{"attributes":{"dn":"sys/dns/prof-management","name":"management"}}}
+
+[2025-11-25 06:47:15]  SUCCESS
+[2025-11-25 06:47:15]  URL is:http://127.0.0.1:8080/api_local/mo/sys/dns/prof-management/prov-198.18.133.1.json PostData:{"dnsProvider":{"attributes":{"dn":"sys/dns/prof-management/prov-198.18.133.1","addr":"198.18.133.1","name":"198.18.133.1"}}}
+
+[2025-11-25 06:47:15]  URL is:http://127.0.0.1:8080/api_local/mo%2Fsys%2Fdns%2Fprof-management%2Fprov-198.18.133.1.json Encoded Req:{"dnsProvider":{"attributes":{"dn":"sys/dns/prof-management/prov-198.18.133.1","addr":"198.18.133.1","name":"198.18.133.1"}}}
+
+[2025-11-25 06:47:15]  SUCCESS
+[2025-11-25 06:47:15]  URL is:http://127.0.0.1:8080/api_local/mo/sys/dns/prof-management/prov-1.1.1.1.json PostData:{"dnsProvider":{"attributes":{"dn":"sys/dns/prof-management/prov-1.1.1.1","addr":"1.1.1.1","name":"1.1.1.1"}}}
+
+[2025-11-25 06:47:15]  URL is:http://127.0.0.1:8080/api_local/mo%2Fsys%2Fdns%2Fprof-management%2Fprov-1.1.1.1.json Encoded Req:{"dnsProvider":{"attributes":{"dn":"sys/dns/prof-management/prov-1.1.1.1","addr":"1.1.1.1","name":"1.1.1.1"}}}
+
+[2025-11-25 06:47:15]  SUCCESS
+[2025-11-25 06:47:15]  URL is:http://127.0.0.1:8080/api_local/mo/sys/dns.json PostData:{"dnsEntity":{"attributes":{"dn":"sys/dns","adminSt":"enabled"}}}
+
+[2025-11-25 06:47:15]  URL is:http://127.0.0.1:8080/api_local/mo%2Fsys%2Fdns.json Encoded Req:{"dnsEntity":{"attributes":{"dn":"sys/dns","adminSt":"enabled"}}}
+
+[2025-11-25 06:47:15]  SUCCESS
+[2025-11-25 06:47:15]  URL is:http://127.0.0.1:8080/api_local/mo/sys/dns/prof-management.json PostData:{"dnsProf":{"attributes":{"dn":"sys/dns/prof-management","name":"management"}}}
+
+[2025-11-25 06:47:15]  URL is:http://127.0.0.1:8080/api_local/mo%2Fsys%2Fdns%2Fprof-management.json Encoded Req:{"dnsProf":{"attributes":{"dn":"sys/dns/prof-management","name":"management"}}}
+
+[2025-11-25 06:47:15]  SUCCESS
+[2025-11-25 06:47:15]  URL is:http://127.0.0.1:8080/api_local/mo/sys/dns/prof-management/dom.json PostData:{"dnsDom":{"attributes":{"dn":"sys/dns/prof-management/dom","name":"dcloud.cisco.com"}}}
+
+[2025-11-25 06:47:15]  URL is:http://127.0.0.1:8080/api_local/mo%2Fsys%2Fdns%2Fprof-management%2Fdom.json Encoded Req:{"dnsDom":{"attributes":{"dn":"sys/dns/prof-management/dom","name":"dcloud.cisco.com"}}}
+
+[2025-11-25 06:47:15]  SUCCESS
+[2025-11-25 06:50:29]  URL is:http://127.0.0.1:8080/api_local/mo/sys/time/prov-198.18.128.1.json PostData:{"datetimeNtpProvider":{"attributes":{"dn":"sys/time/prov-198.18.128.1","status":"deleted","name":"198.18.128.1","provT":"server"}}}
+
+[2025-11-25 06:50:29]  URL is:http://127.0.0.1:8080/api_local/mo%2Fsys%2Ftime%2Fprov-198.18.128.1.json Encoded Req:{"datetimeNtpProvider":{"attributes":{"dn":"sys/time/prov-198.18.128.1","status":"deleted","name":"198.18.128.1","provT":"server"}}}
+
+[2025-11-25 06:50:29]  SUCCESS
+[2025-11-25 06:50:29]  URL is:http://127.0.0.1:8080/api_local/mo/sys/time/prov-198.18.128.1.json PostData:{"datetimeNtpProvider":{"attributes":{"dn":"sys/time/prov-198.18.128.1","name":"198.18.128.1","provT":"server","vrf":"management"}}}
+
+[2025-11-25 06:50:29]  URL is:http://127.0.0.1:8080/api_local/mo%2Fsys%2Ftime%2Fprov-198.18.128.1.json Encoded Req:{"datetimeNtpProvider":{"attributes":{"dn":"sys/time/prov-198.18.128.1","name":"198.18.128.1","provT":"server","vrf":"management"}}}
+
+[2025-11-25 06:50:29]  SUCCESS
+[2025-11-25 06:50:29]  URL is:http://127.0.0.1:8080/api_local/mo/sys/dns/prof-management/prov-1.1.1.1.json PostData:{"dnsProvider":{"attributes":{"dn":"sys/dns/prof-management/prov-1.1.1.1","status":"deleted","addr":"1.1.1.1","name":"1.1.1.1"}}}
+
+[2025-11-25 06:50:29]  URL is:http://127.0.0.1:8080/api_local/mo%2Fsys%2Fdns%2Fprof-management%2Fprov-1.1.1.1.json Encoded Req:{"dnsProvider":{"attributes":{"dn":"sys/dns/prof-management/prov-1.1.1.1","status":"deleted","addr":"1.1.1.1","name":"1.1.1.1"}}}
+
+[2025-11-25 06:50:29]  SUCCESS
+[2025-11-25 06:50:29]  URL is:http://127.0.0.1:8080/api_local/mo/sys/dns/prof-management.json PostData:{"dnsProf":{"attributes":{"dn":"sys/dns/prof-management","name":"management"}}}
+
+[2025-11-25 06:50:29]  URL is:http://127.0.0.1:8080/api_local/mo%2Fsys%2Fdns%2Fprof-management.json Encoded Req:{"dnsProf":{"attributes":{"dn":"sys/dns/prof-management","name":"management"}}}
+
+[2025-11-25 06:50:29]  SUCCESS
+[2025-11-25 06:50:29]  URL is:http://127.0.0.1:8080/api_local/mo/sys/dns/prof-management/prov-198.18.133.1.json PostData:{"dnsProvider":{"attributes":{"dn":"sys/dns/prof-management/prov-198.18.133.1","addr":"198.18.133.1","name":"198.18.133.1"}}}
+
+[2025-11-25 06:50:29]  URL is:http://127.0.0.1:8080/api_local/mo%2Fsys%2Fdns%2Fprof-management%2Fprov-198.18.133.1.json Encoded Req:{"dnsProvider":{"attributes":{"dn":"sys/dns/prof-management/prov-198.18.133.1","addr":"198.18.133.1","name":"198.18.133.1"}}}
+
+[2025-11-25 06:50:29]  SUCCESS
+[2025-11-25 06:50:29]  URL is:http://127.0.0.1:8080/api_local/mo/sys/dns.json PostData:{"dnsEntity":{"attributes":{"dn":"sys/dns","adminSt":"enabled"}}}
+
+[2025-11-25 06:50:29]  URL is:http://127.0.0.1:8080/api_local/mo%2Fsys%2Fdns.json Encoded Req:{"dnsEntity":{"attributes":{"dn":"sys/dns","adminSt":"enabled"}}}
+
+[2025-11-25 06:50:29]  SUCCESS
+[2025-11-25 06:50:29]  URL is:http://127.0.0.1:8080/api_local/mo/sys/dns/prof-management.json PostData:{"dnsProf":{"attributes":{"dn":"sys/dns/prof-management","name":"management"}}}
+
+[2025-11-25 06:50:29]  URL is:http://127.0.0.1:8080/api_local/mo%2Fsys%2Fdns%2Fprof-management.json Encoded Req:{"dnsProf":{"attributes":{"dn":"sys/dns/prof-management","name":"management"}}}
+
+[2025-11-25 06:50:29]  SUCCESS
+[2025-11-25 06:50:29]  URL is:http://127.0.0.1:8080/api_local/mo/sys/dns/prof-management/dom.json PostData:{"dnsDom":{"attributes":{"dn":"sys/dns/prof-management/dom","name":"dcloud.cisco.com"}}}
+
+[2025-11-25 06:50:29]  URL is:http://127.0.0.1:8080/api_local/mo%2Fsys%2Fdns%2Fprof-management%2Fdom.json Encoded Req:{"dnsDom":{"attributes":{"dn":"sys/dns/prof-management/dom","name":"dcloud.cisco.com"}}}
+
+[2025-11-25 06:50:29]  SUCCESS
+[2025-11-25 07:02:20]  URL is:http://127.0.0.1:8080/api_local/mo/sys/time/prov-198.18.128.1.json PostData:{"datetimeNtpProvider":{"attributes":{"dn":"sys/time/prov-198.18.128.1","status":"deleted","name":"198.18.128.1","provT":"server"}}}
+
+[2025-11-25 07:02:20]  URL is:http://127.0.0.1:8080/api_local/mo%2Fsys%2Ftime%2Fprov-198.18.128.1.json Encoded Req:{"datetimeNtpProvider":{"attributes":{"dn":"sys/time/prov-198.18.128.1","status":"deleted","name":"198.18.128.1","provT":"server"}}}
+
+[2025-11-25 07:02:20]  SUCCESS
+[2025-11-25 07:02:20]  URL is:http://127.0.0.1:8080/api_local/mo/sys/time/prov-198.18.128.1.json PostData:{"datetimeNtpProvider":{"attributes":{"dn":"sys/time/prov-198.18.128.1","name":"198.18.128.1","provT":"server","vrf":"management"}}}
+
+[2025-11-25 07:02:20]  URL is:http://127.0.0.1:8080/api_local/mo%2Fsys%2Ftime%2Fprov-198.18.128.1.json Encoded Req:{"datetimeNtpProvider":{"attributes":{"dn":"sys/time/prov-198.18.128.1","name":"198.18.128.1","provT":"server","vrf":"management"}}}
+
+[2025-11-25 07:02:20]  SUCCESS
+[2025-11-25 07:02:20]  URL is:http://127.0.0.1:8080/api_local/mo/sys/dns/prof-management.json PostData:{"dnsProf":{"attributes":{"dn":"sys/dns/prof-management","name":"management"}}}
+
+[2025-11-25 07:02:20]  URL is:http://127.0.0.1:8080/api_local/mo%2Fsys%2Fdns%2Fprof-management.json Encoded Req:{"dnsProf":{"attributes":{"dn":"sys/dns/prof-management","name":"management"}}}
+
+[2025-11-25 07:02:20]  SUCCESS
+[2025-11-25 07:02:20]  URL is:http://127.0.0.1:8080/api_local/mo/sys/dns/prof-management/prov-198.18.133.1.json PostData:{"dnsProvider":{"attributes":{"dn":"sys/dns/prof-management/prov-198.18.133.1","addr":"198.18.133.1","name":"198.18.133.1"}}}
+
+[2025-11-25 07:02:20]  URL is:http://127.0.0.1:8080/api_local/mo%2Fsys%2Fdns%2Fprof-management%2Fprov-198.18.133.1.json Encoded Req:{"dnsProvider":{"attributes":{"dn":"sys/dns/prof-management/prov-198.18.133.1","addr":"198.18.133.1","name":"198.18.133.1"}}}
+
+[2025-11-25 07:02:20]  SUCCESS
+[2025-11-25 07:02:20]  URL is:http://127.0.0.1:8080/api_local/mo/sys/dns/prof-management/prov-9.9.9.9.json PostData:{"dnsProvider":{"attributes":{"dn":"sys/dns/prof-management/prov-9.9.9.9","addr":"9.9.9.9","name":"9.9.9.9"}}}
+
+[2025-11-25 07:02:20]  URL is:http://127.0.0.1:8080/api_local/mo%2Fsys%2Fdns%2Fprof-management%2Fprov-9.9.9.9.json Encoded Req:{"dnsProvider":{"attributes":{"dn":"sys/dns/prof-management/prov-9.9.9.9","addr":"9.9.9.9","name":"9.9.9.9"}}}
+
+[2025-11-25 07:02:20]  SUCCESS
+[2025-11-25 07:02:20]  URL is:http://127.0.0.1:8080/api_local/mo/sys/dns.json PostData:{"dnsEntity":{"attributes":{"dn":"sys/dns","adminSt":"enabled"}}}
+
+[2025-11-25 07:02:20]  URL is:http://127.0.0.1:8080/api_local/mo%2Fsys%2Fdns.json Encoded Req:{"dnsEntity":{"attributes":{"dn":"sys/dns","adminSt":"enabled"}}}
+
+[2025-11-25 07:02:20]  SUCCESS
+[2025-11-25 07:02:20]  URL is:http://127.0.0.1:8080/api_local/mo/sys/dns/prof-management.json PostData:{"dnsProf":{"attributes":{"dn":"sys/dns/prof-management","name":"management"}}}
+
+[2025-11-25 07:02:20]  URL is:http://127.0.0.1:8080/api_local/mo%2Fsys%2Fdns%2Fprof-management.json Encoded Req:{"dnsProf":{"attributes":{"dn":"sys/dns/prof-management","name":"management"}}}
+
+[2025-11-25 07:02:20]  SUCCESS
+[2025-11-25 07:02:20]  URL is:http://127.0.0.1:8080/api_local/mo/sys/dns/prof-management/dom.json PostData:{"dnsDom":{"attributes":{"dn":"sys/dns/prof-management/dom","name":"dcloud.cisco.com"}}}
+
+[2025-11-25 07:02:20]  URL is:http://127.0.0.1:8080/api_local/mo%2Fsys%2Fdns%2Fprof-management%2Fdom.json Encoded Req:{"dnsDom":{"attributes":{"dn":"sys/dns/prof-management/dom","name":"dcloud.cisco.com"}}}
+
+[2025-11-25 07:02:20]  SUCCESS
+[2025-11-25 07:02:42]  URL is:http://127.0.0.1:8080/api_local/mo/sys/time/prov-198.18.128.1.json PostData:{"datetimeNtpProvider":{"attributes":{"dn":"sys/time/prov-198.18.128.1","status":"deleted","name":"198.18.128.1","provT":"server"}}}
+
+[2025-11-25 07:02:42]  URL is:http://127.0.0.1:8080/api_local/mo%2Fsys%2Ftime%2Fprov-198.18.128.1.json Encoded Req:{"datetimeNtpProvider":{"attributes":{"dn":"sys/time/prov-198.18.128.1","status":"deleted","name":"198.18.128.1","provT":"server"}}}
+
+[2025-11-25 07:02:42]  SUCCESS
+[2025-11-25 07:02:42]  URL is:http://127.0.0.1:8080/api_local/mo/sys/time/prov-198.18.128.1.json PostData:{"datetimeNtpProvider":{"attributes":{"dn":"sys/time/prov-198.18.128.1","name":"198.18.128.1","provT":"server","vrf":"management"}}}
+
+[2025-11-25 07:02:42]  URL is:http://127.0.0.1:8080/api_local/mo%2Fsys%2Ftime%2Fprov-198.18.128.1.json Encoded Req:{"datetimeNtpProvider":{"attributes":{"dn":"sys/time/prov-198.18.128.1","name":"198.18.128.1","provT":"server","vrf":"management"}}}
+
+[2025-11-25 07:02:42]  SUCCESS
+[2025-11-25 07:02:42]  URL is:http://127.0.0.1:8080/api_local/mo/sys/dns/prof-management/prov-9.9.9.9.json PostData:{"dnsProvider":{"attributes":{"dn":"sys/dns/prof-management/prov-9.9.9.9","status":"deleted","addr":"9.9.9.9","name":"9.9.9.9"}}}
+
+[2025-11-25 07:02:42]  URL is:http://127.0.0.1:8080/api_local/mo%2Fsys%2Fdns%2Fprof-management%2Fprov-9.9.9.9.json Encoded Req:{"dnsProvider":{"attributes":{"dn":"sys/dns/prof-management/prov-9.9.9.9","status":"deleted","addr":"9.9.9.9","name":"9.9.9.9"}}}
+
+[2025-11-25 07:02:42]  SUCCESS
+[2025-11-25 07:02:42]  URL is:http://127.0.0.1:8080/api_local/mo/sys/dns/prof-management.json PostData:{"dnsProf":{"attributes":{"dn":"sys/dns/prof-management","name":"management"}}}
+
+[2025-11-25 07:02:42]  URL is:http://127.0.0.1:8080/api_local/mo%2Fsys%2Fdns%2Fprof-management.json Encoded Req:{"dnsProf":{"attributes":{"dn":"sys/dns/prof-management","name":"management"}}}
+
+[2025-11-25 07:02:42]  SUCCESS
+[2025-11-25 07:02:42]  URL is:http://127.0.0.1:8080/api_local/mo/sys/dns/prof-management/prov-198.18.133.1.json PostData:{"dnsProvider":{"attributes":{"dn":"sys/dns/prof-management/prov-198.18.133.1","addr":"198.18.133.1","name":"198.18.133.1"}}}
+
+[2025-11-25 07:02:42]  URL is:http://127.0.0.1:8080/api_local/mo%2Fsys%2Fdns%2Fprof-management%2Fprov-198.18.133.1.json Encoded Req:{"dnsProvider":{"attributes":{"dn":"sys/dns/prof-management/prov-198.18.133.1","addr":"198.18.133.1","name":"198.18.133.1"}}}
+
+[2025-11-25 07:02:42]  SUCCESS
+[2025-11-25 07:02:42]  URL is:http://127.0.0.1:8080/api_local/mo/sys/dns.json PostData:{"dnsEntity":{"attributes":{"dn":"sys/dns","adminSt":"enabled"}}}
+
+[2025-11-25 07:02:42]  URL is:http://127.0.0.1:8080/api_local/mo%2Fsys%2Fdns.json Encoded Req:{"dnsEntity":{"attributes":{"dn":"sys/dns","adminSt":"enabled"}}}
+
+[2025-11-25 07:02:42]  SUCCESS
+[2025-11-25 07:02:42]  URL is:http://127.0.0.1:8080/api_local/mo/sys/dns/prof-management.json PostData:{"dnsProf":{"attributes":{"dn":"sys/dns/prof-management","name":"management"}}}
+
+[2025-11-25 07:02:42]  URL is:http://127.0.0.1:8080/api_local/mo%2Fsys%2Fdns%2Fprof-management.json Encoded Req:{"dnsProf":{"attributes":{"dn":"sys/dns/prof-management","name":"management"}}}
+
+[2025-11-25 07:02:42]  SUCCESS
+[2025-11-25 07:02:42]  URL is:http://127.0.0.1:8080/api_local/mo/sys/dns/prof-management/dom.json PostData:{"dnsDom":{"attributes":{"dn":"sys/dns/prof-management/dom","name":"dcloud.cisco.com"}}}
+
+[2025-11-25 07:02:42]  URL is:http://127.0.0.1:8080/api_local/mo%2Fsys%2Fdns%2Fprof-management%2Fdom.json Encoded Req:{"dnsDom":{"attributes":{"dn":"sys/dns/prof-management/dom","name":"dcloud.cisco.com"}}}
+
+[2025-11-25 07:02:42]  SUCCESS
+[2025-11-25 07:09:34]  URL is:http://127.0.0.1:8080/api_local/mo/sys/time/prov-198.18.128.1.json PostData:{"datetimeNtpProvider":{"attributes":{"dn":"sys/time/prov-198.18.128.1","status":"deleted","name":"198.18.128.1","provT":"server"}}}
+
+[2025-11-25 07:09:34]  URL is:http://127.0.0.1:8080/api_local/mo%2Fsys%2Ftime%2Fprov-198.18.128.1.json Encoded Req:{"datetimeNtpProvider":{"attributes":{"dn":"sys/time/prov-198.18.128.1","status":"deleted","name":"198.18.128.1","provT":"server"}}}
+
+[2025-11-25 07:09:34]  SUCCESS
+[2025-11-25 07:09:34]  URL is:http://127.0.0.1:8080/api_local/mo/sys/time/prov-198.18.128.1.json PostData:{"datetimeNtpProvider":{"attributes":{"dn":"sys/time/prov-198.18.128.1","name":"198.18.128.1","provT":"server","vrf":"management"}}}
+
+[2025-11-25 07:09:34]  URL is:http://127.0.0.1:8080/api_local/mo%2Fsys%2Ftime%2Fprov-198.18.128.1.json Encoded Req:{"datetimeNtpProvider":{"attributes":{"dn":"sys/time/prov-198.18.128.1","name":"198.18.128.1","provT":"server","vrf":"management"}}}
+
+[2025-11-25 07:09:34]  SUCCESS
+[2025-11-25 07:09:34]  URL is:http://127.0.0.1:8080/api_local/mo/sys/dns/prof-management.json PostData:{"dnsProf":{"attributes":{"dn":"sys/dns/prof-management","name":"management"}}}
+
+[2025-11-25 07:09:34]  URL is:http://127.0.0.1:8080/api_local/mo%2Fsys%2Fdns%2Fprof-management.json Encoded Req:{"dnsProf":{"attributes":{"dn":"sys/dns/prof-management","name":"management"}}}
+
+[2025-11-25 07:09:34]  SUCCESS
+[2025-11-25 07:09:34]  URL is:http://127.0.0.1:8080/api_local/mo/sys/dns/prof-management/prov-198.18.133.1.json PostData:{"dnsProvider":{"attributes":{"dn":"sys/dns/prof-management/prov-198.18.133.1","addr":"198.18.133.1","name":"198.18.133.1"}}}
+
+[2025-11-25 07:09:34]  URL is:http://127.0.0.1:8080/api_local/mo%2Fsys%2Fdns%2Fprof-management%2Fprov-198.18.133.1.json Encoded Req:{"dnsProvider":{"attributes":{"dn":"sys/dns/prof-management/prov-198.18.133.1","addr":"198.18.133.1","name":"198.18.133.1"}}}
+
+[2025-11-25 07:09:34]  SUCCESS
+[2025-11-25 07:09:34]  URL is:http://127.0.0.1:8080/api_local/mo/sys/dns/prof-management/prov-8.8.4.4.json PostData:{"dnsProvider":{"attributes":{"dn":"sys/dns/prof-management/prov-8.8.4.4","addr":"8.8.4.4","name":"8.8.4.4"}}}
+
+[2025-11-25 07:09:34]  URL is:http://127.0.0.1:8080/api_local/mo%2Fsys%2Fdns%2Fprof-management%2Fprov-8.8.4.4.json Encoded Req:{"dnsProvider":{"attributes":{"dn":"sys/dns/prof-management/prov-8.8.4.4","addr":"8.8.4.4","name":"8.8.4.4"}}}
+
+[2025-11-25 07:09:34]  SUCCESS
+[2025-11-25 07:09:34]  URL is:http://127.0.0.1:8080/api_local/mo/sys/dns.json PostData:{"dnsEntity":{"attributes":{"dn":"sys/dns","adminSt":"enabled"}}}
+
+[2025-11-25 07:09:34]  URL is:http://127.0.0.1:8080/api_local/mo%2Fsys%2Fdns.json Encoded Req:{"dnsEntity":{"attributes":{"dn":"sys/dns","adminSt":"enabled"}}}
+
+[2025-11-25 07:09:34]  SUCCESS
+[2025-11-25 07:09:34]  URL is:http://127.0.0.1:8080/api_local/mo/sys/dns/prof-management.json PostData:{"dnsProf":{"attributes":{"dn":"sys/dns/prof-management","name":"management"}}}
+
+[2025-11-25 07:09:34]  URL is:http://127.0.0.1:8080/api_local/mo%2Fsys%2Fdns%2Fprof-management.json Encoded Req:{"dnsProf":{"attributes":{"dn":"sys/dns/prof-management","name":"management"}}}
+
+[2025-11-25 07:09:34]  SUCCESS
+[2025-11-25 07:09:34]  URL is:http://127.0.0.1:8080/api_local/mo/sys/dns/prof-management/dom.json PostData:{"dnsDom":{"attributes":{"dn":"sys/dns/prof-management/dom","name":"dcloud.cisco.com"}}}
+
+[2025-11-25 07:09:34]  URL is:http://127.0.0.1:8080/api_local/mo%2Fsys%2Fdns%2Fprof-management%2Fdom.json Encoded Req:{"dnsDom":{"attributes":{"dn":"sys/dns/prof-management/dom","name":"dcloud.cisco.com"}}}
+
+[2025-11-25 07:09:34]  SUCCESS

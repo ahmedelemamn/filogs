@@ -1,0 +1,1370 @@
++ '[' '!' -d /isan/vs ']'
+++ id -u
++ MYUID=0
++ '[' 0 '!=' 0 ']'
++ '[' -f /opt/mgmt_plugin.tgz ']'
++ INSTALLED_VERSION=
++ '[' -f /bootflash/ismpkg-manager/install/VERSION ']'
++ STAGED_VERSION=
++ '[' -f /opt/tmpmgmtextractdir/isan/plugin_img/VERSION ']'
+++ cat /opt/tmpmgmtextractdir/isan/plugin_img/VERSION
+++ xargs echo -n
++ STAGED_VERSION=1.0.11-20241106071113311
++ rm -rf /bootflash/ismpkg-manager/stage
++ mkdir -p /bootflash/ismpkg-manager/stage
++ '[' -f /opt/tmpmgmtextractdir/isan/plugin_img/mgmt_plugin.tgz ']'
++ echo 'Using test tgz file'
+start-ism.sh: line 104: /dev/tty: No such device or address
++ cp /opt/tmpmgmtextractdir/isan/plugin_img/mgmt_plugin.tgz /bootflash/ismpkg-manager/stage
++ '[' 0 -ne 0 ']'
++ '[' '!' -f /opt/tmpmgmtextractdir/isan/plugin_img/connector.tgz ']'
++ mkdir -p /bootflash/ismpkg-manager/stage/pkg-tmp
++ tar -xzf /bootflash/ismpkg-manager/stage/mgmt_plugin.tgz -C /bootflash/ismpkg-manager/stage/pkg-tmp ./ --no-same-owner
+++ find /bootflash/ismpkg-manager/stage/pkg-tmp -name 'base-runtime*.bin'
+++ head -n 1
+++ xargs echo -n
++ STAGED_RUNTIME_PKG=/bootflash/ismpkg-manager/stage/pkg-tmp/base-runtime-1.0.11-202411060721.bin
++ BASE_RUNTIME_PKG=/bootflash/ismpkg-manager/stage/pkg-tmp/base-runtime-1.0.11-202411060721.bin
++ mkdir -p /bootflash/ismpkg-manager/stage/runtime-tmp/installed /bootflash/ismpkg-manager/stage/runtime-tmp/staged
++ compareVersion 1.0.11-20241106071113311
++ local IFS=.-
++ ver1=($1)
++ ver2=($2)
++ local i ver1 ver2
++ (( i=4 ))
++ (( i<0 ))
++ [[ 1.0.1 == \0\.\0\.\1 ]]
++ (( i=0 ))
++ (( i<4 ))
++ [[ -z '' ]]
++ ver2[i]=0
++ (( 10#1 > 10#0 ))
++ return 1
++ '[' 1 -eq 2 ']'
++ cp -f /opt/tmpmgmtextractdir/isan/plugin_img/svc_sam_samcproxy /ucs/isan/sam/bin/svc_sam_samcproxy
++ cp /isan/etc/pmon.conf /isan/etc/pmon.conf.orig
+++ stat -c %s /bootflash/ismpkg-manager/stage/pkg-tmp/base-runtime-1.0.11-202411060721.bin
++ FILESIZE=6718163
+++ expr 6718163 - 452
++ TARSIZE=6717711
++ cd /bootflash/ismpkg-manager/stage
++ dd if=/bootflash/ismpkg-manager/stage/pkg-tmp/base-runtime-1.0.11-202411060721.bin skip=0 count=1 bs=6717711
++ tar zxvf -
+./
+./VERSION
+./runtime-ctrl/
+./runtime-ctrl/nxos_mgmt_pack_img_verify_release
+./runtime-ctrl/nxos_mgmt_pack_img_verify
+1+0 records in
+1+0 records out
+6717711 bytes (6.7 MB) copied, 0.156999 s, 42.8 MB/s
+./runtime-ctrl/install.py
+./runtime-ctrl/start.sh
+./install.sh
++ cd /bootflash/ismpkg-manager/stage
++ /usr/bin/python ./runtime-ctrl/install.py /bootflash/ismpkg-manager/install /bootflash/ismpkg-manager/stage/pkg-tmp /bootflash/ismpkg-manager/stage
+2025-11-25T04:06:26.813Z	info	image/tlvVerify.go:275	Signer name: CN=CiscoSystems;OU=Intersight_Management_Package_NXOS;O=CiscoSystems
+2025-11-25T04:06:26.841Z	info	image/tlvVerify.go:290	signature tlv offset: 6717899
+2025-11-25T04:06:26.841Z	info	image/tlvVerify.go:304	calculated sha: 433e61721c5b0cecc68f713ecf6e80e1e18eb2ea298987fcb27a576a678094436d2df17b75a4ea4ebabbd93b7c4b01abb77b7be7f6e7f3442922bc59b4bd2042
+2025-11-25T04:06:26.841Z	info	image/tlvVerify.go:307	key type: 1
+2025-11-25T04:06:26.842Z	info	image/tlvVerify.go:334	image verification success
+2025-11-25T04:06:26.842Z	info	imgverify/imgverify.go:65	Image verification success!
+1+0 records in
+1+0 records out
+6717711 bytes (6.7 MB) copied, 0.0126244 s, 532 MB/s
++ ROOTFS_DIR=/isan/ismroot
++ STAGING_DIR=/bootflash/ismpkg-manager/stage/base-runtime
++ CONNECTOR_ROOT=/opt/ismconnector
++ CONNECTOR_RUNTIME_BIN_DIR=/opt/ismconnector/runtime/bin
++ CONNECTOR_RUNTIME_LOG_DIR=/opt/ismconnector/runtime/logs
++ mkdir -p /opt/ismconnector/runtime/bin
++ mkdir -p /opt/ismconnector/runtime/logs
++ cp /bootflash/ismpkg-manager/stage/base-runtime/runtime-ctrl/install.py /bootflash/ismpkg-manager/stage/base-runtime/runtime-ctrl/nxos_mgmt_pack_img_verify /bootflash/ismpkg-manager/stage/base-runtime/runtime-ctrl/nxos_mgmt_pack_img_verify_release /bootflash/ismpkg-manager/stage/base-runtime/runtime-ctrl/start.sh /opt/ismconnector/runtime/bin
++ /bin/rm -f /ism
++ /bin/ln -sf /isan/ismroot /ism
++ /bin/mkdir -p /isan/ismroot/bin
++ /bin/cp /bootflash/ismpkg-manager/stage/base-runtime/runtime-ctrl/nxos_mgmt_pack_img_verify /bootflash/ismpkg-manager/stage/base-runtime/runtime-ctrl/nxos_mgmt_pack_img_verify_release /isan/ismroot/bin
+2025-11-25T04:06:27.061Z	info	image/tlvVerify.go:275	Signer name: CN=CiscoSystems;OU=Intersight_Management_Package_NXOS;O=CiscoSystems
+2025-11-25T04:06:27.061Z	info	image/tlvVerify.go:290	signature tlv offset: 37942
+2025-11-25T04:06:27.061Z	info	image/tlvVerify.go:304	calculated sha: 7555288559a5f424f9e7e5637601d43f69491c6bd56e79ae79ae2b374c78b8588aabb7723b93801d68aa3e8b412688cc9475e9b29545155d6dfb3b95aff01829
+2025-11-25T04:06:27.061Z	info	image/tlvVerify.go:307	key type: 1
+2025-11-25T04:06:27.062Z	info	image/tlvVerify.go:334	image verification success
+2025-11-25T04:06:27.062Z	info	imgverify/imgverify.go:65	Image verification success!
+1+0 records in
+1+0 records out
+37754 bytes (38 kB) copied, 0.000122931 s, 307 MB/s
++ ROOTFS=/isan/ismroot
++ [[ -f /workspace/techsupport ]]
++ mkdir -p /workspace/techsupport
++ OLD_GETOPT_FILE=/usr/bin/getopt
++ NEW_GETOPT_FILEPATH=/bin/getopt
++ '[' '!' -f /usr/bin/getopt ']'
++ '[' -f /bin/getopt ']'
++ ln -s /bin/getopt /usr/bin/getopt
+2025-11-25T04:06:27.096Z	info	image/tlvVerify.go:275	Signer name: CN=CiscoSystems;OU=Intersight_Management_Package_NXOS;O=CiscoSystems
+2025-11-25T04:06:27.099Z	info	image/tlvVerify.go:290	signature tlv offset: 840404
+2025-11-25T04:06:27.099Z	info	image/tlvVerify.go:304	calculated sha: 8235d0a48e7f4e832cd11d2d31170f6a3b0f9f4a2a91462ff48d3f19df844a63b4685cf5aca58e6653c4cb28d50c4ff28197dfd88790593d5282cbc415c3f628
+2025-11-25T04:06:27.099Z	info	image/tlvVerify.go:307	key type: 1
+2025-11-25T04:06:27.099Z	info	image/tlvVerify.go:334	image verification success
+2025-11-25T04:06:27.099Z	info	imgverify/imgverify.go:65	Image verification success!
+1+0 records in
+1+0 records out
+840216 bytes (840 kB) copied, 0.00156845 s, 536 MB/s
+2025-11-25T04:06:27.145Z	info	image/tlvVerify.go:275	Signer name: CN=CiscoSystems;OU=Intersight_Management_Package_NXOS;O=CiscoSystems
+2025-11-25T04:06:27.151Z	info	image/tlvVerify.go:290	signature tlv offset: 1580909
+2025-11-25T04:06:27.151Z	info	image/tlvVerify.go:304	calculated sha: 14c85fddccfa2924225cbfd64d48d7306211905360599b996306405ee05195c74a6a6485cf4fd93f25d55acacf69601d9d2b8d12892207797d18393053a39d79
+2025-11-25T04:06:27.151Z	info	image/tlvVerify.go:307	key type: 1
+2025-11-25T04:06:27.151Z	info	image/tlvVerify.go:334	image verification success
+2025-11-25T04:06:27.151Z	info	imgverify/imgverify.go:65	Image verification success!
+1+0 records in
+1+0 records out
+1580721 bytes (1.6 MB) copied, 0.00285134 s, 554 MB/s
+2025-11-25T04:06:27.395Z	info	image/tlvVerify.go:275	Signer name: CN=CiscoSystems;OU=Intersight_Management_Package_NXOS;O=CiscoSystems
+2025-11-25T04:06:27.412Z	info	image/tlvVerify.go:290	signature tlv offset: 4743880
+2025-11-25T04:06:27.412Z	info	image/tlvVerify.go:304	calculated sha: 303b4a1c0f46310db3bc299d2f18327fa4622e1c788d7ba22c12d5915d79d80a4e92903adddf749cfe6a2a767b6304c54f3a831e41a07340dcd5bdeec053a25e
+2025-11-25T04:06:27.412Z	info	image/tlvVerify.go:307	key type: 1
+2025-11-25T04:06:27.413Z	info	image/tlvVerify.go:334	image verification success
+2025-11-25T04:06:27.413Z	info	imgverify/imgverify.go:65	Image verification success!
+1+0 records in
+1+0 records out
+4743692 bytes (4.7 MB) copied, 0.00902245 s, 526 MB/s
++ ROOTFS_DIR=/isan/ismroot
++ INSTALL_ROOT=/isan/ismroot
++ echo 'Stopping the ntp server'
+Stopping the ntp server
++ rm -f /etc/ntp.conf
++ /ism/etc/init.d/ntpd stop
+./pre-install.sh: line 9: /ism/etc/init.d/ntpd: No such file or directory
++ echo 'Stopping the tftp server'
+Stopping the tftp server
++ /ism/etc/init.d/ism.tftp stop
+./pre-install.sh: line 11: /ism/etc/init.d/ism.tftp: No such file or directory
++ SSHD_MGMT_CONFIG=/ism/etc/ssh/sshd-mgmt_config
++ SSHD_WeakAlgorithms=/var/run/sshd-mgmt.weakalgorithms
++ SSHD_WeakMacs=/var/run/sshd-mgmt.weakmacs
++ grep KexAlgorithms /ism/etc/ssh/sshd-mgmt_config
+grep: /ism/etc/ssh/sshd-mgmt_config: No such file or directory
++ grep MACs /ism/etc/ssh/sshd-mgmt_config
+grep: /ism/etc/ssh/sshd-mgmt_config: No such file or directory
++ exit 0
++ ROOTFS_DIR=/isan/ismroot
++ WeakKEXAlgo=-diffie-hellman-group-exchange-sha1,ecdh-sha2-nistp256,diffie-hellman-group14-sha1,ecdh-sha2-nistp384,ecdh-sha2-nistp521
++ WeakMacs=-hmac-sha1
++ SSHD_WeakAlgorithms=/var/run/sshd-mgmt.weakalgorithms
++ SSHD_WeakMacs=/var/run/sshd-mgmt.weakmacs
++ SSHD_MGMT_CONFIG=/ism/etc/ssh/sshd-mgmt_config
++ INSTALL_ROOT=/isan/ismroot
++ IPTABLES=/sbin/iptables
++ IP6TABLES=/sbin/ip6tables
++ NXMAIN_64BIT_CHECK=/isan/bin/ucs_nx_64bit.txt
++ '[' '!' -f /sbin/ip6tables ']'
++ IP6TABLES=/usr/sbin/ip6tables
++ '[' -f /ism/etc/utils.sh ']'
++ source /ism/etc/utils.sh
++ SSHD_FEATURES_FILE=/var/run/sshd-mgmt.features
++ SERVER_STARTED_USING_RESTRICTED_ALGOS=ServerStartedUsingRestrictedKexAndMacs
++ SERVER_STARTED_WITH_NXMAIN_64_BITCHECK=ServerStartedWithNXMain64BitCheck
++ echo 'Executing Embedded event management policy '
+Executing Embedded event management policy 
++ chmod 755 /ism/etc/event_mgmt_policies
++ /isan/bin/vsh -r /ism/etc/event_mgmt_policies
++ RES=0
++ '[' 0 -eq 0 ']'
+++ date -u
++ echo 'Tue Nov 25 04:06:29 UTC 2025' ':Successfully executed vsh  and created event management policy'
+./post-install.sh: line 117: /opt/ismconnector/logs/dove-install.log: No such file or directory
++ apply_missing_features
++ declare -A alias_table
++ alias_table['tacacs+']=tacacs
++ alias_table['port-security']=eth-port-sec
+++ cut -d ' ' -f 2
+++ grep 'feature ' /isan/ismroot/etc/sam_virt_plugin_cmds_4gfi_iplusb
++ temp_var='port-security
+bash-shell
+nxapi
+lldp
+lacp
+udld
+tacacs+
+interface-vlan
+private-vlan
+npiv'
++ IFS='
+,'
++ readarray -t expected_feature
+++ /ism/bin/vsh -c 'show feature'
+++ grep enabled
++ temp_var='enm                    1          enabled '
++ [[ -n enm                    1          enabled  ]]
++ IFS='
+'
++ readarray -t enabled_features
++ declare -A enabled_feature_dict
++ for i in '"${enabled_features[@]}"'
+++ echo 'enm                    1          enabled '
+++ cut -d ' ' -f 1
++ feature_name=enm
++ [[ -n enm ]]
++ enabled_feature_dict[$feature_name]=1
+++ mktemp
++ temp_file=/tmp/tmp.ms0sBxPZdX
++ invoke_vsh=0
++ for key in '"${expected_feature[@]}"'
++ '[' ']'
++ '[' eth-port-sec ']'
++ alias_key=eth-port-sec
++ '[' ']'
+++ date -u
++ echo 'Tue Nov 25 04:06:29 UTC 2025' 'Missing feature port-security, will be enabled'
+./post-install.sh: line 87: /opt/ismconnector/logs/dove-install.log: No such file or directory
++ echo 'feature port-security'
++ invoke_vsh=1
++ for key in '"${expected_feature[@]}"'
++ '[' ']'
++ '[' ']'
+++ date -u
++ echo 'Tue Nov 25 04:06:29 UTC 2025' 'Missing feature bash-shell, will be enabled'
+./post-install.sh: line 92: /opt/ismconnector/logs/dove-install.log: No such file or directory
++ echo 'feature bash-shell'
++ invoke_vsh=1
++ for key in '"${expected_feature[@]}"'
++ '[' ']'
++ '[' ']'
+++ date -u
++ echo 'Tue Nov 25 04:06:29 UTC 2025' 'Missing feature nxapi, will be enabled'
+./post-install.sh: line 92: /opt/ismconnector/logs/dove-install.log: No such file or directory
++ echo 'feature nxapi'
++ invoke_vsh=1
++ for key in '"${expected_feature[@]}"'
++ '[' ']'
++ '[' ']'
+++ date -u
++ echo 'Tue Nov 25 04:06:29 UTC 2025' 'Missing feature lldp, will be enabled'
+./post-install.sh: line 92: /opt/ismconnector/logs/dove-install.log: No such file or directory
++ echo 'feature lldp'
++ invoke_vsh=1
++ for key in '"${expected_feature[@]}"'
++ '[' ']'
++ '[' ']'
+++ date -u
++ echo 'Tue Nov 25 04:06:29 UTC 2025' 'Missing feature lacp, will be enabled'
+./post-install.sh: line 92: /opt/ismconnector/logs/dove-install.log: No such file or directory
++ echo 'feature lacp'
++ invoke_vsh=1
++ for key in '"${expected_feature[@]}"'
++ '[' ']'
++ '[' ']'
+++ date -u
++ echo 'Tue Nov 25 04:06:29 UTC 2025' 'Missing feature udld, will be enabled'
+./post-install.sh: line 92: /opt/ismconnector/logs/dove-install.log: No such file or directory
++ echo 'feature udld'
++ invoke_vsh=1
++ for key in '"${expected_feature[@]}"'
++ '[' ']'
++ '[' tacacs ']'
++ alias_key=tacacs
++ '[' ']'
+++ date -u
++ echo 'Tue Nov 25 04:06:29 UTC 2025' 'Missing feature tacacs+, will be enabled'
+./post-install.sh: line 87: /opt/ismconnector/logs/dove-install.log: No such file or directory
++ echo 'feature tacacs+'
++ invoke_vsh=1
++ for key in '"${expected_feature[@]}"'
++ '[' ']'
++ '[' ']'
+++ date -u
++ echo 'Tue Nov 25 04:06:29 UTC 2025' 'Missing feature interface-vlan, will be enabled'
+./post-install.sh: line 92: /opt/ismconnector/logs/dove-install.log: No such file or directory
++ echo 'feature interface-vlan'
++ invoke_vsh=1
++ for key in '"${expected_feature[@]}"'
++ '[' ']'
++ '[' ']'
+++ date -u
++ echo 'Tue Nov 25 04:06:29 UTC 2025' 'Missing feature private-vlan, will be enabled'
+./post-install.sh: line 92: /opt/ismconnector/logs/dove-install.log: No such file or directory
++ echo 'feature private-vlan'
++ invoke_vsh=1
++ for key in '"${expected_feature[@]}"'
++ '[' ']'
++ '[' ']'
+++ date -u
++ echo 'Tue Nov 25 04:06:29 UTC 2025' 'Missing feature npiv, will be enabled'
+./post-install.sh: line 92: /opt/ismconnector/logs/dove-install.log: No such file or directory
++ echo 'feature npiv'
++ invoke_vsh=1
++ '[' 1 == 1 ']'
+++ /ism/bin/vsh -r /tmp/tmp.ms0sBxPZdX
++ temp_var='Please apply the same port-security config on the peer device also, if VPC is configured'
++ cat /tmp/tmp.ms0sBxPZdX
+feature port-security
+feature bash-shell
+feature nxapi
+feature lldp
+feature lacp
+feature udld
+feature tacacs+
+feature interface-vlan
+feature private-vlan
+feature npiv
++ echo 'Please apply the same port-security config on the peer device also, if VPC is configured'
+Please apply the same port-security config on the peer device also, if VPC is configured
++ rm /tmp/tmp.ms0sBxPZdX
++ /isan/ismroot/bin/configureOui.sh /isan/ismroot /isan/ismroot/etc/oui_list.txt
++ mkdir -p /isan/ismroot/etc/
++ cp -f /isan/etc/ssh_host_rsa_key /isan/etc/ssh_host_rsa_key.pub /isan/ismroot/etc/
++ '[' '!' -d /opt/ssh_keys/samdme ']'
+++ /sbin/ip netns exec management /sbin/iptables -L -n -v
+++ grep 8080
++ ipv4_rule=
+++ /sbin/ip netns exec management /usr/sbin/ip6tables -L -n -v
+++ grep 8080
++ ipv6_rule=
++ ENABLE_NXAPI=/mnt/pss/enable_nxapi
++ '[' -z '' ']'
++ '[' '!' -f /mnt/pss/enable_nxapi ']'
++ /sbin/ip netns exec management /sbin/iptables -I INPUT 1 -p tcp -d 127.0.0.1 -s 127.0.0.1 --dport 8080 -j ACCEPT
++ /sbin/ip netns exec management /sbin/iptables -I INPUT 2 -p tcp --dport 8080 -j DROP
++ '[' -z '' ']'
++ '[' '!' -f /mnt/pss/enable_nxapi ']'
++ /sbin/ip netns exec management /usr/sbin/ip6tables -I INPUT 1 -p tcp --dport 8080 -j DROP
++ cp /ucs/isan/etc/local-rest-cookie.txt /isan/etc/local-rest-cookie.txt
++ grep UserKnownHostsFile /root/.ssh/config
++ RES=1
++ '[' 1 -ne 0 ']'
++ echo '
+Host 127.12.0.*
+	UserKnownHostsFile /dev/null
+	StrictHostKeyChecking no
+'
++ chmod 644 /root/.ssh/config
+++ sysctl -n net.ipv4.tcp_syncookies
++ val=0
++ [[ 0 -ne 1 ]]
++ echo 1
++ echo 'Starting the ntp server'
+Starting the ntp server
++ /ism/etc/init.d/ntpd start
+Starting ntpd
++ echo 'Starting the tftp server'
+Starting the tftp server
++ /ism/etc/init.d/ism.tftp start
+Starting ism.tftp
++ /ism/bin/copy_iom_images.sh
+VSH FETCH
+SWITCH IMAGE NAME=ucs-6400-k9-system.9.3.5.I43.5d.bin
+SWITCH IMAGE DIRECTORY=/bootflash/intersight-cache/681c9e2f6567613101de8419/5c4a74693935687776d94f98
+CHASSIS4_IMG = /bootflash/intersight-cache/681c9e2f6567613101de8419/5c4a74693935687776d94f98/chassis4.img
+Chassis2.img not found, searching for chassis_soquel image
+CHASSIS_SOQUEL_IMG = /bootflash/intersight-cache/681c9e2f6567613101de8419/5c4a74693935687776d94f98/chassis_soquel.img
+CHASSIS5_IMG = /bootflash/intersight-cache/681c9e2f6567613101de8419/5c4a74693935687776d94f98/chassis5.img
+CHASSIS3_IMG = /bootflash/intersight-cache/681c9e2f6567613101de8419/5c4a74693935687776d94f98/chassis3.img
++ '[' -f /ism/bin/exec_connector_upgrade ']'
++ echo 'Changing connector upgrade binary permission'
+Changing connector upgrade binary permission
++ chmod 6555 /ism/bin/exec_connector_upgrade
++ '[' -f /ism/bin/exec_plugin_upgrade ']'
++ echo 'Changing plugin upgrade binary permission'
+Changing plugin upgrade binary permission
++ chmod 6555 /ism/bin/exec_plugin_upgrade
++ mkdir -p /etc/sudoers.d/
++ SAMDME_SUDO_CMD_LIST=/etc/sudoers.d/1_samdme_allowed_commands
++ cp /ism/etc/1_samdme_allowed_commands /etc/sudoers.d/1_samdme_allowed_commands
++ '[' -f /etc/sudoers.d/1_samdme_allowed_commands ']'
++ echo 'Changing samdme sudoers file permission'
+Changing samdme sudoers file permission
++ chmod 0440 /etc/sudoers.d/1_samdme_allowed_commands
++ grep -q '#includedir /etc/sudoers.d' /etc/sudoers
++ echo 'Adding /etc/sudoers.d dir to /etc/sudoers'
+Adding /etc/sudoers.d dir to /etc/sudoers
++ echo '#includedir /etc/sudoers.d'
++ grep -q '%network-operator\s*ALL\s*=\s*(ALL)\s*NOPASSWD:ALL' /etc/sudoers
++ echo 'Adding network-operator dir to /etc/sudoers'
+Adding network-operator dir to /etc/sudoers
++ echo '%network-operator ALL = (ALL) NOPASSWD:ALL'
++ '[' '!' -f /isan/bin/vsh_perm.orig ']'
++ cp /isan/bin/vsh_perm /isan/bin/vsh_perm.orig
++ cp /ism/usr/bin/vsh_perm /isan/bin/vsh_perm
++ chmod 600 /opt/db/audit.db
+chmod: cannot access '/opt/db/audit.db': No such file or directory
++ rm -rf /bootflash/intersightcache
++ status=0
++ '[' 0 -ne 0 ']'
++ declare -F set_pre_login_banner
++ set_pre_login_banner
++ local model
+++ awk -F= '/model/ {print $NF; exit}' /opt/db/sam.config
++ model=UCS-FI-6536
++ case "${model}" in
++ local file=/ucs/etc/issue.ucsdefault.5gfi
++ '[' -f /ucs/etc/issue.ucsdefault.5gfi ']'
++ tail -n1 /ucs/etc/issue.ucsdefault.5gfi
++ cp -f /etc/issue /etc/issue.console
++ declare -F set_default_syslog_configuration
++ set_default_syslog_configuration
++ local CFG_FILE=/bootflash/.default_syslog_cfg
++ echo 'logging logfile messages 2'
++ echo 'no logging monitor'
++ echo 'no logging console'
++ /isan/bin/vsh -r /bootflash/.default_syslog_cfg
++ SSHD_FEATURE_RESTART_FLAG=false
++ COMPUTE_RESTART_REQUIRED_FROM_SSHD_FEATURE_FILE
++ UpdateSshdMgmtConfig
+++ /isan/bin/vsh -c 'show version'
+++ awk '$1 == "NXOS:" {print $3 ;}'
++ switch_version='9.3(5)I43(5d)'
++ RES=0
++ '[' 0 -ne 0 ']'
++ '[' -z '9.3(5)I43(5d)' ']'
++ [[ ! 9.3(5)I43(5d) =~ 9.3\(5\)I42\(1[a-z]+ ]]
++ grep -q '{-diffie-hellman-group-exchange-sha1,ecdh-sha2-nistp256,diffie-hellman-group14-sha1,ecdh-sha2-nistp384,ecdh-sha2-nistp521}' /var/run/sshd-mgmt.weakalgorithms
++ echo '# Disable weak KEXAlgorithms'
++ echo 'KexAlgorithms -diffie-hellman-group-exchange-sha1,ecdh-sha2-nistp256,diffie-hellman-group14-sha1,ecdh-sha2-nistp384,ecdh-sha2-nistp521'
++ grep -q '{-hmac-sha1}' /var/run/sshd-mgmt.weakmacs
++ echo '# Disable weak MACs'
++ echo 'MACs -hmac-sha1'
++ return 0
++ RES=0
++ '[' 0 -ne 0 ']'
++ [[ false == true ]]
++ '[' '!' -f /var/run/sshd-mgmt.features ']'
++ SSHD_FEATURE_RESTART_FLAG=true
++ return 0
++ RES=0
++ '[' 0 -ne 0 ']'
++ [[ true == true ]]
++ echo 'Restarting the sshd-mgmt service.'
+Restarting the sshd-mgmt service.
++ sudo /ism/etc/init.d/sshd-mgmt stop
+Not running
++ sudo /ism/etc/init.d/sshd-mgmt start
+Starting sshd-mgmt
++ exit 0
+2025-11-25T04:07:03.115Z	info	image/tlvVerify.go:275	Signer name: CN=CiscoSystems;OU=Intersight_Management_Package_NXOS;O=CiscoSystems
+2025-11-25T04:07:03.157Z	info	image/tlvVerify.go:290	signature tlv offset: 11139615
+2025-11-25T04:07:03.157Z	info	image/tlvVerify.go:304	calculated sha: ae56542af64fb3dd9784b26a4c80e8c2a36438154139dc1b49d2333626934a31011fdf3ef4a85c8b5ff299a946b8b4455b4583b2995b87c45c4232d08ade08d3
+2025-11-25T04:07:03.157Z	info	image/tlvVerify.go:307	key type: 1
+2025-11-25T04:07:03.157Z	info	image/tlvVerify.go:334	image verification success
+2025-11-25T04:07:03.157Z	info	imgverify/imgverify.go:65	Image verification success!
+1+0 records in
+1+0 records out
+11139427 bytes (11 MB) copied, 0.0207957 s, 536 MB/s
+2025-11-25T04:07:03.565Z	info	image/tlvVerify.go:275	Signer name: CN=CiscoSystems;OU=Intersight_Management_Package_NXOS;O=CiscoSystems
+2025-11-25T04:07:03.671Z	info	image/tlvVerify.go:290	signature tlv offset: 25834560
+2025-11-25T04:07:03.671Z	info	image/tlvVerify.go:304	calculated sha: 10e81a9c65026f2d5bd6a8b7a899c49f4142845a824c8468f88beb71f8d56184b543fdac0e45bad87ecaefbab7c576280a1281182014a0aa05002f874240b611
+2025-11-25T04:07:03.671Z	info	image/tlvVerify.go:307	key type: 1
+2025-11-25T04:07:03.671Z	info	image/tlvVerify.go:334	image verification success
+2025-11-25T04:07:03.671Z	info	imgverify/imgverify.go:65	Image verification success!
+1+0 records in
+1+0 records out
+25834372 bytes (26 MB) copied, 0.0510377 s, 506 MB/s
++ NXMAIN_64BIT_CHECK=/isan/bin/ucs_nx_64bit.txt
+++ /isan/bin/vsh -c 'show version'
+++ awk '$1 == "NXOS:" {print $3 ;}'
++ switch_version='9.3(5)I43(5d)'
++ RES=0
++ '[' 0 -ne 0 ']'
++ '[' -z '9.3(5)I43(5d)' ']'
++ checkAndCopy /etc/pam.d/sshd
++ local src_file=/etc/pam.d/sshd
++ dest_file=/etc/pam.d/sshd.nxos_orig
++ '[' '!' -f /etc/pam.d/sshd.nxos_orig ']'
++ cp /etc/pam.d/sshd /etc/pam.d/sshd.nxos_orig
++ checkAndCopy /etc/pam.d/httpd
++ local src_file=/etc/pam.d/httpd
++ dest_file=/etc/pam.d/httpd.nxos_orig
++ '[' '!' -f /etc/pam.d/httpd.nxos_orig ']'
++ cp /etc/pam.d/httpd /etc/pam.d/httpd.nxos_orig
++ checkAndCopy /etc/pam.d/login
++ local src_file=/etc/pam.d/login
++ dest_file=/etc/pam.d/login.nxos_orig
++ '[' '!' -f /etc/pam.d/login.nxos_orig ']'
++ cp /etc/pam.d/login /etc/pam.d/login.nxos_orig
++ checkAndCopy /etc/pam.d/secure-login
++ local src_file=/etc/pam.d/secure-login
++ dest_file=/etc/pam.d/secure-login.nxos_orig
++ '[' '!' -f /etc/pam.d/secure-login.nxos_orig ']'
++ cp /etc/pam.d/secure-login /etc/pam.d/secure-login.nxos_orig
++ cp /etc/pam.d/passwd /etc/pam.d/passwd.nxos
++ cp /etc/pam.d/passwd.ism /etc/pam.d/passwd
++ cp /ism/usr/lib/i386/libGoPam.so /usr/lib
++ cp /ism/usr/lib/amd64/libGoPam64.so /usr/lib64
++ '[' -f /isan/bin/ucs_nx_64bit.txt ']'
++ cp /ism/etc/pam.d/sshd /etc/pam.d/sshd
++ cp /ism/etc/pam.d/login /etc/pam.d/login
++ cp /ism/etc/pam.d/secure-login /etc/pam.d/secure-login
++ checkVersionCompatibility '9.3(5)I43(5d)' '9.3(5)I43(4a)'
+++ echo '9.3(5)I43(5d)'
+++ grep -Eo '[[:alpha:]]+|[0-9]+'
++ version1='9
+3
+5
+I
+43
+5
+d'
+++ echo '9.3(5)I43(4a)'
+++ grep -Eo '[[:alpha:]]+|[0-9]+'
++ minversion='9
+3
+5
+I
+43
+4
+a'
++ readarray -t min_version_list
++ len=7
++ len=6
++ indx=0
++ for i in '$version1'
++ val1=9
++ val2=9
++ [[ 9 =~ [0-9]+ ]]
++ [[ 9 =~ [0-9]+ ]]
++ [[ 9 -lt 9 ]]
++ [[ 9 -gt 9 ]]
++ indx=1
++ for i in '$version1'
++ val1=3
++ val2=3
++ [[ 3 =~ [0-9]+ ]]
++ [[ 3 =~ [0-9]+ ]]
++ [[ 3 -lt 3 ]]
++ [[ 3 -gt 3 ]]
++ indx=2
++ for i in '$version1'
++ val1=5
++ val2=5
++ [[ 5 =~ [0-9]+ ]]
++ [[ 5 =~ [0-9]+ ]]
++ [[ 5 -lt 5 ]]
++ [[ 5 -gt 5 ]]
++ indx=3
++ for i in '$version1'
++ val1=I
++ val2=I
++ [[ I =~ [0-9]+ ]]
++ [[ 3 -eq 6 ]]
++ indx=4
++ for i in '$version1'
++ val1=43
++ val2=43
++ [[ 43 =~ [0-9]+ ]]
++ [[ 43 =~ [0-9]+ ]]
++ [[ 43 -lt 43 ]]
++ [[ 43 -gt 43 ]]
++ indx=5
++ for i in '$version1'
++ val1=5
++ val2=4
++ [[ 5 =~ [0-9]+ ]]
++ [[ 4 =~ [0-9]+ ]]
++ [[ 5 -lt 4 ]]
++ [[ 5 -gt 4 ]]
++ return 0
++ echo 'Is running 9.3(5)I43(5d)(LBMr2 or above). Will use 64 bit httpd for pam config.'
+Is running 9.3(5)I43(5d)(LBMr2 or above). Will use 64 bit httpd for pam config.
++ cp /ism/etc/pam.d/httpd64 /etc/pam.d/httpd
++ file /usr/sbin/sshd
++ grep 64-bit
++ RES=1
++ '[' 1 -eq 0 ']'
+2025-11-25T04:07:07.116Z	info	image/tlvVerify.go:275	Signer name: CN=CiscoSystems;OU=Intersight_Management_Package_NXOS;O=CiscoSystems
+2025-11-25T04:07:07.128Z	info	image/tlvVerify.go:290	signature tlv offset: 3046375
+2025-11-25T04:07:07.128Z	info	image/tlvVerify.go:304	calculated sha: 57d3da82b6521741559ba82c662271a2026ca5590be3077e425c05aeeb5fbd437309924667e55bf5bbae61e30849df1d81f7ac80972c01ee15f3dc1696f85354
+2025-11-25T04:07:07.128Z	info	image/tlvVerify.go:307	key type: 1
+2025-11-25T04:07:07.128Z	info	image/tlvVerify.go:334	image verification success
+2025-11-25T04:07:07.128Z	info	imgverify/imgverify.go:65	Image verification success!
+1+0 records in
+1+0 records out
+3046187 bytes (3.0 MB) copied, 0.00555545 s, 548 MB/s
++ ROOTFS=/isan/ismroot
++ /usr/bin/chsh -s /ism/etc/ism-admin-shell admin
++ find /isan/ismroot -type d -exec chmod 755 '{}' ';'
++ find /isan/ismroot/bin/ -type f -perm 700 -exec chmod 755 '{}' ';'
++ find /isan/ismroot/etc/ -type f -perm 700 -exec chmod 755 '{}' ';'
+Install and start ISM Packages
+Switch booting up. Will first install currently installed package to the new root.
+Error while determining the installed package version. Proceed.
+Package file: /bootflash/ismpkg-manager/stage/pkg-tmp/base-runtime-1.0.11-202411060721.bin being used
+('Using verifier', '/opt/tmpmgmtextractdir/isan/plugin_img/nxos_mgmt_pack_img_verify')
+stripping signature of image /bootflash/ismpkg-manager/stage/pkg-tmp/base-runtime-1.0.11-202411060721.tgz
+Tar file: /bootflash/ismpkg-manager/stage/pkg-tmp/base-runtime-1.0.11-202411060721.tgz deleted
+Found install script for package base-runtime. Executing.
+Package file: /bootflash/ismpkg-manager/stage/pkg-tmp/techsupport-1.0.11-202411060721.bin being used
+('Using verifier', '/opt/tmpmgmtextractdir/isan/plugin_img/nxos_mgmt_pack_img_verify')
+stripping signature of image /bootflash/ismpkg-manager/stage/pkg-tmp/techsupport-1.0.11-202411060721.tgz
+Tar file: /bootflash/ismpkg-manager/stage/pkg-tmp/techsupport-1.0.11-202411060721.tgz deleted
+Copying package contents to root - package techsupport
+Found post install script for package techsupport. Executing.
+Package file: /bootflash/ismpkg-manager/stage/pkg-tmp/audit-1.0.11-202411060718.bin being used
+('Using verifier', '/opt/tmpmgmtextractdir/isan/plugin_img/nxos_mgmt_pack_img_verify')
+stripping signature of image /bootflash/ismpkg-manager/stage/pkg-tmp/audit-1.0.11-202411060718.tgz
+Tar file: /bootflash/ismpkg-manager/stage/pkg-tmp/audit-1.0.11-202411060718.tgz deleted
+Copying package contents to root - package audit
+Package file: /bootflash/ismpkg-manager/stage/pkg-tmp/static-lib-1.0.11-202411060718.bin being used
+('Using verifier', '/opt/tmpmgmtextractdir/isan/plugin_img/nxos_mgmt_pack_img_verify')
+stripping signature of image /bootflash/ismpkg-manager/stage/pkg-tmp/static-lib-1.0.11-202411060718.tgz
+Tar file: /bootflash/ismpkg-manager/stage/pkg-tmp/static-lib-1.0.11-202411060718.tgz deleted
+Copying package contents to root - package static-lib
+Package file: /bootflash/ismpkg-manager/stage/pkg-tmp/core-1.0.11-202411060712.bin being used
+('Using verifier', '/opt/tmpmgmtextractdir/isan/plugin_img/nxos_mgmt_pack_img_verify')
+stripping signature of image /bootflash/ismpkg-manager/stage/pkg-tmp/core-1.0.11-202411060712.tgz
+Tar file: /bootflash/ismpkg-manager/stage/pkg-tmp/core-1.0.11-202411060712.tgz deleted
+Found pre install script for package core. Executing.
+Copying package contents to root - package core
+Found post install script for package core. Executing.
+Package file: /bootflash/ismpkg-manager/stage/pkg-tmp/bmc-dc-1.0.11-202411060721.bin being used
+('Using verifier', '/opt/tmpmgmtextractdir/isan/plugin_img/nxos_mgmt_pack_img_verify')
+stripping signature of image /bootflash/ismpkg-manager/stage/pkg-tmp/bmc-dc-1.0.11-202411060721.tgz
+Tar file: /bootflash/ismpkg-manager/stage/pkg-tmp/bmc-dc-1.0.11-202411060721.tgz deleted
+Copying package contents to root - package bmc-dc
+Found post install script for package bmc-dc. Executing.
+Package file: /bootflash/ismpkg-manager/stage/pkg-tmp/security-1.0.11-202411060714.bin being used
+('Using verifier', '/opt/tmpmgmtextractdir/isan/plugin_img/nxos_mgmt_pack_img_verify')
+stripping signature of image /bootflash/ismpkg-manager/stage/pkg-tmp/security-1.0.11-202411060714.tgz
+Tar file: /bootflash/ismpkg-manager/stage/pkg-tmp/security-1.0.11-202411060714.tgz deleted
+Copying package contents to root - package security
+Found post install script for package security. Executing.
+Package file: /bootflash/ismpkg-manager/stage/pkg-tmp/cli-1.0.11-202411060721.bin being used
+('Using verifier', '/opt/tmpmgmtextractdir/isan/plugin_img/nxos_mgmt_pack_img_verify')
+stripping signature of image /bootflash/ismpkg-manager/stage/pkg-tmp/cli-1.0.11-202411060721.tgz
+Tar file: /bootflash/ismpkg-manager/stage/pkg-tmp/cli-1.0.11-202411060721.tgz deleted
+Copying package contents to root - package cli
+Found post install script for package cli. Executing.
+Package file: /bootflash/ismpkg-manager/stage/pkg-tmp/webserver-1.0.11-202411060719.bin being used
+('Using verifier', '/opt/tmpmgmtextractdir/isan/plugin_i2025-11-25T04:07:07.374Z	info	image/tlvVerify.go:275	Signer name: CN=CiscoSystems;OU=Intersight_Management_Package_NXOS;O=CiscoSystems
+2025-11-25T04:07:07.400Z	info	image/tlvVerify.go:290	signature tlv offset: 6792022
+2025-11-25T04:07:07.400Z	info	image/tlvVerify.go:304	calculated sha: 2a5dd1c7a129bb4514886135a9496233c8ea71bfe18a7b3244668f278fb630144f3a81a4aeee3899ae87433efe9d359c329b07be3e16637810fedf8922f95f8a
+2025-11-25T04:07:07.400Z	info	image/tlvVerify.go:307	key type: 1
+2025-11-25T04:07:07.400Z	info	image/tlvVerify.go:334	image verification success
+2025-11-25T04:07:07.400Z	info	imgverify/imgverify.go:65	Image verification success!
+1+0 records in
+1+0 records out
+6791834 bytes (6.8 MB) copied, 0.01258 s, 540 MB/s
+2025-11-25T04:07:07.951Z	info	image/tlvVerify.go:275	Signer name: CN=CiscoSystems;OU=Intersight_Management_Package_NXOS;O=CiscoSystems
+2025-11-25T04:07:07.983Z	info	image/tlvVerify.go:290	signature tlv offset: 8555744
+2025-11-25T04:07:07.983Z	info	image/tlvVerify.go:304	calculated sha: 3d643e5670237b6f72377666e1d52e0cdcc74c611a66c0268f5276860fd7d7f2fd309d0f64dc93f848ceed2a5a2a8639f57490e1286bb891ee52d849a8237683
+2025-11-25T04:07:07.983Z	info	image/tlvVerify.go:307	key type: 1
+2025-11-25T04:07:07.983Z	info	image/tlvVerify.go:334	image verification success
+2025-11-25T04:07:07.983Z	info	imgverify/imgverify.go:65	Image verification success!
+1+0 records in
+1+0 records out
+8555556 bytes (8.6 MB) copied, 0.0159109 s, 538 MB/s
++ UI_ROOT=/ism/html
++ CONNECTOR_ROOT=/opt/ismconnector
++ rm -rf /ism/html/ui
++ mkdir -p /ism/html
++ mkdir -p /tmp/uiextract
++ tar xzf ./uipkg.tgz -C /tmp/uiextract
++ cp -rf /tmp/uiextract/package/assets /tmp/uiextract/package/build /tmp/uiextract/package/i18n /tmp/uiextract/package/images /tmp/uiextract/package/index.html /tmp/uiextract/package/libs /tmp/uiextract/package/model /tmp/uiextract/package/package.json /tmp/uiextract/package/report.json /tmp/uiextract/package/server.js /ism/html
++ rm -rf /tmp/uiextract
++ /bin/ln -sf /opt/ismconnector/connector/sw/ui /ism/html/uiconnector
+2025-11-25T04:07:08.362Z	info	image/tlvVerify.go:275	Signer name: CN=CiscoSystems;OU=Intersight_Management_Package_NXOS;O=CiscoSystems
+2025-11-25T04:07:08.363Z	info	image/tlvVerify.go:290	signature tlv offset: 13646
+2025-11-25T04:07:08.363Z	info	image/tlvVerify.go:304	calculated sha: fbb871b00f68ad00bc823363a1745afede5f0eff52c6719e7e068c8eabc48780588fdd3c910b2ff93d5594da28cef34e74aa995ff912a17d617a0f59844ed84f
+2025-11-25T04:07:08.363Z	info	image/tlvVerify.go:307	key type: 1
+2025-11-25T04:07:08.363Z	info	image/tlvVerify.go:334	image verification success
+2025-11-25T04:07:08.363Z	info	imgverify/imgverify.go:65	Image verification success!
+1+0 records in
+1+0 records out
+13458 bytes (13 kB) copied, 8.606e-05 s, 156 MB/s
++ ROOTFS=/isan/ismroot
++ mkdir -p /isan/ismroot/etc
++ '[' '!' -f /isan/ismroot/etc/pmon.conf ']'
+2025-11-25T04:07:08.385Z	info	image/tlvVerify.go:275	Signer name: CN=CiscoSystems;OU=Intersight_Management_Package_NXOS;O=CiscoSystems
+2025-11-25T04:07:08.395Z	info	image/tlvVerify.go:290	signature tlv offset: 2657351
+2025-11-25T04:07:08.395Z	info	image/tlvVerify.go:304	calculated sha: 2fbd120d05540489a3cbb06e759f24c49ea2b54fb61fd98b039e0fcbe3f29ce7412387a7216facd017695be5318e8bc500e952986b2e91cd111593d44fe5cf42
+2025-11-25T04:07:08.395Z	info	image/tlvVerify.go:307	key type: 1
+2025-11-25T04:07:08.396Z	info	image/tlvVerify.go:334	image verification success
+2025-11-25T04:07:08.396Z	info	imgverify/imgverify.go:65	Image verification success!
+1+0 records in
+1+0 records out
+2657163 bytes (2.7 MB) copied, 0.00490126 s, 542 MB/s
++ source /ism/etc/common_defs
+++ SWITCH_A_IP=127.12.0.1
+++ SWITCH_B_IP=127.12.0.2
+++ NETMASK=255.255.255.0
+++ INITIAL_ETH0_IP=192.168.0.1
+++ MGMT_IF_NAME=eth0
+++ VIRTUAL_IF_NAME=eth0:1
+++ FAB_SAM_CLUSTER_IF_NAME1=eth1
+++ FAB_SAM_CLUSTER_IF_NAME2=eth2
+++ BASH_TO_CGI=/tmp/bash_to_cgi
+++ ROOT_HOME=/root
+++ SAMDME_HOME=/var/home/samdme
+++ HOST_SSH=/opt/ssh_keys/host
+++ ROOT_SSH=/opt/ssh_keys/root
+++ SAMDME_SSH=/opt/ssh_keys/samdme
+++ SAM_CONFIG=/opt/db/sam.config
+++ SAM_CONFIG_TMP=/tmp/sam.config
+++ SSL_KEYFILE=/opt/certstore/default.key
+++ SSL_CERTFILE=/opt/certstore/default.crt
+++ SSL_KEYFILE_LINK=/isan/apache/conf/server.key
+++ SSL_CERTFILE_LINK=/isan/apache/conf/server.crt
+++ TMP_OPENSSL_CONF=/tmp/openssl.conf
+++ OPENSSLBIN=/usr/bin/openssl
+++ MY_FABRIC=myFabric
+++ SYSTEM_NAME=systemName
+++ SYSTEM_ID=systemID
+++ SWITCH_FAB=switchFabric
+++ SEC_FLAG=securityDisabled
+++ ADMIN_PASS=adminPasswd
+++ PASSWD_STRN_CHECK=enforceStrongPasswd
+++ OOB_IP_ADDR=oobIpAddr
+++ OOB_IP_NETMASK=oobIpNetmask
+++ OOB_IP_GATEWAY=oobIpGateway
+++ OOB_IPV6_ADDR=oobIPv6Addr
+++ OOB_IPV6_PREFIX=oobIPv6Prefix
+++ OOB_IPV6_GATEWAY=oobIPv6Gateway
+++ OOB_IPV6_FLAG=oobIPv6Flag
+++ VIRTUAL_IP_ADDR=virtualIpAddr
+++ VIRTUAL_IPV6_ADDR=virtualIPv6Addr
+++ DIRTY_RATIO=10
+++ VIRTUAL_IP_NETMASK=virtualIpNetmask
+++ DIRTY_RATIO=10
+++ ADMIN_PASSWD=adminPasswd
+++ CLUSTER_STATE=clusterState
+++ RESTORE_MODE=restoreMode
+++ DOMAIN_NAME=domainName
+++ DNS_SERVER=dnsServer
+++ IFCONFIG=/sbin/ifconfig
+++ IFENSLAVE=/isan/bin/ifenslave
+++ SETUP_SSLKEY_SCRIPT=/isan/bin/setup_ssl_keys.sh
+++ VSHBIN=/isan/bin/vsh
+++ UUIDGEN=/usr/bin/uuidgen
+++ SAM_INSTALL_STATUS_FILE=/tmp/sam_install_status
+++ INSTALL_STATUS=installStatus
+++ INSTALL_SUCCESS=SUCCESS
+++ INSTALL_FAILED=FAILED
+++ INSTALL_PENDING=PENDING
+++ INSTALL_IN_PROGRESS=IN_PROGRESS
+++ SAM_INSTALL_LOCK_FILE=/tmp/install_lock_file
+++ SAM_GUI_INSTALL_LOCK_FILE=/tmp/gui_selected
+++ UPDATE_PROGRESS_FILE=/opt/sam_update_status
+++ UPDATE_IN_PROGRESS_FILE=/opt/sam_upgrade_in_progress
+++ SAM_DB_CONVERSION_UTILITY=/isan/bin/sam_db_converter
+++ SAM_BOOT_IMAGE=/bootflash/nuova-sim-mgmt-nsg.0.1.0.001.bin
+++ SP_UPDATE_PROGRESS_FILE=/opt/sp_update_status
+++ SP_UPDATE_IN_PROGRESS_FILE=/opt/sp_upgrade_in_progress
+++ SAM_SP_BOOT_IMAGE=/bootflash/nuova-sim-mgmt-sp-nsg.0.1.0.001.bin
+++ SAM_SP_INSTALL_LOCK_FILE=/tmp/install_lock_file
+++ PASADENA_SERVER=registryIp
+++ PASADENA_SERVER_NAME=registryName
+++ PASADENA_SECRET=sharedSecret
+++ CIMC_ROUTE_TABLE_ID=7
+++ PLAT_TYPE=platformType
+++ MODEL_NO=modelNo
+++ CONNECTOR_INSTALL_DIR=/opt/connector
+++ CONNECTOR_STARTUP_LOG=/tmp/connector_startup.log
+++ ISM_STARTUP_FLAG=/tmp/is_ism_startup
+++ ACTIVE_FI_IMAGE_SYMLINK=/bootflash/.active_fi_version
+++ UPGRADING_FI_IMAGE_SYMLINK=/bootflash/.upgrading_fi_version
+++ LAST_GOOD_FI_IMAGE_SYMLINK=/bootflash/.last_good_fi_version
+++ '[' -f /etc/ucsm-container ']'
+++ UCS_SH_CMD_UCSM_CONTAINER='/unshare -m  /ucs//ucscmd_env.sh'
+++ UCS_SH_CMD_UCSM_UNCONTAINER='/unshare -m /ucsrmnt_env.sh'
+++ UCSM_CONTAINER='/unshare -m  /ucs//ucscmd_env.sh'
+++ UCSM_UNCONTAINER='/unshare -m /ucsrmnt_env.sh'
+++ ps -ef
+++ grep '/ism/bin/pmon -i'
+++ grep -v grep
+++ grep ism
+++ awk '{print $2}'
++ PMON_ID=
++ '[' '!' -f /tmp/is_ism_startup ']'
++ exit 0
++ source /ism/etc/common_defs
+++ SWITCH_A_IP=127.12.0.1
+++ SWITCH_B_IP=127.12.0.2
+++ NETMASK=255.255.255.0
+++ INITIAL_ETH0_IP=192.168.0.1
+++ MGMT_IF_NAME=eth0
+++ VIRTUAL_IF_NAME=eth0:1
+++ FAB_SAM_CLUSTER_IF_NAME1=eth1
+++ FAB_SAM_CLUSTER_IF_NAME2=eth2
+++ BASH_TO_CGI=/tmp/bash_to_cgi
+++ ROOT_HOME=/root
+++ SAMDME_HOME=/var/home/samdme
+++ HOST_SSH=/opt/ssh_keys/host
+++ ROOT_SSH=/opt/ssh_keys/root
+++ SAMDME_SSH=/opt/ssh_keys/samdme
+++ SAM_CONFIG=/opt/db/sam.config
+++ SAM_CONFIG_TMP=/tmp/sam.config
+++ SSL_KEYFILE=/opt/certstore/default.key
+++ SSL_CERTFILE=/opt/certstore/default.crt
+++ SSL_KEYFILE_LINK=/isan/apache/conf/server.key
+++ SSL_CERTFILE_LINK=/isan/apache/conf/server.crt
+++ TMP_OPENSSL_CONF=/tmp/openssl.conf
+++ OPENSSLBIN=/usr/bin/openssl
+++ MY_FABRIC=myFabric
+++ SYSTEM_NAME=systemName
+++ SYSTEM_ID=systemID
+++ SWITCH_FAB=switchFabric
+++ SEC_FLAG=securityDisabled
+++ ADMIN_PASS=adminPasswd
+++ PASSWD_STRN_CHECK=enforceStrongPasswd
+++ OOB_IP_ADDR=oobIpAddr
+++ OOB_IP_NETMASK=oobIpNetmask
+++ OOB_IP_GATEWAY=oobIpGateway
+++ OOB_IPV6_ADDR=oobIPv6Addr
+++ OOB_IPV6_PREFIX=oobIPv6Prefix
+++ OOB_IPV6_GATEWAY=oobIPv6Gateway
+++ OOB_IPV6_FLAG=oobIPv6Flag
+++ VIRTUAL_IP_ADDR=virtualIpAddr
+++ VIRTUAL_IPV6_ADDR=virtualIPv6Addr
+++ DIRTY_RATIO=10
+++ VIRTUAL_IP_NETMASK=virtualIpNetmask
+++ DIRTY_RATIO=10
+++ ADMIN_PASSWD=adminPasswd
+++ CLUSTER_STATE=clusterState
+++ RESTORE_MODE=restoreMode
+++ DOMAIN_NAME=domainName
+++ DNS_SERVER=dnsServer
+++ IFCONFIG=/sbin/ifconfig
+++ IFENSLAVE=/isan/bin/ifenslave
+++ SETUP_SSLKEY_SCRIPT=/isan/bin/setup_ssl_keys.sh
+++ VSHBIN=/isan/bin/vsh
+++ UUIDGEN=/usr/bin/uuidgen
+++ SAM_INSTALL_STATUS_FILE=/tmp/sam_install_status
+++ INSTALL_STATUS=installStatus
+++ INSTALL_SUCCESS=SUCCESS
+++ INSTALL_FAILED=FAILED
+++ INSTALL_PENDING=PENDING
+++ INSTALL_IN_PROGRESS=IN_PROGRESS
+++ SAM_INSTALL_LOCK_FILE=/tmp/install_lock_file
+++ SAM_GUI_INSTALL_LOCK_FILE=/tmp/gui_selected
+++ UPDATE_PROGRESS_FILE=/opt/sam_update_status
+++ UPDATE_IN_PROGRESS_FILE=/opt/sam_upgrade_in_progress
+++ SAM_DB_CONVERSION_UTILITY=/isan/bin/sam_db_converter
+++ SAM_BOOT_IMAGE=/bootflash/nuova-sim-mgmt-nsg.0.1.0.001.bin
+++ SP_UPDATE_PROGRESS_FILE=/opt/sp_update_status
+++ SP_UPDATE_IN_PROGRESS_FILE=/opt/sp_upgrade_in_progress
+++ SAM_SP_BOOT_IMAGE=/bootflash/nuova-sim-mgmt-sp-nsg.0.1.0.001.bin
+++ SAM_SP_INSTALL_LOCK_FILE=/tmp/install_lock_file
+++ PASADENA_SERVER=registryIp
+++ PASADENA_SERVER_NAME=registryName
+++ PASADENA_SECRET=sharedSecret
+++ CIMC_ROUTE_TABLE_ID=7
+++ PLAT_TYPE=platformType
+++ MODEL_NO=modelNo
+++ CONNECTOR_INSTALL_DIR=/opt/connector
+++ CONNECTOR_STARTUP_LOG=/tmp/connector_startup.log
+++ ISM_STARTUP_FLAG=/tmp/is_ism_startup
+++ ACTIVE_FI_IMAGE_SYMLINK=/bootflash/.active_fi_version
+++ UPGRADING_FI_IMAGE_SYMLINK=/bootflash/.upgrading_fi_version
+++ LAST_GOOD_FI_IMAGE_SYMLINK=/bootflash/.last_good_fi_version
+++ '[' -f /etc/ucsm-container ']'
+++ UCS_SH_CMD_UCSM_CONTAINER='/unshare -m  /ucs//ucscmd_env.sh'
+++ UCS_SH_CMD_UCSM_UNCONTAINER='/unshare -m /ucsrmnt_env.sh'
+++ UCSM_CONTAINER='/unshare -m  /ucs//ucscmd_env.sh'
+++ UCSM_UNCONTAINER='/unshare -m /ucsrmnt_env.sh'
+++ ps -ef
+++ grep '/ism/bin/pmon -i'
+++ grep ism
+++ grep -v grep
+++ awk '{print $2}'
++ PMON_ID=
++ '[' '!' -f /tmp/is_ism_startup ']'
++ exit 0
+2025-11-25T04:07:08.591Z	info	image/tlvVerify.go:275	Signer name: CN=CiscoSystems;OU=Intersight_Management_Package_NXOS;O=CiscoSystems
+2025-11-25T04:07:08.591Z	info	image/tlvVerify.go:290	signature tlv offset: 1176
+2025-11-25T04:07:08.591Z	info	image/tlvVerify.go:304	calculated sha: b3fbfb9114887fa6e538c5b1af9949ec4437088d4b36638fd325b8ed26b4d225da744c3d99f78cf1189354cd32e5f181dd735bdc4ed964150b82f96738415854
+2025-11-25T04:07:08.591Z	info	image/tlvVerify.go:307	key type: 1
+2025-11-25T04:07:08.591Z	info	image/tlvVerify.go:334	image verification success
+2025-11-25T04:07:08.591Z	info	imgverify/imgverify.go:65	Image verification success!
+1+0 records in
+1+0 records out
+988 bytes (988 B) copied, 5.2998e-05 s, 18.6 MB/s
++ source /ism/etc/common_defs
+++ SWITCH_A_IP=127.12.0.1
+++ SWITCH_B_IP=127.12.0.2
+++ NETMASK=255.255.255.0
+++ INITIAL_ETH0_IP=192.168.0.1
+++ MGMT_IF_NAME=eth0
+++ VIRTUAL_IF_NAME=eth0:1
+++ FAB_SAM_CLUSTER_IF_NAME1=eth1
+++ FAB_SAM_CLUSTER_IF_NAME2=eth2
+++ BASH_TO_CGI=/tmp/bash_to_cgi
+++ ROOT_HOME=/root
+++ SAMDME_HOME=/var/home/samdme
+++ HOST_SSH=/opt/ssh_keys/host
+++ ROOT_SSH=/opt/ssh_keys/root
+++ SAMDME_SSH=/opt/ssh_keys/samdme
+++ SAM_CONFIG=/opt/db/sam.config
+++ SAM_CONFIG_TMP=/tmp/sam.config
+++ SSL_KEYFILE=/opt/certstore/default.key
+++ SSL_CERTFILE=/opt/certstore/default.crt
+++ SSL_KEYFILE_LINK=/isan/apache/conf/server.key
+++ SSL_CERTFILE_LINK=/isan/apache/conf/server.crt
+++ TMP_OPENSSL_CONF=/tmp/openssl.conf
+++ OPENSSLBIN=/usr/bin/openssl
+++ MY_FABRIC=myFabric
+++ SYSTEM_NAME=systemName
+++ SYSTEM_ID=systemID
+++ SWITCH_FAB=switchFabric
+++ SEC_FLAG=securityDisabled
+++ ADMIN_PASS=adminPasswd
+++ PASSWD_STRN_CHECK=enforceStrongPasswd
+++ OOB_IP_ADDR=oobIpAddr
+++ OOB_IP_NETMASK=oobIpNetmask
+++ OOB_IP_GATEWAY=oobIpGateway
+++ OOB_IPV6_ADDR=oobIPv6Addr
+++ OOB_IPV6_PREFIX=oobIPv6Prefix
+++ OOB_IPV6_GATEWAY=oobIPv6Gateway
+++ OOB_IPV6_FLAG=oobIPv6Flag
+++ VIRTUAL_IP_ADDR=virtualIpAddr
+++ VIRTUAL_IPV6_ADDR=virtualIPv6Addr
+++ DIRTY_RATIO=10
+++ VIRTUAL_IP_NETMASK=virtualIpNetmask
+++ DIRTY_RATIO=10
+++ ADMIN_PASSWD=adminPasswd
+++ CLUSTER_STATE=clusterState
+++ RESTORE_MODE=restoreMode
+++ DOMAIN_NAME=domainName
+++ DNS_SERVER=dnsServer
+++ IFCONFIG=/sbin/ifconfig
+++ IFENSLAVE=/isan/bin/ifenslave
+++ SETUP_SSLKEY_SCRIPT=/isan/bin/setup_ssl_keys.sh
+++ VSHBIN=/isan/bin/vsh
+++ UUIDGEN=/usr/bin/uuidgen
+++ SAM_INSTALL_STATUS_FILE=/tmp/sam_install_status
+++ INSTALL_STATUS=installStatus
+++ INSTALL_SUCCESS=SUCCESS
+++ INSTALL_FAILED=FAILED
+++ INSTALL_PENDING=PENDING
+++ INSTALL_IN_PROGRESS=IN_PROGRESS
+++ SAM_INSTALL_LOCK_FILE=/tmp/install_lock_file
+++ SAM_GUI_INSTALL_LOCK_FILE=/tmp/gui_selected
+++ UPDATE_PROGRESS_FILE=/opt/sam_update_status
+++ UPDATE_IN_PROGRESS_FILE=/opt/sam_upgrade_in_progress
+++ SAM_DB_CONVERSION_UTILITY=/isan/bin/sam_db_converter
+++ SAM_BOOT_IMAGE=/bootflash/nuova-sim-mgmt-nsg.0.1.0.001.bin
+++ SP_UPDATE_PROGRESS_FILE=/opt/sp_update_status
+++ SP_UPDATE_IN_PROGRESS_FILE=/opt/sp_upgrade_in_progress
+++ SAM_SP_BOOT_IMAGE=/bootflash/nuova-sim-mgmt-sp-nsg.0.1.0.001.bin
+++ SAM_SP_INSTALL_LOCK_FILE=/tmp/install_lock_file
+++ PASADENA_SERVER=registryIp
+++ PASADENA_SERVER_NAME=registryName
+++ PASADENA_SECRET=sharedSecret
+++ CIMC_ROUTE_TABLE_ID=7
+++ PLAT_TYPE=platformType
+++ MODEL_NO=modelNo
+++ CONNECTOR_INSTALL_DIR=/opt/connector
+++ CONNECTOR_STARTUP_LOG=/tmp/connector_startup.log
+++ ISM_STARTUP_FLAG=/tmp/is_ism_startup
+++ ACTIVE_FI_IMAGE_SYMLINK=/bootflash/.active_fi_version
+++ UPGRADING_FI_IMAGE_SYMLINK=/bootflash/.upgrading_fi_version
+++ LAST_GOOD_FI_IMAGE_SYMLINK=/bootflash/.last_good_fi_version
+++ '[' -f /etc/ucsm-container ']'
+++ UCS_SH_CMD_UCSM_CONTAINER='/unshare -m  /ucs//ucscmd_env.sh'
+++ UCS_SH_CMD_UCSM_UNCONTAINER='/unshare -m /ucsrmnt_env.sh'
+++ UCSM_CONTAINER='/unshare -m  /ucs//ucscmd_env.sh'
+++ UCSM_UNCONTAINER='/unshare -m /ucsrmnt_env.sh'
+++ pgrep -f /ism/bin/pmon
++ PMON_ID=
++ '[' '!' -f /tmp/is_ism_startup ']'
++ exit 0
++ source /ism/etc/common_defs
+++ SWITCH_A_IP=127.12.0.1
+++ SWITCH_B_IP=127.12.0.2
+++ NETMASK=255.255.255.0
+++ INITIAL_ETH0_IP=192.168.0.1
+++ MGMT_IF_NAME=eth0
+++ VIRTUAL_IF_NAME=eth0:1
+++ FAB_SAM_CLUSTER_IF_NAME1=eth1
+++ FAB_SAM_CLUSTER_IF_NAME2=eth2
+++ BASH_TO_CGI=/tmp/bash_to_cgi
+++ ROOT_HOME=/root
+++ SAMDME_HOME=/var/home/samdme
+++ HOST_SSH=/opt/ssh_keys/host
+++ ROOT_SSH=/opt/ssh_keys/root
+++ SAMDME_SSH=/opt/ssh_keys/samdme
+++ SAM_CONFIG=/opt/db/sam.config
+++ SAM_CONFIG_TMP=/tmp/sam.config
+++ SSL_KEYFILE=/opt/certstore/default.key
+++ SSL_CERTFILE=/opt/certstore/default.crt
+++ SSL_KEYFILE_LINK=/isan/apache/conf/server.key
+++ SSL_CERTFILE_LINK=/isan/apache/conf/server.crt
+++ TMP_OPENSSL_CONF=/tmp/openssl.conf
+++ OPENSSLBIN=/usr/bin/openssl
+++ MY_FABRIC=myFabric
+++ SYSTEM_NAME=systemName
+++ SYSTEM_ID=systemID
+++ SWITCH_FAB=switchFabric
+++ SEC_FLAG=securityDisabled
+++ ADMIN_PASS=adminPasswd
+++ PASSWD_STRN_CHECK=enforceStrongPasswd
+++ OOB_IP_ADDR=oobIpAddr
+++ OOB_IP_NETMASK=oobIpNetmask
+++ OOB_IP_GATEWAY=oobIpGateway
+++ OOB_IPV6_ADDR=oobIPv6Addr
+++ OOB_IPV6_PREFIX=oobIPv6Prefix
+++ OOB_IPV6_GATEWAY=oobIPv6Gateway
+++ OOB_IPV6_FLAG=oobIPv6Flag
+++ VIRTUAL_IP_ADDR=virtualIpAddr
+++ VIRTUAL_IPV6_ADDR=virtualIPv6Addr
+++ DIRTY_RATIO=10
+++ VIRTUAL_IP_NETMASK=virtualIpNetmask
+++ DIRTY_RATIO=10
+++ ADMIN_PASSWD=adminPasswd
+++ CLUSTER_STATE=clusterState
+++ RESTORE_MODE=restoreMode
+++ DOMAIN_NAME=domainName
+++ DNS_SERVER=dnsServer
+++ IFCONFIG=/sbin/ifconfig
+++ IFENSLAVE=/isan/bin/ifenslave
+++ SETUP_SSLKEY_SCRIPT=/isan/bin/setup_ssl_keys.sh
+++ VSHBIN=/isan/bin/vsh
+++ UUIDGEN=/usr/bin/uuidgen
+++ SAM_INSTALL_STATUS_FILE=/tmp/sam_install_status
+++ INSTALL_STATUS=installStatus
+++ INSTALL_SUCCESS=SUCCESS
+++ INSTALL_FAILED=FAILED
+++ INSTALL_PENDING=PENDING
+++ INSTALL_IN_PROGRESS=IN_PROGRESS
+++ SAM_INSTALL_LOCK_FILE=/tmp/install_lock_file
+++ SAM_GUI_INSTALL_LOCK_FILE=/tmp/gui_selected
+++ UPDATE_PROGRESS_FILE=/opt/sam_update_status
+++ UPDATE_IN_PROGRESS_FILE=/opt/sam_upgrade_in_progress
+++ SAM_DB_CONVERSION_UTILITY=/isan/bin/sam_db_converter
+++ SAM_BOOT_IMAGE=/bootflash/nuova-sim-mgmt-nsg.0.1.0.001.bin
+++ SP_UPDATE_PROGRESS_FILE=/opt/sp_update_status
+++ SP_UPDATE_IN_PROGRESS_FILE=/opt/sp_upgrade_in_progress
+++ SAM_SP_BOOT_IMAGE=/bootflash/nuova-sim-mgmt-sp-nsg.0.1.0.001.bin
+++ SAM_SP_INSTALL_LOCK_FILE=/tmp/install_lock_file
+++ PASADENA_SERVER=registryIp
+++ PASADENA_SERVER_NAME=registryName
+++ PASADENA_SECRET=sharedSecret
+++ CIMC_ROUTE_TABLE_ID=7
+++ PLAT_TYPE=platformType
+++ MODEL_NO=modelNo
+++ CONNECTOR_INSTALL_DIR=/opt/connector
+++ CONNECTOR_STARTUP_LOG=/tmp/connector_startup.log
+++ ISM_STARTUP_FLAG=/tmp/is_ism_startup
+++ ACTIVE_FI_IMAGE_SYMLINK=/bootflash/.active_fi_version
+++ UPGRADING_FI_IMAGE_SYMLINK=/bootflash/.upgrading_fi_version
+++ LAST_GOOD_FI_IMAGE_SYMLINK=/bootflash/.last_good_fi_version
+++ '[' -f /etc/ucsm-container ']'
+++ UCS_SH_CMD_UCSM_CONTAINER='/unshare -m  /ucs//ucscmd_env.sh'
+++ UCS_SH_CMD_UCSM_UNCONTAINER='/unshare -m /ucsrmnt_env.sh'
+++ UCSM_CONTAINER='/unshare -m  /ucs//ucscmd_env.sh'
+++ UCSM_UNCONTAINER='/unshare -m /ucsrmnt_env.sh'
+++ pgrep -f /ism/bin/pmon
++ PMON_ID=
++ '[' '!' -f /tmp/is_ism_startup ']'
++ exit 0
+2025-11-25T04:07:08.654Z	info	image/tlvVerify.go:275	Signer name: CN=CiscoSystems;OU=Intersight_Management_Package_NXOS;O=CiscoSystems
+2025-11-25T04:07:08.669Z	info	image/tlvVerify.go:290	signature tlv offset: 3834415
+2025-11-25T04:07:08.669Z	info	image/tlvVerify.go:304	calculated sha: e91df7a1fa4a5e0de79f8b948f90b87adda547d6bf7cfd0208f999e7f3aa8105b24b9d3537833bc3e0340d826aaa77d980258ac211849b4aabd2273b48d16090
+2025-11-25T04:07:08.669Z	info	image/tlvVerify.go:307	key type: 1
+2025-11-25T04:07:08.669Z	info	image/tlvVerify.go:334	image verification success
+2025-11-25T04:07:08.669Z	info	imgverify/imgverify.go:65	Image verification success!
+1+0 records in
+1+0 records out
+3834227 bytes (3.8 MB) copied, 0.00716322 s, 535 MB/s
++ source /ism/etc/common_defs
+++ SWITCH_A_IP=127.12.0.1
+++ SWITCH_B_IP=127.12.0.2
+++ NETMASK=255.255.255.0
+++ INITIAL_ETH0_IP=192.168.0.1
+++ MGMT_IF_NAME=eth0
+++ VIRTUAL_IF_NAME=eth0:1
+++ FAB_SAM_CLUSTER_IF_NAME1=eth1
+++ FAB_SAM_CLUSTER_IF_NAME2=eth2
+++ BASH_TO_CGI=/tmp/bash_to_cgi
+++ ROOT_HOME=/root
+++ SAMDME_HOME=/var/home/samdme
+++ HOST_SSH=/opt/ssh_keys/host
+++ ROOT_SSH=/opt/ssh_keys/root
+++ SAMDME_SSH=/opt/ssh_keys/samdme
+++ SAM_CONFIG=/opt/db/sam.config
+++ SAM_CONFIG_TMP=/tmp/sam.config
+++ SSL_KEYFILE=/opt/certstore/default.key
+++ SSL_CERTFILE=/opt/certstore/default.crt
+++ SSL_KEYFILE_LINK=/isan/apache/conf/server.key
+++ SSL_CERTFILE_LINK=/isan/apache/conf/server.crt
+++ TMP_OPENSSL_CONF=/tmp/openssl.conf
+++ OPENSSLBIN=/usr/bin/openssl
+++ MY_FABRIC=myFabric
+++ SYSTEM_NAME=systemName
+++ SYSTEM_ID=systemID
+++ SWITCH_FAB=switchFabric
+++ SEC_FLAG=securityDisabled
+++ ADMIN_PASS=adminPasswd
+++ PASSWD_STRN_CHECK=enforceStrongPasswd
+++ OOB_IP_ADDR=oobIpAddr
+++ OOB_IP_NETMASK=oobIpNetmask
+++ OOB_IP_GATEWAY=oobIpGateway
+++ OOB_IPV6_ADDR=oobIPv6Addr
+++ OOB_IPV6_PREFIX=oobIPv6Prefix
+++ OOB_IPV6_GATEWAY=oobIPv6Gateway
+++ OOB_IPV6_FLAG=oobIPv6Flag
+++ VIRTUAL_IP_ADDR=virtualIpAddr
+++ VIRTUAL_IPV6_ADDR=virtualIPv6Addr
+++ DIRTY_RATIO=10
+++ VIRTUAL_IP_NETMASK=virtualIpNetmask
+++ DIRTY_RATIO=10
+++ ADMIN_PASSWD=adminPasswd
+++ CLUSTER_STATE=clusterState
+++ RESTORE_MODE=restoreMode
+++ DOMAIN_NAME=domainName
+++ DNS_SERVER=dnsServer
+++ IFCONFIG=/sbin/ifconfig
+++ IFENSLAVE=/isan/bin/ifenslave
+++ SETUP_SSLKEY_SCRIPT=/isan/bin/setup_ssl_keys.sh
+++ VSHBIN=/isan/bin/vsh
+++ UUIDGEN=/usr/bin/uuidgen
+++ SAM_INSTALL_STATUS_FILE=/tmp/sam_install_status
+++ INSTALL_STATUS=installStatus
+++ INSTALL_SUCCESS=SUCCESS
+++ INSTALL_FAILED=FAILED
+++ INSTALL_PENDING=PENDING
+++ INSTALL_IN_PROGRESS=IN_PROGRESS
+++ SAM_INSTALL_LOCK_FILE=/tmp/install_lock_file
+++ SAM_GUI_INSTALL_LOCK_FILE=/tmp/gui_selected
+++ UPDATE_PROGRESS_FILE=/opt/sam_update_status
+++ UPDATE_IN_PROGRESS_FILE=/opt/sam_upgrade_in_progress
+++ SAM_DB_CONVERSION_UTILITY=/isan/bin/sam_db_converter
+++ SAM_BOOT_IMAGE=/bootflash/nuova-sim-mgmt-nsg.0.1.0.001.bin
+++ SP_UPDATE_PROGRESS_FILE=/opt/sp_update_status
+++ SP_UPDATE_IN_PROGRESS_FILE=/opt/sp_upgrade_in_progress
+++ SAM_SP_BOOT_IMAGE=/bootflash/nuova-sim-mgmt-sp-nsg.0.1.0.001.bin
+++ SAM_SP_INSTALL_LOCK_FILE=/tmp/install_lock_file
+++ PASADENA_SERVER=registryIp
+++ PASADENA_SERVER_NAME=registryName
+++ PASADENA_SECRET=sharedSecret
+++ CIMC_ROUTE_TABLE_ID=7
+++ PLAT_TYPE=platformType
+++ MODEL_NO=modelNo
+++ CONNECTOR_INSTALL_DIR=/opt/connector
+++ CONNECTOR_STARTUP_LOG=/tmp/connector_startup.log
+++ ISM_STARTUP_FLAG=/tmp/is_ism_startup
+++ ACTIVE_FI_IMAGE_SYMLINK=/bootflash/.active_fi_version
+++ UPGRADING_FI_IMAGE_SYMLINK=/bootflash/.upgrading_fi_version
+++ LAST_GOOD_FI_IMAGE_SYMLINK=/bootflash/.last_good_fi_version
+++ '[' -f /etc/ucsm-container ']'
+++ UCS_SH_CMD_UCSM_CONTAINER='/unshare -m  /ucs//ucscmd_env.sh'
+++ UCS_SH_CMD_UCSM_UNCONTAINER='/unshare -m /ucsrmnt_env.sh'
+++ UCSM_CONTAINER='/unshare -m  /ucs//ucscmd_env.sh'
+++ UCSM_UNCONTAINER='/unshare -m /ucsrmnt_env.sh'
+++ ps -ef
+++ grep '/ism/bin/pmon -i'
+++ grep -v grep
+++ grep ism
+++ awk '{print $2}'
++ PMON_ID=
++ '[' '!' -f /tmp/is_ism_startup ']'
++ exit 0
++ source /ism/etc/common_defs
+++ SWITCH_A_IP=127.12.0.1
+++ SWITCH_B_IP=127.12.0.2
+++ NETMASK=255.255.255.0
+++ INITIAL_ETH0_IP=192.168.0.1
+++ MGMT_IF_NAME=eth0
+++ VIRTUAL_IF_NAME=eth0:1
+++ FAB_SAM_CLUSTER_IF_NAME1=eth1
+++ FAB_SAM_CLUSTER_IF_NAME2=eth2
+++ BASH_TO_CGI=/tmp/bash_to_cgi
+++ ROOT_HOME=/root
+++ SAMDME_HOME=/var/home/samdme
+++ HOST_SSH=/opt/ssh_keys/host
+++ ROOT_SSH=/opt/ssh_keys/root
+++ SAMDME_SSH=/opt/ssh_keys/samdme
+++ SAM_CONFIG=/opt/db/sam.config
+++ SAM_CONFIG_TMP=/tmp/sam.config
+++ SSL_KEYFILE=/opt/certstore/default.key
+++ SSL_CERTFILE=/opt/certstore/default.crt
+++ SSL_KEYFILE_LINK=/isan/apache/conf/server.key
+++ SSL_CERTFILE_LINK=/isan/apache/conf/server.crt
+++ TMP_OPENSSL_CONF=/tmp/openssl.conf
+++ OPENSSLBIN=/usr/bin/openssl
+++ MY_FABRIC=myFabric
+++ SYSTEM_NAME=systemName
+++ SYSTEM_ID=systemID
+++ SWITCH_FAB=switchFabric
+++ SEC_FLAG=securityDisabled
+++ ADMIN_PASS=adminPasswd
+++ PASSWD_STRN_CHECK=enforceStrongPasswd
+++ OOB_IP_ADDR=oobIpAddr
+++ OOB_IP_NETMASK=oobIpNetmask
+++ OOB_IP_GATEWAY=oobIpGateway
+++ OOB_IPV6_ADDR=oobIPv6Addr
+++ OOB_IPV6_PREFIX=oobIPv6Prefix
+++ OOB_IPV6_GATEWAY=oobIPv6Gateway
+++ OOB_IPV6_FLAG=oobIPv6Flag
+++ VIRTUAL_IP_ADDR=virtualIpAddr
+++ VIRTUAL_IPV6_ADDR=virtualIPv6Addr
+++ DIRTY_RATIO=10
+++ VIRTUAL_IP_NETMASK=virtualIpNetmask
+++ DIRTY_RATIO=10
+++ ADMIN_PASSWD=adminPasswd
+++ CLUSTER_STATE=clusterState
+++ RESTORE_MODE=restoreMode
+++ DOMAIN_NAME=domainName
+++ DNS_SERVER=dnsServer
+++ IFCONFIG=/sbin/ifconfig
+++ IFENSLAVE=/isan/bin/ifenslave
+++ SETUP_SSLKEY_SCRIPT=/isan/bin/setup_ssl_keys.sh
+++ VSHBIN=/isan/bin/vsh
+++ UUIDGEN=/usr/bin/uuidgen
+++ SAM_INSTALL_STATUS_FILE=/tmp/sam_install_status
+++ INSTALL_STATUS=installStatus
+++ INSTALL_SUCCESS=SUCCESS
+++ INSTALL_FAILED=FAILED
+++ INSTALL_PENDING=PENDING
+++ INSTALL_IN_PROGRESS=IN_PROGRESS
+++ SAM_INSTALL_LOCK_FILE=/tmp/install_lock_file
+++ SAM_GUI_INSTALL_LOCK_FILE=/tmp/gui_selected
+++ UPDATE_PROGRESS_FILE=/opt/sam_update_status
+++ UPDATE_IN_PROGRESS_FILE=/opt/sam_upgrade_in_progress
+++ SAM_DB_CONVERSION_UTILITY=/isan/bin/sam_db_converter
+++ SAM_BOOT_IMAGE=/bootflash/nuova-sim-mgmt-nsg.0.1.0.001.bin
+++ SP_UPDATE_PROGRESS_FILE=/opt/sp_update_status
+++ SP_UPDATE_IN_PROGRESS_FILE=/opt/sp_upgrade_in_progress
+++ SAM_SP_BOOT_IMAGE=/bootflash/nuova-sim-mgmt-sp-nsg.0.1.0.001.bin
+++ SAM_SP_INSTALL_LOCK_FILE=/tmp/install_lock_file
+++ PASADENA_SERVER=registryIp
+++ PASADENA_SERVER_NAME=registryName
+++ PASADENA_SECRET=sharedSecret
+++ CIMC_ROUTE_TABLE_ID=7
+++ PLAT_TYPE=platformType
+++ MODEL_NO=modelNo
+++ CONNECTOR_INSTALL_DIR=/opt/connector
+++ CONNECTOR_STARTUP_LOG=/tmp/connector_startup.log
+++ ISM_STARTUP_FLAG=/tmp/is_ism_startup
+++ ACTIVE_FI_IMAGE_SYMLINK=/bootflash/.active_fi_version
+++ UPGRADING_FI_IMAGE_SYMLINK=/bootflash/.upgrading_fi_version
+++ LAST_GOOD_FI_IMAGE_SYMLINK=/bootflash/.last_good_fi_version
+++ '[' -f /etc/ucsm-container ']'
+++ UCS_SH_CMD_UCSM_CONTAINER='/unshare -m  /ucs//ucscmd_env.sh'
+++ UCS_SH_CMD_UCSM_UNCONTAINER='/unshare -m /ucsrmnt_env.sh'
+++ UCSM_CONTAINER='/unshare -m  /ucs//ucscmd_env.sh'
+++ UCSM_UNCONTAINER='/unshare -m /ucsrmnt_env.sh'
+++ ps -ef
+++ grep '/ism/bin/pmon -i'
+++ grep -v grep
+++ grep ism
+++ awk '{print $2}'
++ PMON_ID=
++ '[' '!' -f /tmp/is_ism_startup ']'
++ exit 0
+2025-11-25T04:07:09.092Z	info	image/tlvVerify.go:275	Signer name: CN=CiscoSystems;OU=Intersight_Management_Package_NXOS;O=CiscoSystems
+2025-11-25T04:07:09.100Z	info	image/tlvVerify.go:290	signature tlv offset: 1932013
+2025-11-25T04:07:09.100Z	info	image/tlvVerify.go:304	calculated sha: 327c168fc46e07d3ef0559101ac4620366f718cfb8d1a733b0e5baa8d998d2cba97a7d9e738f0104dc25bd31115e4a3b2f6e28bb8c3ede157ce4924d77593c8f
+2025-11-25T04:07:09.100Z	info	image/tlvVerify.go:307	key type: 1
+2025-11-25T04:07:09.100Z	info	image/tlvVerify.go:334	image verification success
+2025-11-25T04:07:09.100Z	info	imgverify/imgverify.go:65	Image verification success!
+1+0 records in
+1+0 records out
+1931825 bytes (1.9 MB) copied, 0.00358982 s, 538 MB/s
++ APIDOCS_UI_ROOT=/ism/an-apidocs
++ AN3RDPARTY_UI_ROOT=/ism/an-3rdparty
++ rm -rf /ism/an-apidocs
++ rm -rf /ism/an-3rdparty
++ rm -rf /ism/templates/apidocs/scripts
++ rm -rf /ism/templates/apidocs/libs
++ rm -rf /ism/templates/apidocs/an-3rdparty
++ rm -rf /ism/templates/apidocs/base-bundle.js.gz
++ rm -rf /ism/templates/apidocs/model
++ mkdir -p /ism/an-apidocs
++ mkdir -p /bootflash/tmp/an-apidocs
++ tar xzf ./an-apidocs-pkg.tgz -C /bootflash/tmp/an-apidocs/
++ cp -rf /bootflash/tmp/an-apidocs/package/build /bootflash/tmp/an-apidocs/package/libs /bootflash/tmp/an-apidocs/package/model /bootflash/tmp/an-apidocs/package/scripts /ism/an-apidocs
++ mkdir -p /ism/an-3rdparty
++ mkdir -p /bootflash/tmp/an-3rdparty
++ tar xzf ./an-3rdparty-pkg.tgz -C /bootflash/tmp/an-3rdparty/
++ cp -rf /bootflash/tmp/an-3rdparty/package/build /bootflash/tmp/an-3rdparty/package/libs /ism/an-3rdparty
++ cp -rf /ism/an-apidocs/scripts /ism/an-apidocs/libs /ism/templates/apidocs/
++ cp -rf /ism/an-apidocs/build/base-bundle.js /ism/templates/apidocs/
++ mkdir /ism/templates/apidocs/model
++ cp -rf /ism/an-apidocs/model/redfish-openapi-merged.json /ism/templates/apidocs/model/.
++ cp -rf /ism/an-apidocs/model/redfish /ism/templates/apidocs/model/.
++ mkdir -p /ism/templates/apidocs/an-3rdparty/main/libs/monaco-editor/min/vs/editor
++ mkdir -p /ism/templates/apidocs/an-3rdparty/main/libs/monaco-editor/min/vs/language/json
++ cp -rf /ism/an-3rdparty/libs/monaco-editor/min/vs/loader.js /ism/templates/apidocs/an-3rdparty/main/libs/monaco-editor/min/vs/
++ cp -rf /ism/an-3rdparty/libs/monaco-editor/min/vs/editor/editor.main.css /ism/templates/apidocs/an-3rdparty/main/libs/monaco-editor/min/vs/editor/
++ cp -rf /ism/an-3rdparty/libs/monaco-editor/min/vs/editor/editor.main.nls.js /ism/templates/apidocs/an-3rdparty/main/libs/monaco-editor/min/vs/editor/
++ cp -rf /ism/an-3rdparty/libs/monaco-editor/min/vs/editor/editor.main.js /ism/templates/apidocs/an-3rdparty/main/libs/monaco-editor/min/vs/editor/
++ cp -rf /ism/an-3rdparty/libs/monaco-editor/min/vs/language/json/jsonMode.js /ism/templates/apidocs/an-3rdparty/main/libs/monaco-editor/min/vs/language/json/
++ cp -rf /ism/an-3rdparty/libs/monaco-editor/min/vs/language/json/jsonWorker.js /ism/templates/apidocs/an-3rdparty/main/libs/monaco-editor/min/vs/language/json/
++ cp -rf /ism/an-3rdparty/build/base-bundle.js /ism/templates/apidocs/an-3rdparty/
++ gzip -9 /ism/templates/apidocs/base-bundle.js
++ gzip -9 /ism/templates/apidocs/an-3rdparty/base-bundle.js
++ gzip -9 /ism/templates/apidocs/model/redfish-openapi-merged.json
++ rm -rf /bootflash/tmp/an-apidocs
++ rm -rf /bootflash/tmp/an-3rdparty
++ rm -rf /ism/an-apidocs
++ rm -rf /ism/an-3rdparty
++ /ism/etc/init.d/ism_web stop
+Running image is 64 bit nxos. Will use 64 bit ism webserver.
+Not running
++ /ism/etc/init.d/ism_web start
+Running image is 64 bit nxos. Will use 64 bit ism webserver.
+Starting ism_web
++ ROOTFS_DIR=/isan/ismroot
++ CONNECTOR_CONTAINER_BIN_DIR=/opt/ismconnector/container/bin
+++ id -u
++ MYUID=0
++ '[' 0 '!=' 0 ']'
++ ip netns exec default /ism/bin/ism_startup.sh
++ '[' -f /ism/etc/utils.sh ']'
++ source /ism/etc/utils.sh
++ CONTAINER_LOG_DIR=/opt/ismconnector/runtime/logs
++ BOOTLOG_FILE=/opt/ismconnector/runtime/logs/ism_startup.log
++ CURL=/ism/bin/curl
++ SAM_CONFIG=/opt/db/sam.config
++ RM=/bin/rm
++ TAR=/bin/tar
++ IPLUSB_CHECK=/isan/bin/show-tech-cmds-ucs.txt
++ NXMAIN_64BIT_CHECK=/isan/bin/ucs_nx_64bit.txt
++ UCSX_DIRECT=/bootflash/.ucsx_direct
++ PLUGIN_EXTRACTDIR=/opt/tmpmgmtextractdir
++ OLD_GETOPT_FILE=/usr/bin/getopt
++ NEW_GETOPT_FILEPATH=/bin/getopt
++ '[' '!' -f /usr/bin/getopt ']'
++ mkdir -p /opt/ismconnector/logs
++ chown admin /ism/bin/ism_web
+mg/nxos_mgmt_pack_img_verify')
+stripping signature of image /bootflash/ismpkg-manager/stage/pkg-tmp/webserver-1.0.11-202411060719.tgz
+Tar file: /bootflash/ismpkg-manager/stage/pkg-tmp/webserver-1.0.11-202411060719.tgz deleted
+Copying package contents to root - package webserver
+Package file: /bootflash/ismpkg-manager/stage/pkg-tmp/ui-1.0.11-20241106044124777.bin being used
+('Using verifier', '/opt/tmpmgmtextractdir/isan/plugin_img/nxos_mgmt_pack_img_verify')
+stripping signature of image /bootflash/ismpkg-manager/stage/pkg-tmp/ui-1.0.11-20241106044124777.tgz
+Tar file: /bootflash/ismpkg-manager/stage/pkg-tmp/ui-1.0.11-20241106044124777.tgz deleted
+Found install script for package ui. Executing.
+Package file: /bootflash/ismpkg-manager/stage/pkg-tmp/pmon-1.0.11-202411060712.bin being used
+('Using verifier', '/opt/tmpmgmtextractdir/isan/plugin_img/nxos_mgmt_pack_img_verify')
+stripping signature of image /bootflash/ismpkg-manager/stage/pkg-tmp/pmon-1.0.11-202411060712.tgz
+Tar file: /bootflash/ismpkg-manager/stage/pkg-tmp/pmon-1.0.11-202411060712.tgz deleted
+Copying package contents to root - package pmon
+Found post install script for package pmon. Executing.
+Package file: /bootflash/ismpkg-manager/stage/pkg-tmp/proxy-1.0.11-202411060725.bin being used
+('Using verifier', '/opt/tmpmgmtextractdir/isan/plugin_img/nxos_mgmt_pack_img_verify')
+stripping signature of image /bootflash/ismpkg-manager/stage/pkg-tmp/proxy-1.0.11-202411060725.tgz
+Tar file: /bootflash/ismpkg-manager/stage/pkg-tmp/proxy-1.0.11-202411060725.tgz deleted
+Found pre install script for package proxy. Executing.
+Copying package contents to root - package proxy
+Found post install script for package proxy. Executing.
+Package file: /bootflash/ismpkg-manager/stage/pkg-tmp/log-cleaner-1.0.11-202411060721.bin being used
+('Using verifier', '/opt/tmpmgmtextractdir/isan/plugin_img/nxos_mgmt_pack_img_verify')
+stripping signature of image /bootflash/ismpkg-manager/stage/pkg-tmp/log-cleaner-1.0.11-202411060721.tgz
+Tar file: /bootflash/ismpkg-manager/stage/pkg-tmp/log-cleaner-1.0.11-202411060721.tgz deleted
+Found pre install script for package log-cleaner. Executing.
+Copying package contents to root - package log-cleaner
+Found post install script for package log-cleaner. Executing.
+Package file: /bootflash/ismpkg-manager/stage/pkg-tmp/api-explorer-1.0.11-202411060712.bin being used
+('Using verifier', '/opt/tmpmgmtextractdir/isan/plugin_img/nxos_mgmt_pack_img_verify')
+stripping signature of image /bootflash/ismpkg-manager/stage/pkg-tmp/api-explorer-1.0.11-202411060712.tgz
+Tar file: /bootflash/ismpkg-manager/stage/pkg-tmp/api-explorer-1.0.11-202411060712.tgz deleted
+Found pre install script for package api-explorer. Executing.
+Copying package contents to root - package api-explorer
+Found post install script for package api-explorer. Executing.
+Package file: /bootflash/ismpkg-manager/stage/pkg-tmp/apidocs-1.0.11-20241106071113311.bin being used
+('Using verifier', '/opt/tmpmgmtextractdir/isan/plugin_img/nxos_mgmt_pack_img_verify')
+stripping signature of image /bootflash/ismpkg-manager/stage/pkg-tmp/apidocs-1.0.11-20241106071113311.tgz
+Tar file: /bootflash/ismpkg-manager/stage/pkg-tmp/apidocs-1.0.11-20241106071113311.tgz deleted
+Found install script for package apidocs. Executing.
+Starting ISM Mode Processes
++ rm -rf /bootflash/ismpkg-manager/stage

@@ -1,0 +1,16 @@
+2025/11/25 04:07:51 http: TLS handshake error from 10.16.51.76:60797: remote error: tls: bad certificate
+2025/11/25 07:08:05 http: TLS handshake error from 10.16.51.76:55810: remote error: tls: unknown certificate
+2025/11/25 07:08:05 http: TLS handshake error from 10.16.51.76:55811: remote error: tls: unknown certificate
+2025/11/25 07:08:07 http: TLS handshake error from 10.16.51.76:55817: remote error: tls: unknown certificate
+2025/11/25 07:08:07 http: TLS handshake error from 10.16.51.76:55816: remote error: tls: unknown certificate
+2025/11/25 07:08:07 http: TLS handshake error from 10.16.51.76:55819: remote error: tls: unknown certificate
+2025/11/25 07:08:07 http: TLS handshake error from 10.16.51.76:55821: remote error: tls: unknown certificate
+2025/11/25 07:08:07 http: TLS handshake error from 10.16.51.76:55820: remote error: tls: unknown certificate
+2025/11/25 07:08:08 http: TLS handshake error from 10.16.51.76:55825: remote error: tls: unknown certificate
+2025/11/25 07:08:27 http: TLS handshake error from 10.16.51.76:55855: remote error: tls: unknown certificate
+2025/11/25 07:08:27 http: TLS handshake error from 10.16.51.76:55854: remote error: tls: unknown certificate
+2025/11/25 07:12:10 http: TLS handshake error from 10.16.51.76:56215: remote error: tls: unknown certificate
+2025/11/25 07:12:10 http: TLS handshake error from 10.16.51.76:56216: remote error: tls: unknown certificate
+2025/11/25 07:12:33 http: TLS handshake error from 10.16.51.76:56248: remote error: tls: unknown certificate
+2025/11/25 07:12:33 http: TLS handshake error from 10.16.51.76:56247: remote error: tls: unknown certificate
+2025/11/25 07:12:33 http: TLS handshake error from 10.16.51.76:56250: remote error: tls: unknown certificate

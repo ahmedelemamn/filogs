@@ -1,0 +1,7 @@
+2025-11-25T04:07:59.075067Z	info	dolphin/blob/master/utils/dbUpgrade.go#L86	Executing Upgrade handler for upgradeFabricConnectionStatus version 1 schema 0
+2025-11-25T04:07:59.075146Z	info	dolphin/blob/master/utils/fabricConnectionStatus.go#L105	Bucket not found. Error	{"error": "bucket compute.RackUnit not found"}
+2025-11-25T04:07:59.075167Z	info	dolphin/blob/master/utils/fabricConnectionStatus.go#L105	Bucket not found. Error	{"error": "bucket equipment.Chassis not found"}
+2025-11-25T04:07:59.075179Z	info	dolphin/blob/master/utils/fabricConnectionStatus.go#L105	Bucket not found. Error	{"error": "bucket equipment.IoCard not found"}
+2025-11-25T04:07:59.075203Z	info	dolphin/blob/master/utils/dbUpgrade.go#L86	Executing Upgrade handler for bladeIdentityUpgradeHandler version 2 schema 0
+2025-11-25T04:07:59.075227Z	error	dolphin/blob/master/utils/bladeIdentityUpgradeHandler.go#L30	Error while fetching ServerInfo MOs from boltDb	{"error": "bucket localmgmt.ServerInfo not found"}
+2025-11-25T04:07:59.075257Z	error	dolphin/blob/master/utils/dbUpgrade.go#L89	Error in localmgmt upgrade handler	{"error": "bucket localmgmt.ServerInfo not found"}

@@ -1,0 +1,444 @@
+2025-11-25T04:07:59.076194Z	info	dolphin/blob/master/ina/equipmentPoller.go#L615	Starting mux online replay handler
+2025-11-25T04:07:59.076260Z	info	bulldozer/blob/master/nxfirest/nxfirest.go#L739	req:Get Request URL is:http://127.0.0.1:8080/api_local/node/class/l1PhysIf.json 
+
+2025-11-25T04:07:59.091273Z	info	dolphin/blob/master/ina/replayConfig.go#L265	nxrest connectivity successful
+2025-11-25T04:07:59.091319Z	info	dolphin/blob/master/ina/replayDeviceMos.go#L262	Replay start for Comm Configs
+2025-11-25T04:07:59.091342Z	error	dolphin/blob/master/ina/replayDeviceMos.go#L253	Error in retrieve from DB 	{"error": "bucket sw.Dns not found"}
+2025-11-25T04:07:59.091367Z	error	dolphin/blob/master/ina/replayDeviceMos.go#L253	Error in retrieve from DB 	{"error": "bucket sw.DnsSearchDomain not found"}
+2025-11-25T04:07:59.091381Z	error	dolphin/blob/master/ina/replayDeviceMos.go#L253	Error in retrieve from DB 	{"error": "bucket sw.Timezone not found"}
+2025-11-25T04:07:59.091393Z	error	dolphin/blob/master/ina/replayDeviceMos.go#L253	Error in retrieve from DB 	{"error": "bucket sw.Snmp not found"}
+2025-11-25T04:07:59.091736Z	info	bulldozer/blob/master/nxfirest/nxfirest.go#L722	req:URL is:http://127.0.0.1:8080/api_local/mo/sys/snmp/inst/globals.json PostData:{"snmpGlobals":{"attributes":{"dn":"sys/snmp/inst/globals","status":"created,modified","protocolEnable":"no"}}}
+
+2025-11-25T04:07:59.097101Z	info	bulldozer/blob/master/nxfirest/nxfirest.go#L713	msg:SUCCESS
+2025-11-25T04:07:59.098580Z	info	bulldozer/blob/master/nxfirest/nxfirest.go#L722	req:URL is:http://127.0.0.1:8080/api_local/mo/sys/snmp/inst/sysinfo.json PostData:{ "snmpSysInfo": { "attributes": { "sysContact": "DME_UNSET_PROPERTY_MARKER", "sysLocation": "DME_UNSET_PROPERTY_MARKER" } } }
+
+2025-11-25T04:07:59.102243Z	info	bulldozer/blob/master/nxfirest/nxfirest.go#L713	msg:SUCCESS
+2025-11-25T04:07:59.105408Z	error	dolphin/blob/master/ina/replayDeviceMos.go#L253	Error in retrieve from DB 	{"error": "bucket sw.LdapConfig not found"}
+2025-11-25T04:07:59.105525Z	info	dolphin/blob/master/ina/ldapPolicy.go#L376	unconfigLDAP
+2025-11-25T04:07:59.718789Z	error	dolphin/blob/master/ina/replayDeviceMos.go#L253	Error in retrieve from DB 	{"error": "bucket sw.CertificateConfig not found"}
+2025-11-25T04:07:59.718972Z	info	dolphin/blob/master/ina/replayDeviceMos.go#L359	Replay end: Replayed comm configs in 627.630457ms
+2025-11-25T04:09:00.024518Z	info	dolphin/blob/master/ina/replayConfig.go#L243	Reached retry limit waiting for intersight connectivity
+2025-11-25T04:09:00.024597Z	warn	dolphin/blob/master/ina/replayConfig.go#L312	Error while fetching the sw element mo from boltDb	{"error": "bucket sw.Element not found"}
+2025-11-25T04:09:00.024645Z	info	dolphin/blob/master/ina/replayConfig.go#L360	REPLAY-STATUS: START ReplaySwitchConfig
+2025-11-25T04:09:00.024680Z	warn	dolphin/blob/master/ina/replayDeviceMos.go#L410	Error while fetching sw qosclass mo from boltDb	{"error": "bucket sw.QosClass not found"}
+2025-11-25T04:09:00.024686Z	info	dolphin/blob/master/ina/replayConfig.go#L106	Monitoring Fex Status..
+2025-11-25T04:09:00.024704Z	info	dolphin/blob/master/ina/qosSystemConfig.go#L1517	Entered ConfigureSystemQos
+2025-11-25T04:09:00.024711Z	info	dolphin/blob/master/ina/replayDeviceMos.go#L637	Go Routine configureDeviceMo START
+2025-11-25T04:09:00.024725Z	info	dolphin/blob/master/ina/qosSystemConfig.go#L1472	Entered HandlePolicyMap
+2025-11-25T04:09:00.024760Z	info	dolphin/blob/master/ina/qosSystemConfig.go#L1195	Entered ConfigurePolicyMap for system_q_in_policy ,with 0 classes.
+2025-11-25T04:09:00.024777Z	info	dolphin/blob/master/ina/qosSystemConfig.go#L338	Entered modifyPolicyMap for system_q_in_policy
+2025-11-25T04:09:00.024851Z	info	bulldozer/blob/master/nxfirest/nxfirest.go#L722	req:URL is:http://127.0.0.1:8080/api_local/mo/sys/ipqos/queuing/p/name-system_q_in_policy.json?rsp-subtree=sync PostData:{"ipqosPMapInst":{"attributes":{"name":"system_q_in_policy","dn":"sys/ipqos/queuing/p/name-system_q_in_policy"}}}
+
+2025-11-25T04:09:00.047310Z	info	bulldozer/blob/master/nxfirest/nxfirest.go#L713	msg:SUCCESS
+2025-11-25T04:09:00.048643Z	info	dolphin/blob/master/ina/qosSystemConfig.go#L1195	Entered ConfigurePolicyMap for system_q_out_policy ,with 0 classes.
+2025-11-25T04:09:00.048683Z	info	dolphin/blob/master/ina/qosSystemConfig.go#L338	Entered modifyPolicyMap for system_q_out_policy
+2025-11-25T04:09:00.048714Z	info	bulldozer/blob/master/nxfirest/nxfirest.go#L722	req:URL is:http://127.0.0.1:8080/api_local/mo/sys/ipqos/queuing/p/name-system_q_out_policy.json?rsp-subtree=sync PostData:{"ipqosPMapInst":{"attributes":{"name":"system_q_out_policy","dn":"sys/ipqos/queuing/p/name-system_q_out_policy"}}}
+
+2025-11-25T04:09:00.056622Z	info	bulldozer/blob/master/nxfirest/nxfirest.go#L713	msg:SUCCESS
+2025-11-25T04:09:00.059180Z	info	dolphin/blob/master/ina/qosSystemConfig.go#L1266	ConfigurePolicyMap: system_q_out_policy currently has 0 classes
+2025-11-25T04:09:00.059218Z	info	dolphin/blob/master/ina/qosSystemConfig.go#L1281	ConfigurePolicyMap: configuring 8 additional classes...
+2025-11-25T04:09:00.059234Z	info	dolphin/blob/master/ina/qosSystemConfig.go#L1286	configuring 0 class...
+2025-11-25T04:09:00.059246Z	info	dolphin/blob/master/ina/qosSystemConfig.go#L385	Entered configureClassInPolicy for system_q_out_policy ,class c-out-8q-q-default
+2025-11-25T04:09:00.059257Z	info	dolphin/blob/master/ina/qosSystemConfig.go#L99	Entered ResetSystemPolicy
+2025-11-25T04:09:00.059267Z	info	dolphin/blob/master/ina/qosSystemConfig.go#L99	Entered ResetSystemPolicy
+2025-11-25T04:09:00.059287Z	info	bulldozer/blob/master/nxfirest/nxfirest.go#L739	req:Get Request URL is:http://127.0.0.1:8080/api_local/mo/sys/ipqos/queuing/policy/in/sys/pmap.json 
+
+2025-11-25T04:09:00.060703Z	info	dolphin/blob/master/ina/qosSystemConfig.go#L165	System Policy sys/ipqos/queuing/policy/in/sys/pmap doesn't exist on switch, no reset needed...
+2025-11-25T04:09:00.060733Z	info	dolphin/blob/master/ina/qosSystemConfig.go#L99	Entered ResetSystemPolicy
+2025-11-25T04:09:00.060755Z	info	bulldozer/blob/master/nxfirest/nxfirest.go#L739	req:Get Request URL is:http://127.0.0.1:8080/api_local/mo/sys/ipqos/queuing/policy/out/sys/pmap.json 
+
+2025-11-25T04:09:00.061919Z	info	dolphin/blob/master/ina/qosSystemConfig.go#L165	System Policy sys/ipqos/queuing/policy/out/sys/pmap doesn't exist on switch, no reset needed...
+2025-11-25T04:09:00.061956Z	info	dolphin/blob/master/ina/qosSystemConfig.go#L338	Entered modifyPolicyMap for system_q_out_policy
+2025-11-25T04:09:00.061987Z	info	bulldozer/blob/master/nxfirest/nxfirest.go#L722	req:URL is:http://127.0.0.1:8080/api_local/mo/sys/ipqos/queuing/p/name-system_q_out_policy.json?rsp-subtree=sync PostData:{"ipqosPMapInst":{"attributes":{"name":"system_q_out_policy","dn":"sys/ipqos/queuing/p/name-system_q_out_policy"}}}
+
+2025-11-25T04:09:00.064844Z	info	bulldozer/blob/master/nxfirest/nxfirest.go#L713	msg:SUCCESS
+2025-11-25T04:09:00.064948Z	info	bulldozer/blob/master/nxfirest/nxfirest.go#L722	req:URL is:http://127.0.0.1:8080/api_local/mo/sys/ipqos/queuing/p/name-system_q_out_policy/cmap-c-out-8q-q-default.json?rsp-subtree=sync PostData:{"ipqosMatchCMap":{"attributes":{"name":"c-out-8q-q-default","userSetBit":"1","dn":"sys/ipqos/queuing/p/name-system_q_out_policy/cmap-c-out-8q-q-default"}}}
+
+2025-11-25T04:09:00.078269Z	info	bulldozer/blob/master/nxfirest/nxfirest.go#L713	msg:SUCCESS
+2025-11-25T04:09:00.078329Z	info	dolphin/blob/master/ina/qosSystemConfig.go#L455	Entered configureClassBandwidth for system_q_out_policy ,class c-out-8q-q-default
+2025-11-25T04:09:00.078361Z	info	bulldozer/blob/master/nxfirest/nxfirest.go#L739	req:Get Request URL is:http://127.0.0.1:8080/api_local/mo/sys/ipqos/queuing/p/name-system_q_out_policy/cmap-c-out-8q-q-default/setBW.json 
+
+2025-11-25T04:09:00.079623Z	info	dolphin/blob/master/ina/qosSystemConfig.go#L99	Entered ResetSystemPolicy
+2025-11-25T04:09:00.079656Z	info	dolphin/blob/master/ina/qosSystemConfig.go#L99	Entered ResetSystemPolicy
+2025-11-25T04:09:00.079679Z	info	bulldozer/blob/master/nxfirest/nxfirest.go#L739	req:Get Request URL is:http://127.0.0.1:8080/api_local/mo/sys/ipqos/queuing/policy/in/sys/pmap.json 
+
+2025-11-25T04:09:00.080666Z	info	dolphin/blob/master/ina/qosSystemConfig.go#L165	System Policy sys/ipqos/queuing/policy/in/sys/pmap doesn't exist on switch, no reset needed...
+2025-11-25T04:09:00.080704Z	info	dolphin/blob/master/ina/qosSystemConfig.go#L99	Entered ResetSystemPolicy
+2025-11-25T04:09:00.080728Z	info	bulldozer/blob/master/nxfirest/nxfirest.go#L739	req:Get Request URL is:http://127.0.0.1:8080/api_local/mo/sys/ipqos/queuing/policy/out/sys/pmap.json 
+
+2025-11-25T04:09:00.081861Z	info	dolphin/blob/master/ina/qosSystemConfig.go#L165	System Policy sys/ipqos/queuing/policy/out/sys/pmap doesn't exist on switch, no reset needed...
+2025-11-25T04:09:00.081950Z	info	bulldozer/blob/master/nxfirest/nxfirest.go#L722	req:URL is:http://127.0.0.1:8080/api_local/mo/sys/ipqos/queuing/p/name-system_q_out_policy/cmap-c-out-8q-q-default/setBW.json?rsp-subtree=sync PostData:{"ipqosSetBW":{"attributes":{"val":"0","dn":"sys/ipqos/queuing/p/name-system_q_out_policy/cmap-c-out-8q-q-default/setBW"}}}
+
+2025-11-25T04:09:00.094592Z	info	bulldozer/blob/master/nxfirest/nxfirest.go#L713	msg:SUCCESS
+2025-11-25T04:09:00.094648Z	info	dolphin/blob/master/ina/qosSystemConfig.go#L1286	configuring 1 class...
+2025-11-25T04:09:00.094668Z	info	dolphin/blob/master/ina/qosSystemConfig.go#L385	Entered configureClassInPolicy for system_q_out_policy ,class c-out-8q-q1
+2025-11-25T04:09:00.094693Z	info	dolphin/blob/master/ina/qosSystemConfig.go#L99	Entered ResetSystemPolicy
+2025-11-25T04:09:00.094704Z	info	dolphin/blob/master/ina/qosSystemConfig.go#L99	Entered ResetSystemPolicy
+2025-11-25T04:09:00.094728Z	info	bulldozer/blob/master/nxfirest/nxfirest.go#L739	req:Get Request URL is:http://127.0.0.1:8080/api_local/mo/sys/ipqos/queuing/policy/in/sys/pmap.json 
+
+2025-11-25T04:09:00.095903Z	info	dolphin/blob/master/ina/qosSystemConfig.go#L165	System Policy sys/ipqos/queuing/policy/in/sys/pmap doesn't exist on switch, no reset needed...
+2025-11-25T04:09:00.095943Z	info	dolphin/blob/master/ina/qosSystemConfig.go#L99	Entered ResetSystemPolicy
+2025-11-25T04:09:00.095972Z	info	bulldozer/blob/master/nxfirest/nxfirest.go#L739	req:Get Request URL is:http://127.0.0.1:8080/api_local/mo/sys/ipqos/queuing/policy/out/sys/pmap.json 
+
+2025-11-25T04:09:00.096999Z	info	dolphin/blob/master/ina/qosSystemConfig.go#L165	System Policy sys/ipqos/queuing/policy/out/sys/pmap doesn't exist on switch, no reset needed...
+2025-11-25T04:09:00.097030Z	info	dolphin/blob/master/ina/qosSystemConfig.go#L338	Entered modifyPolicyMap for system_q_out_policy
+2025-11-25T04:09:00.097066Z	info	bulldozer/blob/master/nxfirest/nxfirest.go#L722	req:URL is:http://127.0.0.1:8080/api_local/mo/sys/ipqos/queuing/p/name-system_q_out_policy.json?rsp-subtree=sync PostData:{"ipqosPMapInst":{"attributes":{"name":"system_q_out_policy","dn":"sys/ipqos/queuing/p/name-system_q_out_policy"}}}
+
+2025-11-25T04:09:00.099715Z	info	bulldozer/blob/master/nxfirest/nxfirest.go#L713	msg:SUCCESS
+2025-11-25T04:09:00.099782Z	info	bulldozer/blob/master/nxfirest/nxfirest.go#L722	req:URL is:http://127.0.0.1:8080/api_local/mo/sys/ipqos/queuing/p/name-system_q_out_policy/cmap-c-out-8q-q1.json?rsp-subtree=sync PostData:{"ipqosMatchCMap":{"attributes":{"name":"c-out-8q-q1","userSetBit":"1","dn":"sys/ipqos/queuing/p/name-system_q_out_policy/cmap-c-out-8q-q1"}}}
+
+2025-11-25T04:09:00.108067Z	info	bulldozer/blob/master/nxfirest/nxfirest.go#L713	msg:SUCCESS
+2025-11-25T04:09:00.108120Z	info	dolphin/blob/master/ina/qosSystemConfig.go#L455	Entered configureClassBandwidth for system_q_out_policy ,class c-out-8q-q1
+2025-11-25T04:09:00.108151Z	info	bulldozer/blob/master/nxfirest/nxfirest.go#L739	req:Get Request URL is:http://127.0.0.1:8080/api_local/mo/sys/ipqos/queuing/p/name-system_q_out_policy/cmap-c-out-8q-q1/setBW.json 
+
+2025-11-25T04:09:00.109291Z	info	dolphin/blob/master/ina/qosSystemConfig.go#L99	Entered ResetSystemPolicy
+2025-11-25T04:09:00.109327Z	info	dolphin/blob/master/ina/qosSystemConfig.go#L99	Entered ResetSystemPolicy
+2025-11-25T04:09:00.109352Z	info	bulldozer/blob/master/nxfirest/nxfirest.go#L739	req:Get Request URL is:http://127.0.0.1:8080/api_local/mo/sys/ipqos/queuing/policy/in/sys/pmap.json 
+
+2025-11-25T04:09:00.110340Z	info	dolphin/blob/master/ina/qosSystemConfig.go#L165	System Policy sys/ipqos/queuing/policy/in/sys/pmap doesn't exist on switch, no reset needed...
+2025-11-25T04:09:00.110370Z	info	dolphin/blob/master/ina/qosSystemConfig.go#L99	Entered ResetSystemPolicy
+2025-11-25T04:09:00.110393Z	info	bulldozer/blob/master/nxfirest/nxfirest.go#L739	req:Get Request URL is:http://127.0.0.1:8080/api_local/mo/sys/ipqos/queuing/policy/out/sys/pmap.json 
+
+2025-11-25T04:09:00.111366Z	info	dolphin/blob/master/ina/qosSystemConfig.go#L165	System Policy sys/ipqos/queuing/policy/out/sys/pmap doesn't exist on switch, no reset needed...
+2025-11-25T04:09:00.111413Z	info	bulldozer/blob/master/nxfirest/nxfirest.go#L722	req:URL is:http://127.0.0.1:8080/api_local/mo/sys/ipqos/queuing/p/name-system_q_out_policy/cmap-c-out-8q-q1/setBW.json?rsp-subtree=sync PostData:{"ipqosSetBW":{"attributes":{"val":"0","dn":"sys/ipqos/queuing/p/name-system_q_out_policy/cmap-c-out-8q-q1/setBW"}}}
+
+2025-11-25T04:09:00.119750Z	info	bulldozer/blob/master/nxfirest/nxfirest.go#L713	msg:SUCCESS
+2025-11-25T04:09:00.119810Z	info	dolphin/blob/master/ina/qosSystemConfig.go#L1286	configuring 2 class...
+2025-11-25T04:09:00.119838Z	info	dolphin/blob/master/ina/qosSystemConfig.go#L385	Entered configureClassInPolicy for system_q_out_policy ,class c-out-8q-q2
+2025-11-25T04:09:00.119859Z	info	dolphin/blob/master/ina/qosSystemConfig.go#L99	Entered ResetSystemPolicy
+2025-11-25T04:09:00.119870Z	info	dolphin/blob/master/ina/qosSystemConfig.go#L99	Entered ResetSystemPolicy
+2025-11-25T04:09:00.119900Z	info	bulldozer/blob/master/nxfirest/nxfirest.go#L739	req:Get Request URL is:http://127.0.0.1:8080/api_local/mo/sys/ipqos/queuing/policy/in/sys/pmap.json 
+
+2025-11-25T04:09:00.121035Z	info	dolphin/blob/master/ina/qosSystemConfig.go#L165	System Policy sys/ipqos/queuing/policy/in/sys/pmap doesn't exist on switch, no reset needed...
+2025-11-25T04:09:00.121081Z	info	dolphin/blob/master/ina/qosSystemConfig.go#L99	Entered ResetSystemPolicy
+2025-11-25T04:09:00.121116Z	info	bulldozer/blob/master/nxfirest/nxfirest.go#L739	req:Get Request URL is:http://127.0.0.1:8080/api_local/mo/sys/ipqos/queuing/policy/out/sys/pmap.json 
+
+2025-11-25T04:09:00.122085Z	info	dolphin/blob/master/ina/qosSystemConfig.go#L165	System Policy sys/ipqos/queuing/policy/out/sys/pmap doesn't exist on switch, no reset needed...
+2025-11-25T04:09:00.122117Z	info	dolphin/blob/master/ina/qosSystemConfig.go#L338	Entered modifyPolicyMap for system_q_out_policy
+2025-11-25T04:09:00.122154Z	info	bulldozer/blob/master/nxfirest/nxfirest.go#L722	req:URL is:http://127.0.0.1:8080/api_local/mo/sys/ipqos/queuing/p/name-system_q_out_policy.json?rsp-subtree=sync PostData:{"ipqosPMapInst":{"attributes":{"name":"system_q_out_policy","dn":"sys/ipqos/queuing/p/name-system_q_out_policy"}}}
+
+2025-11-25T04:09:00.124694Z	info	bulldozer/blob/master/nxfirest/nxfirest.go#L713	msg:SUCCESS
+2025-11-25T04:09:00.124775Z	info	bulldozer/blob/master/nxfirest/nxfirest.go#L722	req:URL is:http://127.0.0.1:8080/api_local/mo/sys/ipqos/queuing/p/name-system_q_out_policy/cmap-c-out-8q-q2.json?rsp-subtree=sync PostData:{"ipqosMatchCMap":{"attributes":{"name":"c-out-8q-q2","userSetBit":"1","dn":"sys/ipqos/queuing/p/name-system_q_out_policy/cmap-c-out-8q-q2"}}}
+
+2025-11-25T04:09:00.133160Z	info	bulldozer/blob/master/nxfirest/nxfirest.go#L713	msg:SUCCESS
+2025-11-25T04:09:00.133220Z	info	dolphin/blob/master/ina/qosSystemConfig.go#L455	Entered configureClassBandwidth for system_q_out_policy ,class c-out-8q-q2
+2025-11-25T04:09:00.133258Z	info	bulldozer/blob/master/nxfirest/nxfirest.go#L739	req:Get Request URL is:http://127.0.0.1:8080/api_local/mo/sys/ipqos/queuing/p/name-system_q_out_policy/cmap-c-out-8q-q2/setBW.json 
+
+2025-11-25T04:09:00.134405Z	info	dolphin/blob/master/ina/qosSystemConfig.go#L99	Entered ResetSystemPolicy
+2025-11-25T04:09:00.134435Z	info	dolphin/blob/master/ina/qosSystemConfig.go#L99	Entered ResetSystemPolicy
+2025-11-25T04:09:00.134463Z	info	bulldozer/blob/master/nxfirest/nxfirest.go#L739	req:Get Request URL is:http://127.0.0.1:8080/api_local/mo/sys/ipqos/queuing/policy/in/sys/pmap.json 
+
+2025-11-25T04:09:00.135454Z	info	dolphin/blob/master/ina/qosSystemConfig.go#L165	System Policy sys/ipqos/queuing/policy/in/sys/pmap doesn't exist on switch, no reset needed...
+2025-11-25T04:09:00.135481Z	info	dolphin/blob/master/ina/qosSystemConfig.go#L99	Entered ResetSystemPolicy
+2025-11-25T04:09:00.135520Z	info	bulldozer/blob/master/nxfirest/nxfirest.go#L739	req:Get Request URL is:http://127.0.0.1:8080/api_local/mo/sys/ipqos/queuing/policy/out/sys/pmap.json 
+
+2025-11-25T04:09:00.136428Z	info	dolphin/blob/master/ina/qosSystemConfig.go#L165	System Policy sys/ipqos/queuing/policy/out/sys/pmap doesn't exist on switch, no reset needed...
+2025-11-25T04:09:00.136484Z	info	bulldozer/blob/master/nxfirest/nxfirest.go#L722	req:URL is:http://127.0.0.1:8080/api_local/mo/sys/ipqos/queuing/p/name-system_q_out_policy/cmap-c-out-8q-q2/setBW.json?rsp-subtree=sync PostData:{"ipqosSetBW":{"attributes":{"val":"0","dn":"sys/ipqos/queuing/p/name-system_q_out_policy/cmap-c-out-8q-q2/setBW"}}}
+
+2025-11-25T04:09:00.145295Z	info	bulldozer/blob/master/nxfirest/nxfirest.go#L713	msg:SUCCESS
+2025-11-25T04:09:00.145350Z	info	dolphin/blob/master/ina/qosSystemConfig.go#L1286	configuring 3 class...
+2025-11-25T04:09:00.145369Z	info	dolphin/blob/master/ina/qosSystemConfig.go#L385	Entered configureClassInPolicy for system_q_out_policy ,class c-out-8q-q3
+2025-11-25T04:09:00.145383Z	info	dolphin/blob/master/ina/qosSystemConfig.go#L99	Entered ResetSystemPolicy
+2025-11-25T04:09:00.145393Z	info	dolphin/blob/master/ina/qosSystemConfig.go#L99	Entered ResetSystemPolicy
+2025-11-25T04:09:00.145415Z	info	bulldozer/blob/master/nxfirest/nxfirest.go#L739	req:Get Request URL is:http://127.0.0.1:8080/api_local/mo/sys/ipqos/queuing/policy/in/sys/pmap.json 
+
+2025-11-25T04:09:00.146507Z	info	dolphin/blob/master/ina/qosSystemConfig.go#L165	System Policy sys/ipqos/queuing/policy/in/sys/pmap doesn't exist on switch, no reset needed...
+2025-11-25T04:09:00.146541Z	info	dolphin/blob/master/ina/qosSystemConfig.go#L99	Entered ResetSystemPolicy
+2025-11-25T04:09:00.146564Z	info	bulldozer/blob/master/nxfirest/nxfirest.go#L739	req:Get Request URL is:http://127.0.0.1:8080/api_local/mo/sys/ipqos/queuing/policy/out/sys/pmap.json 
+
+2025-11-25T04:09:00.147533Z	info	dolphin/blob/master/ina/qosSystemConfig.go#L165	System Policy sys/ipqos/queuing/policy/out/sys/pmap doesn't exist on switch, no reset needed...
+2025-11-25T04:09:00.147576Z	info	dolphin/blob/master/ina/qosSystemConfig.go#L338	Entered modifyPolicyMap for system_q_out_policy
+2025-11-25T04:09:00.147617Z	info	bulldozer/blob/master/nxfirest/nxfirest.go#L722	req:URL is:http://127.0.0.1:8080/api_local/mo/sys/ipqos/queuing/p/name-system_q_out_policy.json?rsp-subtree=sync PostData:{"ipqosPMapInst":{"attributes":{"name":"system_q_out_policy","dn":"sys/ipqos/queuing/p/name-system_q_out_policy"}}}
+
+2025-11-25T04:09:00.150241Z	info	bulldozer/blob/master/nxfirest/nxfirest.go#L713	msg:SUCCESS
+2025-11-25T04:09:00.150304Z	info	bulldozer/blob/master/nxfirest/nxfirest.go#L722	req:URL is:http://127.0.0.1:8080/api_local/mo/sys/ipqos/queuing/p/name-system_q_out_policy/cmap-c-out-8q-q3.json?rsp-subtree=sync PostData:{"ipqosMatchCMap":{"attributes":{"name":"c-out-8q-q3","userSetBit":"1","dn":"sys/ipqos/queuing/p/name-system_q_out_policy/cmap-c-out-8q-q3"}}}
+
+2025-11-25T04:09:00.159434Z	info	bulldozer/blob/master/nxfirest/nxfirest.go#L713	msg:SUCCESS
+2025-11-25T04:09:00.159491Z	info	dolphin/blob/master/ina/qosSystemConfig.go#L455	Entered configureClassBandwidth for system_q_out_policy ,class c-out-8q-q3
+2025-11-25T04:09:00.159520Z	info	bulldozer/blob/master/nxfirest/nxfirest.go#L739	req:Get Request URL is:http://127.0.0.1:8080/api_local/mo/sys/ipqos/queuing/p/name-system_q_out_policy/cmap-c-out-8q-q3/setBW.json 
+
+2025-11-25T04:09:00.160686Z	info	dolphin/blob/master/ina/qosSystemConfig.go#L99	Entered ResetSystemPolicy
+2025-11-25T04:09:00.160721Z	info	dolphin/blob/master/ina/qosSystemConfig.go#L99	Entered ResetSystemPolicy
+2025-11-25T04:09:00.160745Z	info	bulldozer/blob/master/nxfirest/nxfirest.go#L739	req:Get Request URL is:http://127.0.0.1:8080/api_local/mo/sys/ipqos/queuing/policy/in/sys/pmap.json 
+
+2025-11-25T04:09:00.161893Z	info	dolphin/blob/master/ina/qosSystemConfig.go#L165	System Policy sys/ipqos/queuing/policy/in/sys/pmap doesn't exist on switch, no reset needed...
+2025-11-25T04:09:00.161927Z	info	dolphin/blob/master/ina/qosSystemConfig.go#L99	Entered ResetSystemPolicy
+2025-11-25T04:09:00.161951Z	info	bulldozer/blob/master/nxfirest/nxfirest.go#L739	req:Get Request URL is:http://127.0.0.1:8080/api_local/mo/sys/ipqos/queuing/policy/out/sys/pmap.json 
+
+2025-11-25T04:09:00.162927Z	info	dolphin/blob/master/ina/qosSystemConfig.go#L165	System Policy sys/ipqos/queuing/policy/out/sys/pmap doesn't exist on switch, no reset needed...
+2025-11-25T04:09:00.162971Z	info	bulldozer/blob/master/nxfirest/nxfirest.go#L722	req:URL is:http://127.0.0.1:8080/api_local/mo/sys/ipqos/queuing/p/name-system_q_out_policy/cmap-c-out-8q-q3/setBW.json?rsp-subtree=sync PostData:{"ipqosSetBW":{"attributes":{"val":"0","dn":"sys/ipqos/queuing/p/name-system_q_out_policy/cmap-c-out-8q-q3/setBW"}}}
+
+2025-11-25T04:09:00.171812Z	info	bulldozer/blob/master/nxfirest/nxfirest.go#L713	msg:SUCCESS
+2025-11-25T04:09:00.171868Z	info	dolphin/blob/master/ina/qosSystemConfig.go#L1286	configuring 4 class...
+2025-11-25T04:09:00.171887Z	info	dolphin/blob/master/ina/qosSystemConfig.go#L385	Entered configureClassInPolicy for system_q_out_policy ,class c-out-8q-q4
+2025-11-25T04:09:00.171900Z	info	dolphin/blob/master/ina/qosSystemConfig.go#L99	Entered ResetSystemPolicy
+2025-11-25T04:09:00.171910Z	info	dolphin/blob/master/ina/qosSystemConfig.go#L99	Entered ResetSystemPolicy
+2025-11-25T04:09:00.171937Z	info	bulldozer/blob/master/nxfirest/nxfirest.go#L739	req:Get Request URL is:http://127.0.0.1:8080/api_local/mo/sys/ipqos/queuing/policy/in/sys/pmap.json 
+
+2025-11-25T04:09:00.173069Z	info	dolphin/blob/master/ina/qosSystemConfig.go#L165	System Policy sys/ipqos/queuing/policy/in/sys/pmap doesn't exist on switch, no reset needed...
+2025-11-25T04:09:00.173107Z	info	dolphin/blob/master/ina/qosSystemConfig.go#L99	Entered ResetSystemPolicy
+2025-11-25T04:09:00.173132Z	info	bulldozer/blob/master/nxfirest/nxfirest.go#L739	req:Get Request URL is:http://127.0.0.1:8080/api_local/mo/sys/ipqos/queuing/policy/out/sys/pmap.json 
+
+2025-11-25T04:09:00.174093Z	info	dolphin/blob/master/ina/qosSystemConfig.go#L165	System Policy sys/ipqos/queuing/policy/out/sys/pmap doesn't exist on switch, no reset needed...
+2025-11-25T04:09:00.174128Z	info	dolphin/blob/master/ina/qosSystemConfig.go#L338	Entered modifyPolicyMap for system_q_out_policy
+2025-11-25T04:09:00.174158Z	info	bulldozer/blob/master/nxfirest/nxfirest.go#L722	req:URL is:http://127.0.0.1:8080/api_local/mo/sys/ipqos/queuing/p/name-system_q_out_policy.json?rsp-subtree=sync PostData:{"ipqosPMapInst":{"attributes":{"name":"system_q_out_policy","dn":"sys/ipqos/queuing/p/name-system_q_out_policy"}}}
+
+2025-11-25T04:09:00.176733Z	info	bulldozer/blob/master/nxfirest/nxfirest.go#L713	msg:SUCCESS
+2025-11-25T04:09:00.176800Z	info	bulldozer/blob/master/nxfirest/nxfirest.go#L722	req:URL is:http://127.0.0.1:8080/api_local/mo/sys/ipqos/queuing/p/name-system_q_out_policy/cmap-c-out-8q-q4.json?rsp-subtree=sync PostData:{"ipqosMatchCMap":{"attributes":{"name":"c-out-8q-q4","userSetBit":"1","dn":"sys/ipqos/queuing/p/name-system_q_out_policy/cmap-c-out-8q-q4"}}}
+
+2025-11-25T04:09:00.185161Z	info	bulldozer/blob/master/nxfirest/nxfirest.go#L713	msg:SUCCESS
+2025-11-25T04:09:00.185222Z	info	dolphin/blob/master/ina/qosSystemConfig.go#L455	Entered configureClassBandwidth for system_q_out_policy ,class c-out-8q-q4
+2025-11-25T04:09:00.185255Z	info	bulldozer/blob/master/nxfirest/nxfirest.go#L739	req:Get Request URL is:http://127.0.0.1:8080/api_local/mo/sys/ipqos/queuing/p/name-system_q_out_policy/cmap-c-out-8q-q4/setBW.json 
+
+2025-11-25T04:09:00.186443Z	info	dolphin/blob/master/ina/qosSystemConfig.go#L99	Entered ResetSystemPolicy
+2025-11-25T04:09:00.186473Z	info	dolphin/blob/master/ina/qosSystemConfig.go#L99	Entered ResetSystemPolicy
+2025-11-25T04:09:00.186506Z	info	bulldozer/blob/master/nxfirest/nxfirest.go#L739	req:Get Request URL is:http://127.0.0.1:8080/api_local/mo/sys/ipqos/queuing/policy/in/sys/pmap.json 
+
+2025-11-25T04:09:00.187478Z	info	dolphin/blob/master/ina/qosSystemConfig.go#L165	System Policy sys/ipqos/queuing/policy/in/sys/pmap doesn't exist on switch, no reset needed...
+2025-11-25T04:09:00.187504Z	info	dolphin/blob/master/ina/qosSystemConfig.go#L99	Entered ResetSystemPolicy
+2025-11-25T04:09:00.187535Z	info	bulldozer/blob/master/nxfirest/nxfirest.go#L739	req:Get Request URL is:http://127.0.0.1:8080/api_local/mo/sys/ipqos/queuing/policy/out/sys/pmap.json 
+
+2025-11-25T04:09:00.188466Z	info	dolphin/blob/master/ina/qosSystemConfig.go#L165	System Policy sys/ipqos/queuing/policy/out/sys/pmap doesn't exist on switch, no reset needed...
+2025-11-25T04:09:00.188519Z	info	bulldozer/blob/master/nxfirest/nxfirest.go#L722	req:URL is:http://127.0.0.1:8080/api_local/mo/sys/ipqos/queuing/p/name-system_q_out_policy/cmap-c-out-8q-q4/setBW.json?rsp-subtree=sync PostData:{"ipqosSetBW":{"attributes":{"val":"0","dn":"sys/ipqos/queuing/p/name-system_q_out_policy/cmap-c-out-8q-q4/setBW"}}}
+
+2025-11-25T04:09:00.196906Z	info	bulldozer/blob/master/nxfirest/nxfirest.go#L713	msg:SUCCESS
+2025-11-25T04:09:00.196958Z	info	dolphin/blob/master/ina/qosSystemConfig.go#L1286	configuring 5 class...
+2025-11-25T04:09:00.196976Z	info	dolphin/blob/master/ina/qosSystemConfig.go#L385	Entered configureClassInPolicy for system_q_out_policy ,class c-out-8q-q5
+2025-11-25T04:09:00.196993Z	info	dolphin/blob/master/ina/qosSystemConfig.go#L99	Entered ResetSystemPolicy
+2025-11-25T04:09:00.197004Z	info	dolphin/blob/master/ina/qosSystemConfig.go#L99	Entered ResetSystemPolicy
+2025-11-25T04:09:00.197026Z	info	bulldozer/blob/master/nxfirest/nxfirest.go#L739	req:Get Request URL is:http://127.0.0.1:8080/api_local/mo/sys/ipqos/queuing/policy/in/sys/pmap.json 
+
+2025-11-25T04:09:00.198208Z	info	dolphin/blob/master/ina/qosSystemConfig.go#L165	System Policy sys/ipqos/queuing/policy/in/sys/pmap doesn't exist on switch, no reset needed...
+2025-11-25T04:09:00.198238Z	info	dolphin/blob/master/ina/qosSystemConfig.go#L99	Entered ResetSystemPolicy
+2025-11-25T04:09:00.198280Z	info	bulldozer/blob/master/nxfirest/nxfirest.go#L739	req:Get Request URL is:http://127.0.0.1:8080/api_local/mo/sys/ipqos/queuing/policy/out/sys/pmap.json 
+
+2025-11-25T04:09:00.199281Z	info	dolphin/blob/master/ina/qosSystemConfig.go#L165	System Policy sys/ipqos/queuing/policy/out/sys/pmap doesn't exist on switch, no reset needed...
+2025-11-25T04:09:00.199307Z	info	dolphin/blob/master/ina/qosSystemConfig.go#L338	Entered modifyPolicyMap for system_q_out_policy
+2025-11-25T04:09:00.199338Z	info	bulldozer/blob/master/nxfirest/nxfirest.go#L722	req:URL is:http://127.0.0.1:8080/api_local/mo/sys/ipqos/queuing/p/name-system_q_out_policy.json?rsp-subtree=sync PostData:{"ipqosPMapInst":{"attributes":{"name":"system_q_out_policy","dn":"sys/ipqos/queuing/p/name-system_q_out_policy"}}}
+
+2025-11-25T04:09:00.202038Z	info	bulldozer/blob/master/nxfirest/nxfirest.go#L713	msg:SUCCESS
+2025-11-25T04:09:00.202097Z	info	bulldozer/blob/master/nxfirest/nxfirest.go#L722	req:URL is:http://127.0.0.1:8080/api_local/mo/sys/ipqos/queuing/p/name-system_q_out_policy/cmap-c-out-8q-q5.json?rsp-subtree=sync PostData:{"ipqosMatchCMap":{"attributes":{"name":"c-out-8q-q5","userSetBit":"1","dn":"sys/ipqos/queuing/p/name-system_q_out_policy/cmap-c-out-8q-q5"}}}
+
+2025-11-25T04:09:00.210845Z	info	bulldozer/blob/master/nxfirest/nxfirest.go#L713	msg:SUCCESS
+2025-11-25T04:09:00.210899Z	info	dolphin/blob/master/ina/qosSystemConfig.go#L455	Entered configureClassBandwidth for system_q_out_policy ,class c-out-8q-q5
+2025-11-25T04:09:00.210927Z	info	bulldozer/blob/master/nxfirest/nxfirest.go#L739	req:Get Request URL is:http://127.0.0.1:8080/api_local/mo/sys/ipqos/queuing/p/name-system_q_out_policy/cmap-c-out-8q-q5/setBW.json 
+
+2025-11-25T04:09:00.212118Z	info	dolphin/blob/master/ina/qosSystemConfig.go#L99	Entered ResetSystemPolicy
+2025-11-25T04:09:00.212155Z	info	dolphin/blob/master/ina/qosSystemConfig.go#L99	Entered ResetSystemPolicy
+2025-11-25T04:09:00.212188Z	info	bulldozer/blob/master/nxfirest/nxfirest.go#L739	req:Get Request URL is:http://127.0.0.1:8080/api_local/mo/sys/ipqos/queuing/policy/in/sys/pmap.json 
+
+2025-11-25T04:09:00.213206Z	info	dolphin/blob/master/ina/qosSystemConfig.go#L165	System Policy sys/ipqos/queuing/policy/in/sys/pmap doesn't exist on switch, no reset needed...
+2025-11-25T04:09:00.213232Z	info	dolphin/blob/master/ina/qosSystemConfig.go#L99	Entered ResetSystemPolicy
+2025-11-25T04:09:00.213253Z	info	bulldozer/blob/master/nxfirest/nxfirest.go#L739	req:Get Request URL is:http://127.0.0.1:8080/api_local/mo/sys/ipqos/queuing/policy/out/sys/pmap.json 
+
+2025-11-25T04:09:00.214239Z	info	dolphin/blob/master/ina/qosSystemConfig.go#L165	System Policy sys/ipqos/queuing/policy/out/sys/pmap doesn't exist on switch, no reset needed...
+2025-11-25T04:09:00.214317Z	info	bulldozer/blob/master/nxfirest/nxfirest.go#L722	req:URL is:http://127.0.0.1:8080/api_local/mo/sys/ipqos/queuing/p/name-system_q_out_policy/cmap-c-out-8q-q5/setBW.json?rsp-subtree=sync PostData:{"ipqosSetBW":{"attributes":{"val":"0","dn":"sys/ipqos/queuing/p/name-system_q_out_policy/cmap-c-out-8q-q5/setBW"}}}
+
+2025-11-25T04:09:00.223114Z	info	bulldozer/blob/master/nxfirest/nxfirest.go#L713	msg:SUCCESS
+2025-11-25T04:09:00.223167Z	info	dolphin/blob/master/ina/qosSystemConfig.go#L1286	configuring 6 class...
+2025-11-25T04:09:00.223185Z	info	dolphin/blob/master/ina/qosSystemConfig.go#L385	Entered configureClassInPolicy for system_q_out_policy ,class c-out-8q-q6
+2025-11-25T04:09:00.223202Z	info	dolphin/blob/master/ina/qosSystemConfig.go#L99	Entered ResetSystemPolicy
+2025-11-25T04:09:00.223212Z	info	dolphin/blob/master/ina/qosSystemConfig.go#L99	Entered ResetSystemPolicy
+2025-11-25T04:09:00.223237Z	info	bulldozer/blob/master/nxfirest/nxfirest.go#L739	req:Get Request URL is:http://127.0.0.1:8080/api_local/mo/sys/ipqos/queuing/policy/in/sys/pmap.json 
+
+2025-11-25T04:09:00.224377Z	info	dolphin/blob/master/ina/qosSystemConfig.go#L165	System Policy sys/ipqos/queuing/policy/in/sys/pmap doesn't exist on switch, no reset needed...
+2025-11-25T04:09:00.224416Z	info	dolphin/blob/master/ina/qosSystemConfig.go#L99	Entered ResetSystemPolicy
+2025-11-25T04:09:00.224440Z	info	bulldozer/blob/master/nxfirest/nxfirest.go#L739	req:Get Request URL is:http://127.0.0.1:8080/api_local/mo/sys/ipqos/queuing/policy/out/sys/pmap.json 
+
+2025-11-25T04:09:00.225440Z	info	dolphin/blob/master/ina/qosSystemConfig.go#L165	System Policy sys/ipqos/queuing/policy/out/sys/pmap doesn't exist on switch, no reset needed...
+2025-11-25T04:09:00.225472Z	info	dolphin/blob/master/ina/qosSystemConfig.go#L338	Entered modifyPolicyMap for system_q_out_policy
+2025-11-25T04:09:00.225501Z	info	bulldozer/blob/master/nxfirest/nxfirest.go#L722	req:URL is:http://127.0.0.1:8080/api_local/mo/sys/ipqos/queuing/p/name-system_q_out_policy.json?rsp-subtree=sync PostData:{"ipqosPMapInst":{"attributes":{"name":"system_q_out_policy","dn":"sys/ipqos/queuing/p/name-system_q_out_policy"}}}
+
+2025-11-25T04:09:00.228123Z	info	bulldozer/blob/master/nxfirest/nxfirest.go#L713	msg:SUCCESS
+2025-11-25T04:09:00.228183Z	info	bulldozer/blob/master/nxfirest/nxfirest.go#L722	req:URL is:http://127.0.0.1:8080/api_local/mo/sys/ipqos/queuing/p/name-system_q_out_policy/cmap-c-out-8q-q6.json?rsp-subtree=sync PostData:{"ipqosMatchCMap":{"attributes":{"name":"c-out-8q-q6","userSetBit":"1","dn":"sys/ipqos/queuing/p/name-system_q_out_policy/cmap-c-out-8q-q6"}}}
+
+2025-11-25T04:09:00.236733Z	info	bulldozer/blob/master/nxfirest/nxfirest.go#L713	msg:SUCCESS
+2025-11-25T04:09:00.236790Z	info	dolphin/blob/master/ina/qosSystemConfig.go#L455	Entered configureClassBandwidth for system_q_out_policy ,class c-out-8q-q6
+2025-11-25T04:09:00.236821Z	info	bulldozer/blob/master/nxfirest/nxfirest.go#L739	req:Get Request URL is:http://127.0.0.1:8080/api_local/mo/sys/ipqos/queuing/p/name-system_q_out_policy/cmap-c-out-8q-q6/setBW.json 
+
+2025-11-25T04:09:00.237983Z	info	dolphin/blob/master/ina/qosSystemConfig.go#L99	Entered ResetSystemPolicy
+2025-11-25T04:09:00.238020Z	info	dolphin/blob/master/ina/qosSystemConfig.go#L99	Entered ResetSystemPolicy
+2025-11-25T04:09:00.238050Z	info	bulldozer/blob/master/nxfirest/nxfirest.go#L739	req:Get Request URL is:http://127.0.0.1:8080/api_local/mo/sys/ipqos/queuing/policy/in/sys/pmap.json 
+
+2025-11-25T04:09:00.239006Z	info	dolphin/blob/master/ina/qosSystemConfig.go#L165	System Policy sys/ipqos/queuing/policy/in/sys/pmap doesn't exist on switch, no reset needed...
+2025-11-25T04:09:00.239039Z	info	dolphin/blob/master/ina/qosSystemConfig.go#L99	Entered ResetSystemPolicy
+2025-11-25T04:09:00.239064Z	info	bulldozer/blob/master/nxfirest/nxfirest.go#L739	req:Get Request URL is:http://127.0.0.1:8080/api_local/mo/sys/ipqos/queuing/policy/out/sys/pmap.json 
+
+2025-11-25T04:09:00.240030Z	info	dolphin/blob/master/ina/qosSystemConfig.go#L165	System Policy sys/ipqos/queuing/policy/out/sys/pmap doesn't exist on switch, no reset needed...
+2025-11-25T04:09:00.240077Z	info	bulldozer/blob/master/nxfirest/nxfirest.go#L722	req:URL is:http://127.0.0.1:8080/api_local/mo/sys/ipqos/queuing/p/name-system_q_out_policy/cmap-c-out-8q-q6/setBW.json?rsp-subtree=sync PostData:{"ipqosSetBW":{"attributes":{"val":"0","dn":"sys/ipqos/queuing/p/name-system_q_out_policy/cmap-c-out-8q-q6/setBW"}}}
+
+2025-11-25T04:09:00.248808Z	info	bulldozer/blob/master/nxfirest/nxfirest.go#L713	msg:SUCCESS
+2025-11-25T04:09:00.248865Z	info	dolphin/blob/master/ina/qosSystemConfig.go#L1286	configuring 7 class...
+2025-11-25T04:09:00.248883Z	info	dolphin/blob/master/ina/qosSystemConfig.go#L385	Entered configureClassInPolicy for system_q_out_policy ,class c-out-8q-q7
+2025-11-25T04:09:00.248896Z	info	dolphin/blob/master/ina/qosSystemConfig.go#L99	Entered ResetSystemPolicy
+2025-11-25T04:09:00.248906Z	info	dolphin/blob/master/ina/qosSystemConfig.go#L99	Entered ResetSystemPolicy
+2025-11-25T04:09:00.248928Z	info	bulldozer/blob/master/nxfirest/nxfirest.go#L739	req:Get Request URL is:http://127.0.0.1:8080/api_local/mo/sys/ipqos/queuing/policy/in/sys/pmap.json 
+
+2025-11-25T04:09:00.250362Z	info	dolphin/blob/master/ina/qosSystemConfig.go#L165	System Policy sys/ipqos/queuing/policy/in/sys/pmap doesn't exist on switch, no reset needed...
+2025-11-25T04:09:00.250401Z	info	dolphin/blob/master/ina/qosSystemConfig.go#L99	Entered ResetSystemPolicy
+2025-11-25T04:09:00.250431Z	info	bulldozer/blob/master/nxfirest/nxfirest.go#L739	req:Get Request URL is:http://127.0.0.1:8080/api_local/mo/sys/ipqos/queuing/policy/out/sys/pmap.json 
+
+2025-11-25T04:09:00.251655Z	info	dolphin/blob/master/ina/qosSystemConfig.go#L165	System Policy sys/ipqos/queuing/policy/out/sys/pmap doesn't exist on switch, no reset needed...
+2025-11-25T04:09:00.251692Z	info	dolphin/blob/master/ina/qosSystemConfig.go#L338	Entered modifyPolicyMap for system_q_out_policy
+2025-11-25T04:09:00.251727Z	info	bulldozer/blob/master/nxfirest/nxfirest.go#L722	req:URL is:http://127.0.0.1:8080/api_local/mo/sys/ipqos/queuing/p/name-system_q_out_policy.json?rsp-subtree=sync PostData:{"ipqosPMapInst":{"attributes":{"name":"system_q_out_policy","dn":"sys/ipqos/queuing/p/name-system_q_out_policy"}}}
+
+2025-11-25T04:09:00.254455Z	info	bulldozer/blob/master/nxfirest/nxfirest.go#L713	msg:SUCCESS
+2025-11-25T04:09:00.254514Z	info	bulldozer/blob/master/nxfirest/nxfirest.go#L722	req:URL is:http://127.0.0.1:8080/api_local/mo/sys/ipqos/queuing/p/name-system_q_out_policy/cmap-c-out-8q-q7.json?rsp-subtree=sync PostData:{"ipqosMatchCMap":{"attributes":{"name":"c-out-8q-q7","userSetBit":"1","dn":"sys/ipqos/queuing/p/name-system_q_out_policy/cmap-c-out-8q-q7"}}}
+
+2025-11-25T04:09:00.263149Z	info	bulldozer/blob/master/nxfirest/nxfirest.go#L713	msg:SUCCESS
+2025-11-25T04:09:00.263201Z	info	dolphin/blob/master/ina/qosSystemConfig.go#L455	Entered configureClassBandwidth for system_q_out_policy ,class c-out-8q-q7
+2025-11-25T04:09:00.263231Z	info	bulldozer/blob/master/nxfirest/nxfirest.go#L739	req:Get Request URL is:http://127.0.0.1:8080/api_local/mo/sys/ipqos/queuing/p/name-system_q_out_policy/cmap-c-out-8q-q7/setBW.json 
+
+2025-11-25T04:09:00.264368Z	info	dolphin/blob/master/ina/qosSystemConfig.go#L99	Entered ResetSystemPolicy
+2025-11-25T04:09:00.264408Z	info	dolphin/blob/master/ina/qosSystemConfig.go#L99	Entered ResetSystemPolicy
+2025-11-25T04:09:00.264438Z	info	bulldozer/blob/master/nxfirest/nxfirest.go#L739	req:Get Request URL is:http://127.0.0.1:8080/api_local/mo/sys/ipqos/queuing/policy/in/sys/pmap.json 
+
+2025-11-25T04:09:00.265413Z	info	dolphin/blob/master/ina/qosSystemConfig.go#L165	System Policy sys/ipqos/queuing/policy/in/sys/pmap doesn't exist on switch, no reset needed...
+2025-11-25T04:09:00.265444Z	info	dolphin/blob/master/ina/qosSystemConfig.go#L99	Entered ResetSystemPolicy
+2025-11-25T04:09:00.265467Z	info	bulldozer/blob/master/nxfirest/nxfirest.go#L739	req:Get Request URL is:http://127.0.0.1:8080/api_local/mo/sys/ipqos/queuing/policy/out/sys/pmap.json 
+
+2025-11-25T04:09:00.266424Z	info	dolphin/blob/master/ina/qosSystemConfig.go#L165	System Policy sys/ipqos/queuing/policy/out/sys/pmap doesn't exist on switch, no reset needed...
+2025-11-25T04:09:00.266466Z	info	bulldozer/blob/master/nxfirest/nxfirest.go#L722	req:URL is:http://127.0.0.1:8080/api_local/mo/sys/ipqos/queuing/p/name-system_q_out_policy/cmap-c-out-8q-q7/setBW.json?rsp-subtree=sync PostData:{"ipqosSetBW":{"attributes":{"val":"0","dn":"sys/ipqos/queuing/p/name-system_q_out_policy/cmap-c-out-8q-q7/setBW"}}}
+
+2025-11-25T04:09:00.275004Z	info	bulldozer/blob/master/nxfirest/nxfirest.go#L713	msg:SUCCESS
+2025-11-25T04:09:00.277169Z	info	dolphin/blob/master/ina/qosSystemConfig.go#L1307	ConfigurePolicyMap: re-checked, have 8 classes
+2025-11-25T04:09:00.277212Z	info	dolphin/blob/master/ina/qosSystemConfig.go#L1195	Entered ConfigurePolicyMap for system_nq_policy ,with 0 classes.
+2025-11-25T04:09:00.277227Z	info	dolphin/blob/master/ina/qosSystemConfig.go#L338	Entered modifyPolicyMap for system_nq_policy
+2025-11-25T04:09:00.277258Z	info	bulldozer/blob/master/nxfirest/nxfirest.go#L722	req:URL is:http://127.0.0.1:8080/api_local/mo/sys/ipqos/nw/p/name-system_nq_policy.json?rsp-subtree=sync PostData:{"ipqosPMapInst":{"attributes":{"name":"system_nq_policy","dn":"sys/ipqos/nw/p/name-system_nq_policy"}}}
+
+2025-11-25T04:09:00.286567Z	info	bulldozer/blob/master/nxfirest/nxfirest.go#L713	msg:SUCCESS
+2025-11-25T04:09:00.288280Z	info	dolphin/blob/master/ina/qosSystemConfig.go#L1324	Entered ConfigureClassMap
+2025-11-25T04:09:00.288350Z	info	bulldozer/blob/master/nxfirest/nxfirest.go#L739	req:Get Request URL is:http://127.0.0.1:8080/api_local/node/class/ipqosCMapInst.json 
+
+2025-11-25T04:09:00.289695Z	info	dolphin/blob/master/ina/qosSystemConfig.go#L338	Entered modifyPolicyMap for system_qos_policy
+2025-11-25T04:09:00.289779Z	info	bulldozer/blob/master/nxfirest/nxfirest.go#L722	req:URL is:http://127.0.0.1:8080/api_local/mo/sys/ipqos/dflt/p/name-system_qos_policy.json?rsp-subtree=sync PostData:{"ipqosPMapInst":{"attributes":{"name":"system_qos_policy","dn":"sys/ipqos/dflt/p/name-system_qos_policy"}}}
+
+2025-11-25T04:09:00.299505Z	info	bulldozer/blob/master/nxfirest/nxfirest.go#L713	msg:SUCCESS
+2025-11-25T04:09:00.299565Z	info	dolphin/blob/master/ina/qosSystemConfig.go#L1517	Entered ConfigureSystemQos
+2025-11-25T04:09:00.299579Z	info	dolphin/blob/master/ina/qosSystemConfig.go#L1324	Entered ConfigureClassMap
+2025-11-25T04:09:00.299614Z	info	bulldozer/blob/master/nxfirest/nxfirest.go#L739	req:Get Request URL is:http://127.0.0.1:8080/api_local/node/class/ipqosCMapInst.json 
+
+2025-11-25T04:09:00.301118Z	info	dolphin/blob/master/ina/qosSystemConfig.go#L1472	Entered HandlePolicyMap
+2025-11-25T04:09:00.301167Z	info	dolphin/blob/master/ina/qosSystemConfig.go#L1195	Entered ConfigurePolicyMap for system_q_in_policy ,with 0 classes.
+2025-11-25T04:09:00.301187Z	info	dolphin/blob/master/ina/qosSystemConfig.go#L338	Entered modifyPolicyMap for system_q_in_policy
+2025-11-25T04:09:00.301217Z	info	bulldozer/blob/master/nxfirest/nxfirest.go#L722	req:URL is:http://127.0.0.1:8080/api_local/mo/sys/ipqos/queuing/p/name-system_q_in_policy.json?rsp-subtree=sync PostData:{"ipqosPMapInst":{"attributes":{"name":"system_q_in_policy","dn":"sys/ipqos/queuing/p/name-system_q_in_policy"}}}
+
+2025-11-25T04:09:00.304752Z	info	bulldozer/blob/master/nxfirest/nxfirest.go#L713	msg:SUCCESS
+2025-11-25T04:09:00.306566Z	info	dolphin/blob/master/ina/qosSystemConfig.go#L1195	Entered ConfigurePolicyMap for system_q_out_policy ,with 0 classes.
+2025-11-25T04:09:00.306620Z	info	dolphin/blob/master/ina/qosSystemConfig.go#L338	Entered modifyPolicyMap for system_q_out_policy
+2025-11-25T04:09:00.306662Z	info	bulldozer/blob/master/nxfirest/nxfirest.go#L722	req:URL is:http://127.0.0.1:8080/api_local/mo/sys/ipqos/queuing/p/name-system_q_out_policy.json?rsp-subtree=sync PostData:{"ipqosPMapInst":{"attributes":{"name":"system_q_out_policy","dn":"sys/ipqos/queuing/p/name-system_q_out_policy"}}}
+
+2025-11-25T04:09:00.310194Z	info	bulldozer/blob/master/nxfirest/nxfirest.go#L713	msg:SUCCESS
+2025-11-25T04:09:00.315021Z	error	dolphin/blob/master/ina/qosDiscovery.go#L121	Error while converting BW Value to INT! BW Value:0
+2025-11-25T04:09:00.316860Z	error	dolphin/blob/master/ina/qosDiscovery.go#L121	Error while converting BW Value to INT! BW Value:0
+2025-11-25T04:09:00.318636Z	error	dolphin/blob/master/ina/qosDiscovery.go#L121	Error while converting BW Value to INT! BW Value:0
+2025-11-25T04:09:00.320443Z	error	dolphin/blob/master/ina/qosDiscovery.go#L121	Error while converting BW Value to INT! BW Value:0
+2025-11-25T04:09:00.322283Z	error	dolphin/blob/master/ina/qosDiscovery.go#L121	Error while converting BW Value to INT! BW Value:0
+2025-11-25T04:09:00.324204Z	error	dolphin/blob/master/ina/qosDiscovery.go#L121	Error while converting BW Value to INT! BW Value:0
+2025-11-25T04:09:00.326037Z	error	dolphin/blob/master/ina/qosDiscovery.go#L121	Error while converting BW Value to INT! BW Value:0
+2025-11-25T04:09:00.327842Z	error	dolphin/blob/master/ina/qosDiscovery.go#L121	Error while converting BW Value to INT! BW Value:0
+2025-11-25T04:09:00.330444Z	info	dolphin/blob/master/ina/qosSystemConfig.go#L1266	ConfigurePolicyMap: system_q_out_policy currently has 8 classes
+2025-11-25T04:09:00.330478Z	info	dolphin/blob/master/ina/qosSystemConfig.go#L1195	Entered ConfigurePolicyMap for system_nq_policy ,with 0 classes.
+2025-11-25T04:09:00.330494Z	info	dolphin/blob/master/ina/qosSystemConfig.go#L338	Entered modifyPolicyMap for system_nq_policy
+2025-11-25T04:09:00.330523Z	info	bulldozer/blob/master/nxfirest/nxfirest.go#L722	req:URL is:http://127.0.0.1:8080/api_local/mo/sys/ipqos/nw/p/name-system_nq_policy.json?rsp-subtree=sync PostData:{"ipqosPMapInst":{"attributes":{"name":"system_nq_policy","dn":"sys/ipqos/nw/p/name-system_nq_policy"}}}
+
+2025-11-25T04:09:00.333649Z	info	bulldozer/blob/master/nxfirest/nxfirest.go#L713	msg:SUCCESS
+2025-11-25T04:09:00.334891Z	info	dolphin/blob/master/ina/qosSystemConfig.go#L1563	Entered ApplySystemPolicy
+2025-11-25T04:09:00.334920Z	info	dolphin/blob/master/ina/qosSystemConfig.go#L189	Entered createSystemPolicy
+2025-11-25T04:09:00.334996Z	info	bulldozer/blob/master/nxfirest/nxfirest.go#L722	req:URL is:http://127.0.0.1:8080/api_local/mo/sys/ipqos/dflt/policy/in/sys.json?rsp-subtree=sync PostData:{"ipqosSystem":{"attributes":{"dn":"sys/ipqos/dflt/policy/in/sys"}}}
+
+2025-11-25T04:09:00.337960Z	info	bulldozer/blob/master/nxfirest/nxfirest.go#L713	msg:SUCCESS
+2025-11-25T04:09:00.338051Z	info	bulldozer/blob/master/nxfirest/nxfirest.go#L722	req:URL is:http://127.0.0.1:8080/api_local/mo/sys/ipqos/dflt/policy/in/sys/pmap.json?rsp-subtree=sync PostData:{"ipqosInst":{"attributes":{"name":"system_qos_policy","dn":"sys/ipqos/dflt/policy/in/sys/pmap"}}}
+
+2025-11-25T04:09:00.387279Z	info	bulldozer/blob/master/nxfirest/nxfirest.go#L713	msg:SUCCESS
+2025-11-25T04:09:00.387357Z	info	dolphin/blob/master/ina/qosSystemConfig.go#L189	Entered createSystemPolicy
+2025-11-25T04:09:00.387405Z	info	bulldozer/blob/master/nxfirest/nxfirest.go#L722	req:URL is:http://127.0.0.1:8080/api_local/mo/sys/ipqos/nw/policy/in/sys.json?rsp-subtree=sync PostData:{"ipqosSystem":{"attributes":{"dn":"sys/ipqos/nw/policy/in/sys"}}}
+
+2025-11-25T04:09:00.390721Z	info	bulldozer/blob/master/nxfirest/nxfirest.go#L713	msg:SUCCESS
+2025-11-25T04:09:00.390779Z	info	bulldozer/blob/master/nxfirest/nxfirest.go#L722	req:URL is:http://127.0.0.1:8080/api_local/mo/sys/ipqos/nw/policy/in/sys/pmap.json?rsp-subtree=sync PostData:{"ipqosInst":{"attributes":{"name":"system_nq_policy","dn":"sys/ipqos/nw/policy/in/sys/pmap"}}}
+
+2025-11-25T04:09:00.403416Z	info	bulldozer/blob/master/nxfirest/nxfirest.go#L713	msg:resp failed: 400 Bad Request Policy-map system_nq_policy has no class-maps defined
+2025-11-25T04:09:00.403470Z	error	dolphin/blob/master/ina/qosSystemConfig.go#L212	ipqosInst system_nq_policy MO create failed on NXOS! Policy-map system_nq_policy has no class-maps defined
+2025-11-25T04:09:00.403486Z	error	dolphin/blob/master/ina/qosSystemConfig.go#L1577	ApplySystemPolicy: ipqosInst system_nq_policy MO create failed on NXOS! Policy-map system_nq_policy has no class-maps defined
+2025-11-25T04:09:00.403498Z	error	dolphin/blob/master/ina/qosConfig.go#L193	configureQosClasses: ipqosInst system_nq_policy MO create failed on NXOS! Policy-map system_nq_policy has no class-maps defined
+2025-11-25T04:09:00.403517Z	error	dolphin/blob/master/ina/qosConfig.go#L51	replayQosConfigs-configure: ipqosInst system_nq_policy MO create failed on NXOS! Policy-map system_nq_policy has no class-maps defined
+2025-11-25T04:09:00.403528Z	error	dolphin/blob/master/ina/replayDeviceMos.go#L414	Error configuring QoS classes	{"error": "ipqosInst system_nq_policy MO create failed on NXOS! Policy-map system_nq_policy has no class-maps defined"}
+2025-11-25T04:09:00.403544Z	info	dolphin/blob/master/ina/replayDeviceMos.go#L382	Replay start for MO sw.BreakoutPort
+2025-11-25T04:09:00.403574Z	error	dolphin/blob/master/ina/replayDeviceMos.go#L253	Error in retrieve from DB 	{"error": "bucket sw.BreakoutPort not found"}
+2025-11-25T04:09:00.403601Z	info	dolphin/blob/master/ina/replayDeviceMos.go#L391	Replay end: Replayed 0 sw.BreakoutPort MOs in 29.271µs
+2025-11-25T04:09:00.403613Z	info	dolphin/blob/master/ina/replayDeviceMos.go#L382	Replay start for MO localmgmt.ServerInfo
+2025-11-25T04:09:00.403624Z	error	dolphin/blob/master/ina/replayDeviceMos.go#L253	Error in retrieve from DB 	{"error": "bucket localmgmt.ServerInfo not found"}
+2025-11-25T04:09:00.403643Z	info	dolphin/blob/master/ina/replayDeviceMos.go#L391	Replay end: Replayed 0 localmgmt.ServerInfo MOs in 19.734µs
+2025-11-25T04:09:00.403656Z	warn	dolphin/blob/master/ina/replayDeviceMos.go#L425	Error while fetching sw vlan mo from boltDb	{"error": "bucket sw.Vlan not found"}
+2025-11-25T04:09:00.403668Z	info	dolphin/blob/master/ina/vlanConfig.go#L56	Entered handleVlans, No. of VLANs: 0
+2025-11-25T04:09:00.403729Z	info	dolphin/blob/master/utils/utils.go#L550	Running under namespace restrictions
+2025-11-25T04:09:00.403752Z	info	dolphin/blob/master/ina/vlanConfig.go#L337	Configuring IGMP through REST for 0 VLANs
+2025-11-25T04:09:00.403774Z	info	dolphin/blob/master/ina/replayDeviceMos.go#L382	Replay start for MO sw.Vsan
+2025-11-25T04:09:00.403787Z	error	dolphin/blob/master/ina/replayDeviceMos.go#L253	Error in retrieve from DB 	{"error": "bucket sw.Vsan not found"}
+2025-11-25T04:09:00.403800Z	info	dolphin/blob/master/ina/replayDeviceMos.go#L391	Replay end: Replayed 0 sw.Vsan MOs in 13.62µs
+2025-11-25T04:09:00.403811Z	info	dolphin/blob/master/ina/replayDeviceMos.go#L382	Replay start for MO sw.PortChannel
+2025-11-25T04:09:00.403821Z	error	dolphin/blob/master/ina/replayDeviceMos.go#L253	Error in retrieve from DB 	{"error": "bucket sw.PortChannel not found"}
+2025-11-25T04:09:00.403833Z	info	dolphin/blob/master/ina/replayDeviceMos.go#L391	Replay end: Replayed 0 sw.PortChannel MOs in 12.234µs
+2025-11-25T04:09:00.403843Z	info	dolphin/blob/master/ina/replayDeviceMos.go#L382	Replay start for MO sw.FcPortChannel
+2025-11-25T04:09:00.403855Z	error	dolphin/blob/master/ina/replayDeviceMos.go#L253	Error in retrieve from DB 	{"error": "bucket sw.FcPortChannel not found"}
+2025-11-25T04:09:00.403866Z	info	dolphin/blob/master/ina/replayDeviceMos.go#L391	Replay end: Replayed 0 sw.FcPortChannel MOs in 11.927µs
+2025-11-25T04:09:00.403878Z	info	dolphin/blob/master/ina/replayDeviceMos.go#L382	Replay start for MO sw.FcPort
+2025-11-25T04:09:00.403895Z	error	dolphin/blob/master/ina/replayDeviceMos.go#L253	Error in retrieve from DB 	{"error": "bucket sw.FcPort not found"}
+2025-11-25T04:09:00.403923Z	info	dolphin/blob/master/ina/replayDeviceMos.go#L391	Replay end: Replayed 0 sw.FcPort MOs in 28.735µs
+2025-11-25T04:09:00.403935Z	info	dolphin/blob/master/ina/replayDeviceMos.go#L382	Replay start for MO sw.EthQosPolicy
+2025-11-25T04:09:00.403946Z	error	dolphin/blob/master/ina/replayDeviceMos.go#L253	Error in retrieve from DB 	{"error": "bucket sw.EthQosPolicy not found"}
+2025-11-25T04:09:00.403956Z	info	dolphin/blob/master/ina/replayDeviceMos.go#L391	Replay end: Replayed 0 sw.EthQosPolicy MOs in 11.115µs
+2025-11-25T04:09:00.403967Z	error	dolphin/blob/master/ina/replayDeviceMos.go#L253	Error in retrieve from DB 	{"error": "bucket sw.EtherPort not found"}
+2025-11-25T04:09:00.403978Z	info	dolphin/blob/master/ina/replayDeviceMos.go#L366	Replay start for MO sw.EtherPort
+2025-11-25T04:09:00.403988Z	info	dolphin/blob/master/ina/replayDeviceMos.go#L375	Replay end: Replayed 0 sw.EtherPort MOs in 104ns
+2025-11-25T04:09:00.403998Z	error	dolphin/blob/master/ina/replayDeviceMos.go#L253	Error in retrieve from DB 	{"error": "bucket sw.BackplanePort not found"}
+2025-11-25T04:09:00.404014Z	info	dolphin/blob/master/ina/replayDeviceMos.go#L366	Replay start for MO sw.BackplanePort
+2025-11-25T04:09:00.404026Z	info	dolphin/blob/master/ina/replayDeviceMos.go#L375	Replay end: Replayed 0 sw.BackplanePort MOs in 89ns
+2025-11-25T04:09:00.404035Z	info	dolphin/blob/master/ina/replayDeviceMos.go#L382	Replay start for MO sw.Vethernet
+2025-11-25T04:09:00.404053Z	error	dolphin/blob/master/ina/replayDeviceMos.go#L253	Error in retrieve from DB 	{"error": "bucket sw.Vethernet not found"}
+2025-11-25T04:09:00.404065Z	info	dolphin/blob/master/ina/replayDeviceMos.go#L391	Replay end: Replayed 0 sw.Vethernet MOs in 18.861µs
+2025-11-25T04:09:00.404075Z	info	dolphin/blob/master/ina/replayDeviceMos.go#L382	Replay start for MO sw.Vfc
+2025-11-25T04:09:00.404086Z	error	dolphin/blob/master/ina/replayDeviceMos.go#L253	Error in retrieve from DB 	{"error": "bucket sw.Vfc not found"}
+2025-11-25T04:09:00.404097Z	info	dolphin/blob/master/ina/replayDeviceMos.go#L391	Replay end: Replayed 0 sw.Vfc MOs in 11.898µs
+2025-11-25T04:09:00.404108Z	info	dolphin/blob/master/ina/replayDeviceMos.go#L382	Replay start for MO sw.SpanSession
+2025-11-25T04:09:00.404118Z	error	dolphin/blob/master/ina/replayDeviceMos.go#L253	Error in retrieve from DB 	{"error": "bucket sw.SpanSession not found"}
+2025-11-25T04:09:00.404130Z	info	dolphin/blob/master/ina/replayDeviceMos.go#L391	Replay end: Replayed 0 sw.SpanSession MOs in 12.217µs
+2025-11-25T04:09:00.404140Z	info	dolphin/blob/master/ina/replayDeviceMos.go#L382	Replay start for MO sw.Dns
+2025-11-25T04:09:00.404150Z	error	dolphin/blob/master/ina/replayDeviceMos.go#L253	Error in retrieve from DB 	{"error": "bucket sw.Dns not found"}
+2025-11-25T04:09:00.404161Z	info	dolphin/blob/master/ina/replayDeviceMos.go#L391	Replay end: Replayed 0 sw.Dns MOs in 11.051µs
+2025-11-25T04:09:00.404170Z	info	dolphin/blob/master/ina/replayDeviceMos.go#L382	Replay start for MO sw.DnsSearchDomain
+2025-11-25T04:09:00.404180Z	error	dolphin/blob/master/ina/replayDeviceMos.go#L253	Error in retrieve from DB 	{"error": "bucket sw.DnsSearchDomain not found"}
+2025-11-25T04:09:00.404192Z	info	dolphin/blob/master/ina/replayDeviceMos.go#L391	Replay end: Replayed 0 sw.DnsSearchDomain MOs in 12.258µs
+2025-11-25T04:09:00.404201Z	info	dolphin/blob/master/ina/replayDeviceMos.go#L382	Replay start for MO sw.Timezone
+2025-11-25T04:09:00.404211Z	error	dolphin/blob/master/ina/replayDeviceMos.go#L253	Error in retrieve from DB 	{"error": "bucket sw.Timezone not found"}
+2025-11-25T04:09:00.404222Z	info	dolphin/blob/master/ina/replayDeviceMos.go#L391	Replay end: Replayed 0 sw.Timezone MOs in 10.745µs
+2025-11-25T04:09:00.404232Z	info	dolphin/blob/master/ina/replayDeviceMos.go#L382	Replay start for MO sw.Syslog
+2025-11-25T04:09:00.404242Z	error	dolphin/blob/master/ina/replayDeviceMos.go#L253	Error in retrieve from DB 	{"error": "bucket sw.Syslog not found"}
+2025-11-25T04:09:00.404257Z	info	dolphin/blob/master/ina/replayDeviceMos.go#L391	Replay end: Replayed 0 sw.Syslog MOs in 15.386µs
+2025-11-25T04:09:00.404267Z	info	dolphin/blob/master/ina/replayDeviceMos.go#L382	Replay start for MO sw.Snmp
+2025-11-25T04:09:00.404278Z	error	dolphin/blob/master/ina/replayDeviceMos.go#L253	Error in retrieve from DB 	{"error": "bucket sw.Snmp not found"}
+2025-11-25T04:09:00.404322Z	info	dolphin/blob/master/ina/replayDeviceMos.go#L391	Replay end: Replayed 0 sw.Snmp MOs in 44.131µs
+2025-11-25T04:09:00.404334Z	info	dolphin/blob/master/ina/replayDeviceMos.go#L382	Replay start for MO sw.LdapConfig
+2025-11-25T04:09:00.404345Z	error	dolphin/blob/master/ina/replayDeviceMos.go#L253	Error in retrieve from DB 	{"error": "bucket sw.LdapConfig not found"}
+2025-11-25T04:09:00.404357Z	info	dolphin/blob/master/ina/replayDeviceMos.go#L391	Replay end: Replayed 0 sw.LdapConfig MOs in 12.434µs
+2025-11-25T04:09:00.404367Z	info	dolphin/blob/master/ina/replayDeviceMos.go#L382	Replay start for MO sw.CertificateConfig
+2025-11-25T04:09:00.404384Z	error	dolphin/blob/master/ina/replayDeviceMos.go#L253	Error in retrieve from DB 	{"error": "bucket sw.CertificateConfig not found"}
+2025-11-25T04:09:00.404395Z	info	dolphin/blob/master/ina/replayDeviceMos.go#L391	Replay end: Replayed 0 sw.CertificateConfig MOs in 17.7µs
+2025-11-25T04:09:00.404404Z	info	dolphin/blob/master/ina/replayDeviceMos.go#L382	Replay start for MO sw.FcZoneSet
+2025-11-25T04:09:00.404414Z	error	dolphin/blob/master/ina/replayDeviceMos.go#L253	Error in retrieve from DB 	{"error": "bucket sw.FcZoneSet not found"}
+2025-11-25T04:09:00.404425Z	info	dolphin/blob/master/ina/replayDeviceMos.go#L391	Replay end: Replayed 0 sw.FcZoneSet MOs in 11.376µs
+2025-11-25T04:09:00.404436Z	info	dolphin/blob/master/ina/replayDeviceMos.go#L382	Replay start for MO sw.FcZone
+2025-11-25T04:09:00.404446Z	error	dolphin/blob/master/ina/replayDeviceMos.go#L253	Error in retrieve from DB 	{"error": "bucket sw.FcZone not found"}
+2025-11-25T04:09:00.404459Z	info	dolphin/blob/master/ina/replayDeviceMos.go#L391	Replay end: Replayed 0 sw.FcZone MOs in 12.357µs
+2025-11-25T04:09:00.404475Z	info	dolphin/blob/master/ina/replayDeviceMos.go#L382	Replay start for MO sw.FcZoneSet
+2025-11-25T04:09:00.404495Z	error	dolphin/blob/master/ina/replayDeviceMos.go#L253	Error in retrieve from DB 	{"error": "bucket sw.FcZoneSet not found"}
+2025-11-25T04:09:00.404508Z	info	dolphin/blob/master/ina/replayDeviceMos.go#L391	Replay end: Replayed 0 sw.FcZoneSet MOs in 16.487µs
+2025-11-25T04:09:00.455177Z	info	dolphin/blob/master/ina/replayDeviceMos.go#L366	Replay start for MO sw.EtherPort
+2025-11-25T04:09:00.455232Z	info	dolphin/blob/master/ina/replayDeviceMos.go#L375	Replay end: Replayed 0 sw.EtherPort MOs in 120ns
+2025-11-25T04:09:00.455255Z	info	dolphin/blob/master/ina/replayConfig.go#L373	REPLAY-STATUS: Switch Interfaces configuration completed, waiting for fex/iom configuration to complete
+2025-11-25T04:09:02.031342Z	info	dolphin/blob/master/ina/replayConfig.go#L178	Monitoring Dependent Interface List..0
+
+2025-11-25T04:09:02.031397Z	info	dolphin/blob/master/ina/replayConfig.go#L205	Finished configuring all dependent configurations..Exiting
+2025-11-25T04:09:02.031435Z	info	dolphin/blob/master/ina/replayConfig.go#L401	REPLAY-STATUS: END ReplaySwitchConfig
+2025-11-25T04:09:02.031511Z	info	dolphin/blob/master/ina/equipmentPoller.go#L279	Resetting chassis polling count..
+2025-11-25T04:09:30.347282Z	info	dolphin/blob/master/ina/replayConfig.go#L111	monitorFexStatus goRoutine Exiting..

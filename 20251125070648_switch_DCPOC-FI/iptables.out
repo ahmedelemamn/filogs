@@ -1,0 +1,35 @@
+Chain INPUT (policy ACCEPT 8145 packets, 1372K bytes)
+ pkts bytes target     prot opt in     out     source               destination         
+ 9071 1490K local-hooks  all  --  *      *       0.0.0.0/0            0.0.0.0/0           
+    0     0 ACCEPT     all  --  veobc  *       0.0.0.0/0            0.0.0.0/0           
+  899  115K ACCEPT     all  --  lo     *       0.0.0.0/0            0.0.0.0/0           
+    0     0 ACCEPT     all  --  shreth *       0.0.0.0/0            0.0.0.0/0           
+    0     0 ACCEPT     all  --  veobc:0 *       0.0.0.0/0            0.0.0.0/0           
+    0     0 ACCEPT     tcp  --  lo     *       0.0.0.0/0            0.0.0.0/0            multiport dports 56000,56001,50060,50070,21,111,512,513,514,2049,27000,2049,32765,32767,32768
+    0     0 ACCEPT     tcp  --  veobc  *       0.0.0.0/0            0.0.0.0/0            multiport dports 56000,56001,50060,50070,21,111,512,513,514,2049,27000,2049,32765,32767,32768
+    0     0 DROP       tcp  --  *      *       0.0.0.0/0            0.0.0.0/0            multiport dports 56000,56001,50060,50070,21,111,512,513,514,2049,27000,2049,32765,32767,32768
+    0     0 ACCEPT     udp  --  lo     *       0.0.0.0/0            0.0.0.0/0            multiport dports 56000,56001,50060,50070,21,111,512,513,514,2049,27000,2049,32765,32767,32768
+    0     0 ACCEPT     udp  --  veobc  *       0.0.0.0/0            0.0.0.0/0            multiport dports 56000,56001,50060,50070,21,111,512,513,514,2049,27000,2049,32765,32767,32768
+    0     0 DROP       udp  --  *      *       0.0.0.0/0            0.0.0.0/0            multiport dports 56000,56001,50060,50070,21,111,512,513,514,2049,27000,2049,32765,32767,32768
+    0     0 DROP       tcp  --  *      *      !127.0.0.1           !127.0.0.1            tcp dpt:48372
+
+Chain FORWARD (policy ACCEPT 0 packets, 0 bytes)
+ pkts bytes target     prot opt in     out     source               destination         
+    0     0 ACCEPT     all  --  *      *       0.0.0.0/0            127.20.224.0/24     
+
+Chain OUTPUT (policy ACCEPT 8435 packets, 1306K bytes)
+ pkts bytes target     prot opt in     out     source               destination         
+
+Chain local-hooks (1 references)
+ pkts bytes target     prot opt in     out     source               destination         
+Chain PREROUTING (policy ACCEPT 69 packets, 5016 bytes)
+ pkts bytes target     prot opt in     out     source               destination         
+
+Chain INPUT (policy ACCEPT 53 packets, 3396 bytes)
+ pkts bytes target     prot opt in     out     source               destination         
+
+Chain OUTPUT (policy ACCEPT 376 packets, 24548 bytes)
+ pkts bytes target     prot opt in     out     source               destination         
+
+Chain POSTROUTING (policy ACCEPT 376 packets, 24548 bytes)
+ pkts bytes target     prot opt in     out     source               destination         

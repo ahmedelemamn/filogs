@@ -1,0 +1,7 @@
+Running image is /bootflash/ucs-6400-k9-system.9.3.5.I43.5d.bin
+Updating image is 
+Last good sys image is 
+Processing /bootflash/ucs-6400-k9-system.9.3.5.I42.3b.bin
+***OLDEST IMAGE*** Skipping /bootflash/ucs-6400-k9-system.9.3.5.I42.3b.bin
+Processing /bootflash/ucs-6400-k9-system.9.3.5.I43.5d.bin
+***RUNNING IMAGE*** Skipping /bootflash/ucs-6400-k9-system.9.3.5.I43.5d.bin
